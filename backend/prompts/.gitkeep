@@ -1,0 +1,9 @@
+# Placeholder — prompt templates for Gemini agents will be stored here.
+# Each file will contain a structured prompt for a specific agent task.
+#
+# Planned files:
+#   data_cleaning_prompt.txt
+#   data_validation_prompt.txt
+#   analysis_prompt.txt
+#   recommendation_prompt.txt
+#   report_summary_prompt.txt

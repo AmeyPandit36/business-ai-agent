@@ -1,0 +1,75 @@
+# =============================================================================
+# .gitignore — Autonomous Business Intelligence Agent
+# =============================================================================
+
+# --- Environment & Secrets ---------------------------------------------------
+.env
+*.env
+!.env.example
+
+# --- Python -------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.manifest
+*.spec
+
+# --- Virtual Environments -----------------------------------------------------
+.venv/
+venv/
+ENV/
+env/
+
+# --- IDE & Editor -------------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# --- OS Files -----------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Testing & Coverage -------------------------------------------------------
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+.mypy_cache/
+.ruff_cache/
+
+# --- Data & Uploads (keep directories, ignore contents) -----------------------
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+data/raw/*
+!data/raw/.gitkeep
+data/cleaned/*
+!data/cleaned/.gitkeep
+data/generated/*
+!data/generated/.gitkeep
+
+# --- Reports ------------------------------------------------------------------
+backend/reports/*
+!backend/reports/.gitkeep
+
+# --- Logs ---------------------------------------------------------------------
+*.log
+logs/
+
+# --- Database backups ---------------------------------------------------------
+database/backups/*
+!database/backups/.gitkeep
+
+# --- Jupyter ------------------------------------------------------------------
+.ipynb_checkpoints/
