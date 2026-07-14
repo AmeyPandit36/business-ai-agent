@@ -30,7 +30,7 @@ import time
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, Optional
 
 import pandas as pd
 from fastapi import FastAPI, HTTPException, Request, status, File, UploadFile
@@ -794,9 +794,9 @@ async def generate_day(body: SimulateDayRequest, request: Request) -> APIRespons
 @app.get("/api/automation/history", response_model=APIResponse, tags=["System"])
 async def automation_history(
     limit: int = 30,
-    status: str | None = None,
-    from_date: str | None = None,
-    to_date: str | None = None,
+    status: Optional[str] = None,
+    from_date: Optional[str] = None,
+    to_date: Optional[str] = None,
 ) -> APIResponse:
     """Retrieve recent automation execution history for operational monitoring.
 
