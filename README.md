@@ -1,224 +1,219 @@
 # 📊 Autonomous Business Intelligence Agent
 
-> **AI-powered business analysis for small retail businesses.**
-> Upload your data. Let the agents do the rest.
+> **Autonomous AI-powered BI platform for retail businesses.**  
+> Simulates business data · Runs multi-agent analysis · Delivers daily intelligence reports.
+
+[![Backend](https://img.shields.io/badge/Backend-FastAPI%20%2B%20Render-009688?style=flat-square)](https://business-ai-agent-api.onrender.com/api/health)
+[![Frontend](https://img.shields.io/badge/Frontend-React%20%2B%20Vercel-000000?style=flat-square)](https://business-ai-agent.vercel.app)
+[![Database](https://img.shields.io/badge/Database-Supabase%20PostgreSQL-3ECF8E?style=flat-square)](https://supabase.com)
+[![Automation](https://img.shields.io/badge/Automation-n8n%20Cloud-EA4B71?style=flat-square)](https://n8n.io)
 
 ---
 
-## 🎯 Project Description
+## 🏗️ Production Architecture
 
-The **Autonomous Business Intelligence Agent** is a multi-agent AI system that acts as a virtual Business Analyst for small retail businesses. Business owners upload their data files (CSV or Excel), and the system autonomously:
+```mermaid
+graph TD
+    User["👤 Business Owner"] -->|"HTTPS"| Vercel["React SPA\n(Vercel)"]
+    Vercel -->|"REST API"| Render["FastAPI Backend\n(Render)"]
 
-1. **Understands** the data structure and schema
-2. **Cleans** and pre-processes the data
-3. **Validates** data quality and integrity
-4. **Analyses** business performance and trends
-5. **Generates** AI-powered recommendations
-6. **Creates** professional PDF reports
-7. **Automates** recurring workflows
+    n8n["n8n Cloud\nScheduler\n09:00 IST daily"] -->|"POST /api/simulator/generate-day"| Render
+    n8n -->|"POST /api/workflow/daily-run"| Render
 
-This is **not a chatbot**. It is an autonomous pipeline of specialised AI agents, each responsible for a specific phase of the analysis workflow.
+    Render -->|"SQL + Storage"| Supabase["Supabase\nPostgreSQL + Object Storage"]
+    Render -->|"AI inference"| Gemini["Google Gemini 2.5 Flash\n(LLM)"]
 
----
+    Render --> Sim["Business Simulator\n(POS Data Generator)"]
+    Render --> Pipeline["LangGraph AI Pipeline"]
 
-## ✨ Features (Planned)
+    Pipeline --> Clean["Data Cleaning Agent"]
+    Pipeline --> Validate["Data Validation Agent"]
+    Pipeline --> Analytics["Business Analytics Agent"]
+    Pipeline --> Exec["Executive Intelligence Agent\n(Gemini)"]
+    Pipeline --> Critic["Critic Agent\n(Gemini)"]
 
-| Feature | Status |
-|---|---|
-| File upload (CSV / Excel) | 🟡 Placeholder |
-| Automatic schema detection | 🔲 Planned |
-| Data cleaning agent | 🔲 Planned |
-| Data validation agent | 🔲 Planned |
-| Business analysis agent | 🔲 Planned |
-| AI recommendations (Gemini) | 🔲 Planned |
-| Visualisation generation | 🔲 Planned |
-| PDF report generation | 🔲 Planned |
-| PostgreSQL persistence | 🟡 Connection ready |
-| Workflow automation (n8n) | 🔲 Future |
-| LangGraph orchestration | 🔲 Future |
+    Exec -->|"PDF Report"| Supabase
+    Supabase -->|"Dashboard data"| Vercel
 
----
+    Vercel --> Dashboard["📊 Dashboard\n(Live KPIs)"]
+    Vercel --> Reports["📄 Reports\n(PDF Viewer)"]
+    Vercel --> AnalyticsUI["📈 Analytics\n(Charts)"]
+    Vercel --> Advisor["🤖 AI Business Advisor\n(Chat)"]
 
-## 🏗️ Architecture Overview
-
-```
-┌──────────────┐     ┌──────────────────────────────────────────────┐
-│   Streamlit  │     │              Backend (Python)                │
-│   Frontend   │────▶│                                              │
-│              │     │  ┌─────────┐  ┌───────────┐  ┌───────────┐  │
-└──────────────┘     │  │ Agents  │  │ Services  │  │    API    │  │
-                     │  └────┬────┘  └─────┬─────┘  └─────┬─────┘  │
-                     │       │             │              │         │
-                     │  ┌────▼─────────────▼──────────────▼─────┐  │
-                     │  │           Database (PostgreSQL)        │  │
-                     │  └───────────────────────────────────────┘  │
-                     │                                              │
-                     │  ┌───────────────┐  ┌────────────────────┐  │
-                     │  │ Google Gemini │  │   ReportLab (PDF)  │  │
-                     │  └───────────────┘  └────────────────────┘  │
-                     └──────────────────────────────────────────────┘
+    Sim -->|"Sales, inventory,\nexpenses"| Supabase
+    n8n -->|"Execution log"| AutoLog["automation_logs\n(Monitoring)"]
 ```
 
 ---
 
-## 📂 Folder Structure
+## ✅ Current Status — Production Ready
 
-```
-business-ai-agent/
-│
-├── backend/                    # Core application logic
-│   ├── agents/                 # Autonomous AI agents
-│   ├── api/                    # API endpoints
-│   ├── config/                 # Application settings
-│   │   └── settings.py         # Centralised configuration
-│   ├── database/               # Database layer
-│   │   └── connection.py       # PostgreSQL connection
-│   ├── models/                 # SQLAlchemy ORM models
-│   ├── services/               # Business service layer
-│   ├── prompts/                # Gemini prompt templates
-│   ├── reports/                # Generated PDF reports
-│   ├── workflows/              # n8n workflow definitions
-│   ├── uploads/                # Uploaded user files
-│   ├── utils/                  # Shared utilities
-│   │   └── logging_config.py   # Logging setup
-│   └── main.py                 # Backend entry point
-│
-├── frontend/                   # Streamlit UI
-│   └── app.py                  # Main Streamlit application
-│
-├── data/                       # Data storage
-│   ├── raw/                    # Original uploaded files
-│   ├── cleaned/                # Processed data
-│   └── generated/              # AI-generated outputs
-│
-├── tests/                      # Test suite
-│   ├── test_config.py          # Configuration tests
-│   └── ...
-│
-├── docs/                       # Project documentation
-│   ├── 00_Project_Overview.md
-│   ├── 01_Architecture.md
-│   ├── 02_Database_Design.md
-│   ├── 03_Agent_Design.md
-│   ├── 04_API_Design.md
-│   ├── 05_Workflow.md
-│   ├── 06_Roadmap.md
-│   ├── 07_Tasks.md
-│   ├── 08_Project_Context.md
-│   └── CHANGELOG.md
-│
-├── .env.example                # Environment variable template
-├── .gitignore                  # Git ignore rules
-├── requirements.txt            # Python dependencies
-└── README.md                   # This file
-```
+| Component | Status | Service |
+|---|---|---|
+| Business Simulator (POS) | ✅ Live | Render |
+| Data Cleaning Agent | ✅ Live | Render |
+| Data Validation Agent | ✅ Live | Render |
+| Business Analytics Agent | ✅ Live | Render |
+| Executive Intelligence (Gemini) | ✅ Live | Render + Gemini API |
+| Critic Agent | ✅ Live | Render |
+| PDF Report Generation | ✅ Live | Render + Supabase Storage |
+| Dashboard UI | ✅ Live | Vercel |
+| Reports Viewer | ✅ Live | Vercel |
+| Analytics Charts | ✅ Live | Vercel |
+| AI Business Advisor | ✅ Live | Vercel + Gemini |
+| Daily Automation | ✅ Live | n8n Cloud (09:00 IST) |
+| Operational Monitoring | ✅ Live | automation_logs table |
 
 ---
 
-## 🚀 Installation
+## 🚀 Quick Start — Local Development
 
 ### Prerequisites
 
-- **Python 3.12+**
-- **PostgreSQL 15+**
-- **Git**
+- Python 3.12+
+- Node.js 20+
+- A Supabase project (free tier works)
+- Google Gemini API key
 
-### Setup
+### Backend
 
 ```bash
-# 1. Clone the repository
-git clone <repository-url>
+# 1. Clone repository
+git clone https://github.com/AmeyPandit36/business-ai-agent.git
 cd business-ai-agent
 
-# 2. Create a virtual environment
+# 2. Create virtual environment
 python -m venv .venv
-
-# Windows
-.venv\Scripts\activate
-
-# macOS / Linux
-source .venv/bin/activate
+.venv\Scripts\activate   # Windows
+source .venv/bin/activate  # macOS/Linux
 
 # 3. Install dependencies
 pip install -r requirements.txt
 
 # 4. Configure environment
-cp .env.example .env
-# Edit .env with your database URL and Gemini API key
+cp .env.production.example .env
+# Edit .env with your Supabase + Gemini credentials
+
+# 5. Start backend
+uvicorn backend.api.server:app --host 0.0.0.0 --port 8000 --reload
+# API available at http://localhost:8000
+# Docs at http://localhost:8000/docs
 ```
 
----
-
-## 📋 Requirements
-
-| Dependency | Purpose |
-|---|---|
-| `streamlit` | Interactive web frontend |
-| `sqlalchemy` | Database ORM |
-| `psycopg2-binary` | PostgreSQL driver |
-| `python-dotenv` | Environment variable management |
-| `pandas` | Data manipulation and analysis |
-| `numpy` | Numerical computing |
-| `matplotlib` | Chart and visualisation generation |
-| `reportlab` | PDF report generation |
-| `google-generativeai` | Google Gemini AI integration |
-| `openpyxl` | Excel file reading/writing |
-
----
-
-## ▶️ Running
-
-### Start the Streamlit Frontend
+### Frontend
 
 ```bash
-streamlit run frontend/app.py
-```
-
-The app will open at `http://localhost:8501`.
-
-### Run the Backend (Smoke Test)
-
-```bash
-python -m backend.main
+cd frontend-react
+cp .env.example .env   # already configured for localhost
+npm install
+npm run dev
+# UI at http://localhost:5173
 ```
 
 ### Run Tests
 
 ```bash
 pytest tests/ -v
+# 202 tests — all pass
 ```
 
 ---
 
-## 🗺️ Future Roadmap
+## 📂 Project Structure
 
-| Phase | Milestone |
+```
+business-ai-agent/
+├── backend/
+│   ├── agents/                 # AI agent implementations
+│   │   ├── data_cleaning_agent.py
+│   │   ├── data_validation_agent.py
+│   │   ├── business_analytics_agent.py
+│   │   ├── executive_intelligence_agent.py
+│   │   ├── critic_agent.py
+│   │   └── report_agent.py     # PDF generation + Supabase upload
+│   ├── api/
+│   │   ├── server.py           # FastAPI application
+│   │   └── schemas.py          # Pydantic request/response models
+│   ├── config/
+│   │   └── settings.py         # Environment-based configuration
+│   ├── database/
+│   │   └── connection.py       # SQLAlchemy engine + session factory
+│   ├── models/
+│   │   └── tables.py           # ORM models (Run, Sale, AutomationLog, ...)
+│   ├── services/
+│   │   └── daily_data_service.py  # Supabase data fetch service
+│   ├── simulator/              # POS Business Simulator
+│   │   ├── business_simulator.py
+│   │   ├── sales_generator.py
+│   │   ├── customer_generator.py
+│   │   └── ...
+│   ├── utils/
+│   │   └── logging_config.py   # Structured logging + correlation IDs
+│   └── workflows/
+│       └── business_workflow.py  # LangGraph pipeline orchestration
+│
+├── frontend-react/             # React + Vite SPA
+│   ├── src/
+│   │   ├── components/         # UI components
+│   │   ├── pages/              # Route pages
+│   │   └── lib/                # API client + Supabase client
+│   └── vercel.json             # Vercel SPA routing config
+│
+├── database/
+│   └── supabase/               # SQL migrations
+│       ├── supabase_001_schema.sql
+│       ├── supabase_002_lookup_data.sql
+│       ├── supabase_003_views.sql
+│       └── supabase_004_automation_logs.sql
+│
+├── n8n/
+│   └── workflow.json           # Production n8n workflow
+│
+├── docs/                       # Architecture and design docs
+├── tests/                      # 202 unit tests
+├── Dockerfile                  # Multi-stage production Docker build
+├── docker-compose.yml          # Local development only
+├── DEPLOYMENT.md               # Step-by-step deployment guide
+├── .env.production.example     # Environment variable template
+└── requirements.txt
+```
+
+---
+
+## 🔑 API Endpoints
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| `GET` | `/api/health` | Liveness check |
+| `GET` | `/api/system/status` | Full system health |
+| `POST` | `/api/simulator/generate-day` | Simulate a business day |
+| `POST` | `/api/workflow/daily-run` | Run AI analysis pipeline |
+| `GET` | `/api/automation/history` | Execution monitoring history |
+| `POST` | `/api/report/generate` | Generate PDF report |
+| `GET` | `/docs` | Interactive API documentation |
+
+---
+
+## 🌐 Production URLs
+
+| Service | URL |
 |---|---|
-| **Phase 1** | Project foundation, file upload, data preview |
-| **Phase 2** | Data cleaning & validation agents |
-| **Phase 3** | Business analysis agent with Gemini |
-| **Phase 4** | Recommendation engine |
-| **Phase 5** | PDF report generation |
-| **Phase 6** | Visualisation dashboard |
-| **Phase 7** | LangGraph multi-agent orchestration |
-| **Phase 8** | n8n workflow automation |
-| **Phase 9** | User authentication & multi-tenancy |
-| **Phase 10** | Production deployment & monitoring |
+| Backend API | `https://business-ai-agent-api.onrender.com` |
+| API Docs | `https://business-ai-agent-api.onrender.com/docs` |
+| Frontend | `https://business-ai-agent.vercel.app` |
+| Health Check | `https://business-ai-agent-api.onrender.com/api/health` |
 
 ---
 
-## 📄 License
+## 📖 Documentation
 
-This project is proprietary. License terms to be determined.
-
----
-
-## 🤝 Contributing
-
-This is currently a private project. Contribution guidelines will be added when the repository is opened.
+- [DEPLOYMENT.md](./DEPLOYMENT.md) — Complete deployment guide
+- [docs/09_Production_Deployment.md](./docs/09_Production_Deployment.md) — Cloud architecture details
+- [docs/04_API_Design.md](./docs/04_API_Design.md) — API specification
+- [docs/01_Architecture.md](./docs/01_Architecture.md) — System architecture
 
 ---
 
 <p align="center">
-  Built with ❤️ using Python, Streamlit, and Google Gemini
+  Built with Python · FastAPI · LangGraph · Google Gemini · React · Supabase · n8n
 </p>

@@ -33,6 +33,7 @@ class WorkflowState(TypedDict):
 
     uploaded_data: pd.DataFrame
     cleaned_data: Optional[pd.DataFrame]
+    cleaning_report: Optional[dict[str, Any]]
     validation_report: Optional[dict[str, Any]]
     analytics_report: Optional[dict[str, Any]]
     executive_report: Optional[dict[str, Any]]
@@ -59,6 +60,7 @@ async def clean_node(state: WorkflowState) -> WorkflowState:
 
         if result.status == "success" and result.data is not None:
             state["cleaned_data"] = result.data
+            state["cleaning_report"] = result.metadata.get("cleaning_report")
             state["completed_steps"] = list(state["completed_steps"]) + ["Cleaning Node"]
             logger.info("Cleaning Node completed successfully.")
         else:
@@ -361,6 +363,7 @@ async def run_business_workflow(raw_df: pd.DataFrame, filename: str) -> dict[str
     initial_state: WorkflowState = {
         "uploaded_data": raw_df,
         "cleaned_data": None,
+        "cleaning_report": None,
         "validation_report": None,
         "analytics_report": None,
         "executive_report": None,
@@ -374,5 +377,85 @@ async def run_business_workflow(raw_df: pd.DataFrame, filename: str) -> dict[str
         "completed_steps": [],
     }
 
+    import time
+    start_time = time.monotonic()
     final_state = await compiled_graph.ainvoke(initial_state)
+    elapsed = round(time.monotonic() - start_time, 2)
+
+    # Persist run results to Supabase for cross-run memory
+    _persist_run_results(final_state, elapsed)
+
     return final_state
+
+
+def _persist_run_results(state: dict[str, Any], elapsed_seconds: float) -> None:
+    """Write a runs row and corresponding run_kpis rows to the database.
+
+    This is a best-effort operation — if the database is unreachable or
+    credentials are missing, it logs a warning and returns silently so
+    the pipeline result is still returned to the caller.
+    """
+    try:
+        from backend.database.connection import get_session
+        from backend.models.tables import Run, RunKpi
+    except ImportError:
+        logger.warning("Cannot import database models — skipping run persistence.")
+        return
+
+    # Extract scores from reports
+    executive_report = state.get("executive_report") or {}
+    critic_report = state.get("critic_report") or {}
+    analytics_report = state.get("analytics_report") or {}
+    validation_report = state.get("validation_report") or {}
+    cleaning_report = state.get("cleaning_report") or {}
+
+    health_score = executive_report.get("business_health_score")
+    quality_score = validation_report.get("quality_score")
+    critic_approval = critic_report.get("approval_status")
+
+    try:
+        with get_session() as session:
+            run = Run(
+                filename=state.get("filename", "unknown"),
+                workflow_status=state.get("workflow_status", "unknown"),
+                business_health_score=health_score,
+                quality_score=quality_score,
+                critic_approval=critic_approval,
+                elapsed_seconds=elapsed_seconds,
+                errors=state.get("errors", []),
+                analytics_report=state.get("analytics_report"),
+                executive_report=state.get("executive_report"),
+                critic_report=state.get("critic_report"),
+                validation_report=state.get("validation_report"),
+                cleaning_report=state.get("cleaning_report"),
+            )
+            session.add(run)
+            session.flush()  # Get the run.id before inserting KPIs
+            state["run_id"] = str(run.id)
+
+            # Extract KPIs from analytics_report
+            kpis = analytics_report.get("kpis", {})
+            for kpi_name, kpi_value in kpis.items():
+                if isinstance(kpi_value, (int, float)):
+                    run_kpi = RunKpi(
+                        run_id=run.id,
+                        kpi_name=kpi_name,
+                        kpi_value=kpi_value,
+                    )
+                    session.add(run_kpi)
+
+            # session.commit() is called automatically by get_session context manager
+
+        logger.info(
+            "Persisted workflow run to database: filename=%s status=%s health=%s",
+            state.get("filename"),
+            state.get("workflow_status"),
+            health_score,
+        )
+    except Exception:
+        logger.warning(
+            "Failed to persist run results to database (non-fatal). "
+            "The pipeline result is still available in memory.",
+            exc_info=True,
+        )
+

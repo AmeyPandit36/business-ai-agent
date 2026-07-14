@@ -1,0 +1,11 @@
+invoice,product,date,price,quantity,amount,gst,cost,stock,customer,supplier
+INV-1001,Amul Butter 500g,2026-07-10,250.00,2,500.00,0.00,220.00,80,Amey Pandit,Amul Distributor
+INV-1002,Britannia Marie Gold,2026-07-10,30.00,5,150.00,0.00,25.00,120,Alice Smith,Britannia Logistics
+INV-1003,Tata Salt 1kg,2026-07-11,28.00,3,84.00,0.00,22.00,200,Bob Jones,Tata Consumer Dist
+INV-1004,Maggi 2-Min Noodles,2026-07-11,14.00,10,140.00,25.20,11.50,150,Charlie Brown,Nestle Warehouse
+INV-1005,Surf Excel 1kg,2026-07-12,140.00,1,140.00,25.20,110.00,45,Amey Pandit,HUL Depot
+INV-1006,Everest Garam Masala,2026-07-12,85.00,4,340.00,0.00,72.00,90,Dave Wilson,Everest Spices
+INV-1007,Cadbury Dairy Milk,2026-07-13,100.00,10,1000.00,180.00,80.00,300,Elena Rostova,Cadbury Mondelez
+INV-1008,Britannia Good Day,2026-07-13,40.00,8,320.00,0.00,34.00,110,Alice Smith,Britannia Logistics
+INV-1009,Amul Milk 1L,2026-07-13,66.00,6,396.00,0.00,58.00,140,Bob Jones,Amul Distributor
+INV-1010,Tata Tea Premium,2026-07-13,150.00,2,300.00,0.00,128.00,65,Charlie Brown,Tata Consumer Dist

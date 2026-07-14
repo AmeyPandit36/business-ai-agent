@@ -1,0 +1,1001 @@
+invoice,product,date,price,quantity,amount,gst,cost,stock,customer,supplier
+INV-10312,Tata Tea Premium 250g,2026-06-28,150.0,3,450.0,81.0,128.0,166,John Doe,Tata Consumer Dist
+INV-10661,Cadbury Dairy Milk 50g,2026-06-27,100.0,8,800.0,144.0,80.0,473,George Costanza,Cadbury Mondelez
+INV-10242,Maggi 2-Min Noodles 70g,2026-06-23,14.0,8,112.0,20.16,11.5,308,John Doe,Nestle Warehouse
+INV-10431,Tata Salt 1kg,2026-06-22,28.0,7,196.0,35.28,22.0,179,Bob Jones,Tata Consumer Dist
+INV-10124,Fortune Soya Health Oil 1L,2026-06-03,165.0,1,165.0,29.7,142.0,349,Dave Wilson,Adani Wilmar
+INV-10490,Tata Salt 1kg,2026-06-11,28.0,10,280.0,50.4,22.0,71,Amey Pandit,Tata Consumer Dist
+INV-10580,Tata Salt 1kg,2026-06-17,28.0,8,224.0,40.32,22.0,338,Jane Doe,Tata Consumer Dist
+INV-10772,Tata Salt 1kg,2026-06-19,28.0,5,140.0,25.2,22.0,53,Amey Pandit,Tata Consumer Dist
+INV-10662,Tata Tea Premium 250g,2026-07-09,150.0,8,1200.0,216.0,128.0,51,Ian Malcolm,Tata Consumer Dist
+INV-10147,Amul Taaza Milk 1L,2026-06-03,66.0,3,198.0,35.64,58.0,71,John Doe,Amul Distributor
+INV-10004,Cadbury Dairy Milk 50g,2026-06-09,100.0,10,1000.0,180.0,80.0,83,Lisa Simpson,Cadbury Mondelez
+INV-10659,Aashirvaad Shudh Chakki Atta 5kg,2026-06-15,260.0,7,1820.0,327.6,225.0,245,Dave Wilson,ITC Depot
+INV-10768,Coca-Cola 1.25L,2026-06-10,65.0,1,65.0,11.7,50.0,347,Dave Wilson,Coca-Cola Bottling
+INV-10585,Amul Butter 500g,2026-06-21,275.0,2,550.0,99.0,240.0,381,Alice Smith,Amul Distributor
+INV-10190,Amul Butter 500g,2026-07-07,275.0,5,1375.0,247.5,240.0,204,Alice Smith,Amul Distributor
+INV-10525,Amul Taaza Milk 1L,2026-06-09,66.0,6,396.0,71.28,58.0,29,Alice Smith,Amul Distributor
+INV-10662,Amul Butter 500g,2026-07-09,275.0,1,275.0,49.5,240.0,343,Ian Malcolm,Amul Distributor
+INV-10796,Tata Salt 1kg,2026-06-13,28.0,7,196.0,35.28,22.0,229,Hannah Abbott,Tata Consumer Dist
+INV-10125,Aashirvaad Shudh Chakki Atta 5kg,2026-06-21,260.0,4,1040.0,187.2,225.0,197,Lisa Simpson,ITC Depot
+INV-10493,Maggi 2-Min Noodles 70g,2026-06-25,14.0,7,98.0,17.64,11.5,157,Fiona Gallagher,Nestle Warehouse
+INV-10488,Tata Tea Premium 250g,2026-07-04,150.0,4,600.0,108.0,128.0,378,Jane Doe,Tata Consumer Dist
+INV-10041,Britannia Marie Gold 250g,2026-07-05,30.0,10,300.0,54.0,25.0,251,John Doe,Britannia Logistics
+INV-10016,Amul Butter 500g,2026-06-08,275.0,8,2200.0,396.0,240.0,256,Michael Scott,Amul Distributor
+INV-10546,Coca-Cola 1.25L,2026-06-18,65.0,8,520.0,93.6,50.0,38,Dave Wilson,Coca-Cola Bottling
+INV-10573,Coca-Cola 1.25L,2026-06-26,65.0,9,585.0,105.3,50.0,468,Fiona Gallagher,Coca-Cola Bottling
+INV-10047,Britannia Good Day 150g,2026-05-31,40.0,4,160.0,28.8,34.0,165,Dave Wilson,Britannia Logistics
+INV-10394,Haldiram Bhujia 150g,2026-06-02,50.0,2,100.0,18.0,42.0,350,George Costanza,Haldiram Foods
+INV-10072,Britannia Marie Gold 250g,2026-05-30,30.0,8,240.0,43.2,25.0,12,Charlie Brown,Britannia Logistics
+INV-10255,Fortune Soya Health Oil 1L,2026-06-05,165.0,2,330.0,59.4,142.0,34,Elena Rostova,Adani Wilmar
+INV-10155,Amul Butter 500g,2026-06-28,275.0,10,2750.0,495.0,240.0,379,Ian Malcolm,Amul Distributor
+INV-10355,Surf Excel Easy Wash 1kg,2026-07-06,140.0,3,420.0,75.6,110.0,111,Ian Malcolm,HUL Depot
+INV-10508,Aashirvaad Shudh Chakki Atta 5kg,2026-06-09,260.0,3,780.0,140.4,225.0,342,Alice Smith,ITC Depot
+INV-10268,Cadbury Dairy Milk 50g,2026-06-04,100.0,3,300.0,54.0,80.0,493,Jane Doe,Cadbury Mondelez
+INV-10384,Cadbury Dairy Milk 50g,2026-06-12,100.0,9,900.0,162.0,80.0,403,Amey Pandit,Cadbury Mondelez
+INV-10739,Coca-Cola 1.25L,2026-06-15,65.0,1,65.0,11.7,50.0,227,Bob Jones,Coca-Cola Bottling
+INV-10402,Coca-Cola 1.25L,2026-07-10,65.0,5,325.0,58.5,50.0,249,Charlie Brown,Coca-Cola Bottling
+INV-10042,Everest Garam Masala 100g,2026-06-17,85.0,6,510.0,91.8,72.0,92,Bob Jones,Everest Spices
+INV-10314,Tata Tea Premium 250g,2026-06-06,150.0,6,900.0,162.0,128.0,168,Alice Smith,Tata Consumer Dist
+INV-10042,Amul Butter 500g,2026-06-17,275.0,4,1100.0,198.0,240.0,288,Bob Jones,Amul Distributor
+INV-10570,Coca-Cola 1.25L,2026-07-01,65.0,7,455.0,81.9,50.0,185,Amey Pandit,Coca-Cola Bottling
+INV-10575,Amul Butter 500g,2026-07-04,275.0,4,1100.0,198.0,240.0,219,Elena Rostova,Amul Distributor
+INV-10206,Britannia Good Day 150g,2026-06-19,40.0,1,40.0,7.2,34.0,439,Elena Rostova,Britannia Logistics
+INV-10541,Amul Taaza Milk 1L,2026-07-05,66.0,5,330.0,59.4,58.0,418,John Doe,Amul Distributor
+INV-10620,Coca-Cola 1.25L,2026-07-12,65.0,7,455.0,81.9,50.0,395,George Costanza,Coca-Cola Bottling
+INV-10753,Surf Excel Easy Wash 1kg,2026-06-30,140.0,8,1120.0,201.6,110.0,118,Kevin Malone,HUL Depot
+INV-10157,Surf Excel Easy Wash 1kg,2026-06-20,140.0,2,280.0,50.4,110.0,405,Dave Wilson,HUL Depot
+INV-10391,Amul Taaza Milk 1L,2026-06-19,66.0,7,462.0,83.16,58.0,408,John Doe,Amul Distributor
+INV-10268,Surf Excel Easy Wash 1kg,2026-06-04,140.0,9,1260.0,226.8,110.0,465,Jane Doe,HUL Depot
+INV-10433,Aashirvaad Shudh Chakki Atta 5kg,2026-06-29,260.0,4,1040.0,187.2,225.0,250,Elena Rostova,ITC Depot
+INV-10135,Amul Taaza Milk 1L,2026-07-08,66.0,10,660.0,118.8,58.0,235,Lisa Simpson,Amul Distributor
+INV-10630,Everest Garam Masala 100g,2026-07-01,85.0,3,255.0,45.9,72.0,306,Alice Smith,Everest Spices
+INV-10641,Dettol Liquid Handwash 200ml,2026-06-01,99.0,5,495.0,89.1,82.0,85,Hannah Abbott,Reckitt Warehouse
+INV-10579,Maggi 2-Min Noodles 70g,2026-06-23,14.0,8,112.0,20.16,11.5,176,Dave Wilson,Nestle Warehouse
+INV-10490,Dettol Liquid Handwash 200ml,2026-06-11,99.0,3,297.0,53.46,82.0,453,Amey Pandit,Reckitt Warehouse
+INV-10092,Amul Butter 500g,2026-07-01,275.0,5,1375.0,247.5,240.0,500,Lisa Simpson,Amul Distributor
+INV-10288,Aashirvaad Shudh Chakki Atta 5kg,2026-05-30,260.0,5,1300.0,234.0,225.0,369,Michael Scott,ITC Depot
+INV-10757,Fortune Soya Health Oil 1L,2026-07-07,165.0,6,990.0,178.2,142.0,389,Elena Rostova,Adani Wilmar
+INV-10208,Aashirvaad Shudh Chakki Atta 5kg,2026-07-12,260.0,4,1040.0,187.2,225.0,224,Michael Scott,ITC Depot
+INV-10320,Amul Butter 500g,2026-06-25,275.0,5,1375.0,247.5,240.0,41,Hannah Abbott,Amul Distributor
+INV-10796,Tata Salt 1kg,2026-06-13,28.0,5,140.0,25.2,22.0,490,Hannah Abbott,Tata Consumer Dist
+INV-10371,Amul Butter 500g,2026-07-02,275.0,2,550.0,99.0,240.0,21,Michael Scott,Amul Distributor
+INV-10703,Cadbury Dairy Milk 50g,2026-07-11,100.0,6,600.0,108.0,80.0,221,Jane Doe,Cadbury Mondelez
+INV-10685,Cadbury Dairy Milk 50g,2026-07-02,100.0,7,700.0,126.0,80.0,262,Charlie Brown,Cadbury Mondelez
+INV-10089,Tata Tea Premium 250g,2026-06-28,150.0,3,450.0,81.0,128.0,111,Jane Doe,Tata Consumer Dist
+INV-10340,Britannia Marie Gold 250g,2026-06-22,30.0,10,300.0,54.0,25.0,55,Ian Malcolm,Britannia Logistics
+INV-10791,Britannia Marie Gold 250g,2026-07-11,30.0,4,120.0,21.6,25.0,133,Kevin Malone,Britannia Logistics
+INV-10617,Tata Tea Premium 250g,2026-06-22,150.0,4,600.0,108.0,128.0,17,Dave Wilson,Tata Consumer Dist
+INV-10249,Britannia Marie Gold 250g,2026-06-25,30.0,8,240.0,43.2,25.0,412,Alice Smith,Britannia Logistics
+INV-10472,Amul Taaza Milk 1L,2026-07-10,66.0,8,528.0,95.04,58.0,414,Kevin Malone,Amul Distributor
+INV-10178,Tata Salt 1kg,2026-06-01,28.0,7,196.0,35.28,22.0,483,George Costanza,Tata Consumer Dist
+INV-10713,Haldiram Bhujia 150g,2026-06-10,50.0,3,150.0,27.0,42.0,294,Amey Pandit,Haldiram Foods
+INV-10081,Haldiram Bhujia 150g,2026-07-03,50.0,9,450.0,81.0,42.0,245,Lisa Simpson,Haldiram Foods
+INV-10060,Maggi 2-Min Noodles 70g,2026-07-05,14.0,8,112.0,20.16,11.5,208,Alice Smith,Nestle Warehouse
+INV-10124,Cadbury Dairy Milk 50g,2026-06-03,100.0,1,100.0,18.0,80.0,54,Dave Wilson,Cadbury Mondelez
+INV-10041,Tata Salt 1kg,2026-07-05,28.0,1,28.0,5.04,22.0,275,John Doe,Tata Consumer Dist
+INV-10485,Surf Excel Easy Wash 1kg,2026-06-27,140.0,9,1260.0,226.8,110.0,47,Elena Rostova,HUL Depot
+INV-10302,Dettol Liquid Handwash 200ml,2026-06-12,99.0,5,495.0,89.1,82.0,190,Hannah Abbott,Reckitt Warehouse
+INV-10538,Maggi 2-Min Noodles 70g,2026-06-24,14.0,3,42.0,7.56,11.5,428,Kevin Malone,Nestle Warehouse
+INV-10270,Tata Tea Premium 250g,2026-06-08,150.0,3,450.0,81.0,128.0,467,John Doe,Tata Consumer Dist
+INV-10620,Fortune Soya Health Oil 1L,2026-07-12,165.0,9,1485.0,267.3,142.0,114,George Costanza,Adani Wilmar
+INV-10093,Aashirvaad Shudh Chakki Atta 5kg,2026-07-04,260.0,10,2600.0,468.0,225.0,165,Hannah Abbott,ITC Depot
+INV-10556,Tata Salt 1kg,2026-06-02,28.0,8,224.0,40.32,22.0,286,John Doe,Tata Consumer Dist
+INV-10103,Fortune Soya Health Oil 1L,2026-07-10,165.0,1,165.0,29.7,142.0,223,Ian Malcolm,Adani Wilmar
+INV-10661,Tata Salt 1kg,2026-06-27,28.0,9,252.0,45.36,22.0,59,George Costanza,Tata Consumer Dist
+INV-10787,Aashirvaad Shudh Chakki Atta 5kg,2026-07-01,260.0,6,1560.0,280.8,225.0,382,Hannah Abbott,ITC Depot
+INV-10296,Aashirvaad Shudh Chakki Atta 5kg,2026-07-07,260.0,8,2080.0,374.4,225.0,391,George Costanza,ITC Depot
+INV-10708,Haldiram Bhujia 150g,2026-06-17,50.0,6,300.0,54.0,42.0,265,Charlie Brown,Haldiram Foods
+INV-10406,Maggi 2-Min Noodles 70g,2026-06-18,14.0,6,84.0,15.12,11.5,32,Hannah Abbott,Nestle Warehouse
+INV-10397,Maggi 2-Min Noodles 70g,2026-07-03,14.0,3,42.0,7.56,11.5,384,John Doe,Nestle Warehouse
+INV-10337,Coca-Cola 1.25L,2026-05-29,65.0,7,455.0,81.9,50.0,418,Jane Doe,Coca-Cola Bottling
+INV-10653,Coca-Cola 1.25L,2026-06-03,65.0,9,585.0,105.3,50.0,397,Lisa Simpson,Coca-Cola Bottling
+INV-10075,Britannia Marie Gold 250g,2026-07-03,30.0,10,300.0,54.0,25.0,343,Lisa Simpson,Britannia Logistics
+INV-10282,Britannia Marie Gold 250g,2026-06-21,30.0,3,90.0,16.2,25.0,454,Fiona Gallagher,Britannia Logistics
+INV-10564,Fortune Soya Health Oil 1L,2026-06-01,165.0,1,165.0,29.7,142.0,334,Michael Scott,Adani Wilmar
+INV-10717,Fortune Soya Health Oil 1L,2026-06-12,165.0,4,660.0,118.8,142.0,254,Charlie Brown,Adani Wilmar
+INV-10204,Haldiram Bhujia 150g,2026-06-29,50.0,4,200.0,36.0,42.0,158,John Doe,Haldiram Foods
+INV-10324,Surf Excel Easy Wash 1kg,2026-07-06,140.0,10,1400.0,252.0,110.0,269,Amey Pandit,HUL Depot
+INV-10304,Amul Taaza Milk 1L,2026-07-07,66.0,6,396.0,71.28,58.0,387,George Costanza,Amul Distributor
+INV-10666,Amul Butter 500g,2026-06-27,275.0,9,2475.0,445.5,240.0,26,Ian Malcolm,Amul Distributor
+INV-10190,Haldiram Bhujia 150g,2026-07-07,50.0,10,500.0,90.0,42.0,453,Alice Smith,Haldiram Foods
+INV-10724,Britannia Good Day 150g,2026-07-03,40.0,3,120.0,21.6,34.0,139,Charlie Brown,Britannia Logistics
+INV-10291,Britannia Good Day 150g,2026-06-12,40.0,2,80.0,14.4,34.0,53,John Doe,Britannia Logistics
+INV-10680,Britannia Marie Gold 250g,2026-07-03,30.0,8,240.0,43.2,25.0,476,Charlie Brown,Britannia Logistics
+INV-10760,Britannia Marie Gold 250g,2026-07-10,30.0,4,120.0,21.6,25.0,463,Alice Smith,Britannia Logistics
+INV-10018,Aashirvaad Shudh Chakki Atta 5kg,2026-06-03,260.0,9,2340.0,421.2,225.0,161,Hannah Abbott,ITC Depot
+INV-10513,Britannia Marie Gold 250g,2026-06-11,30.0,3,90.0,16.2,25.0,477,Amey Pandit,Britannia Logistics
+INV-10456,Amul Butter 500g,2026-06-12,275.0,9,2475.0,445.5,240.0,210,Jane Doe,Amul Distributor
+INV-10428,Everest Garam Masala 100g,2026-06-18,85.0,2,170.0,30.6,72.0,163,Michael Scott,Everest Spices
+INV-10588,Surf Excel Easy Wash 1kg,2026-06-20,140.0,3,420.0,75.6,110.0,478,Jane Doe,HUL Depot
+INV-10675,Britannia Good Day 150g,2026-07-11,40.0,1,40.0,7.2,34.0,448,Fiona Gallagher,Britannia Logistics
+INV-10563,Cadbury Dairy Milk 50g,2026-06-25,100.0,6,600.0,108.0,80.0,49,Charlie Brown,Cadbury Mondelez
+INV-10648,Cadbury Dairy Milk 50g,2026-07-05,100.0,7,700.0,126.0,80.0,456,Dave Wilson,Cadbury Mondelez
+INV-10244,Haldiram Bhujia 150g,2026-06-08,50.0,2,100.0,18.0,42.0,87,Amey Pandit,Haldiram Foods
+INV-10699,Amul Butter 500g,2026-06-28,275.0,4,1100.0,198.0,240.0,218,Kevin Malone,Amul Distributor
+INV-10492,Haldiram Bhujia 150g,2026-06-17,50.0,6,300.0,54.0,42.0,286,Fiona Gallagher,Haldiram Foods
+INV-10121,Tata Tea Premium 250g,2026-07-12,150.0,4,600.0,108.0,128.0,350,Elena Rostova,Tata Consumer Dist
+INV-10205,Everest Garam Masala 100g,2026-06-30,85.0,5,425.0,76.5,72.0,496,Kevin Malone,Everest Spices
+INV-10747,Coca-Cola 1.25L,2026-06-15,65.0,4,260.0,46.8,50.0,187,Elena Rostova,Coca-Cola Bottling
+INV-10544,Aashirvaad Shudh Chakki Atta 5kg,2026-06-07,260.0,4,1040.0,187.2,225.0,58,Elena Rostova,ITC Depot
+INV-10017,Tata Tea Premium 250g,2026-06-27,150.0,2,300.0,54.0,128.0,188,Dave Wilson,Tata Consumer Dist
+INV-10231,Britannia Good Day 150g,2026-06-01,40.0,4,160.0,28.8,34.0,349,Amey Pandit,Britannia Logistics
+INV-10335,Maggi 2-Min Noodles 70g,2026-07-08,14.0,10,140.0,25.2,11.5,293,Ian Malcolm,Nestle Warehouse
+INV-10261,Cadbury Dairy Milk 50g,2026-05-30,100.0,6,600.0,108.0,80.0,16,Fiona Gallagher,Cadbury Mondelez
+INV-10208,Tata Salt 1kg,2026-07-12,28.0,3,84.0,15.12,22.0,299,Michael Scott,Tata Consumer Dist
+INV-10164,Everest Garam Masala 100g,2026-05-29,85.0,9,765.0,137.7,72.0,27,George Costanza,Everest Spices
+INV-10244,Aashirvaad Shudh Chakki Atta 5kg,2026-06-08,260.0,9,2340.0,421.2,225.0,203,Amey Pandit,ITC Depot
+INV-10300,Surf Excel Easy Wash 1kg,2026-06-04,140.0,1,140.0,25.2,110.0,162,Elena Rostova,HUL Depot
+INV-10015,Fortune Soya Health Oil 1L,2026-06-27,165.0,8,1320.0,237.6,142.0,415,George Costanza,Adani Wilmar
+INV-10536,Tata Tea Premium 250g,2026-06-18,150.0,9,1350.0,243.0,128.0,51,Amey Pandit,Tata Consumer Dist
+INV-10146,Everest Garam Masala 100g,2026-05-30,85.0,5,425.0,76.5,72.0,14,Kevin Malone,Everest Spices
+INV-10112,Tata Salt 1kg,2026-06-16,28.0,8,224.0,40.32,22.0,217,Elena Rostova,Tata Consumer Dist
+INV-10061,Amul Taaza Milk 1L,2026-06-02,66.0,3,198.0,35.64,58.0,34,Dave Wilson,Amul Distributor
+INV-10568,Everest Garam Masala 100g,2026-06-08,85.0,2,170.0,30.6,72.0,308,Bob Jones,Everest Spices
+INV-10787,Everest Garam Masala 100g,2026-07-01,85.0,7,595.0,107.1,72.0,431,Hannah Abbott,Everest Spices
+INV-10737,Dettol Liquid Handwash 200ml,2026-06-18,99.0,4,396.0,71.28,82.0,307,Bob Jones,Reckitt Warehouse
+INV-10774,Amul Butter 500g,2026-06-04,275.0,6,1650.0,297.0,240.0,50,John Doe,Amul Distributor
+INV-10793,Britannia Marie Gold 250g,2026-06-15,30.0,4,120.0,21.6,25.0,155,Amey Pandit,Britannia Logistics
+INV-10689,Fortune Soya Health Oil 1L,2026-06-07,165.0,6,990.0,178.2,142.0,163,Bob Jones,Adani Wilmar
+INV-10460,Aashirvaad Shudh Chakki Atta 5kg,2026-06-15,260.0,9,2340.0,421.2,225.0,326,Kevin Malone,ITC Depot
+INV-10338,Britannia Good Day 150g,2026-06-08,40.0,10,400.0,72.0,34.0,120,Hannah Abbott,Britannia Logistics
+INV-10102,Everest Garam Masala 100g,2026-06-13,85.0,9,765.0,137.7,72.0,390,Bob Jones,Everest Spices
+INV-10740,Fortune Soya Health Oil 1L,2026-06-16,165.0,7,1155.0,207.9,142.0,496,George Costanza,Adani Wilmar
+INV-10308,Amul Butter 500g,2026-06-11,275.0,8,2200.0,396.0,240.0,49,Alice Smith,Amul Distributor
+INV-10331,Amul Taaza Milk 1L,2026-07-09,66.0,4,264.0,47.52,58.0,278,Hannah Abbott,Amul Distributor
+INV-10740,Amul Butter 500g,2026-06-16,275.0,6,1650.0,297.0,240.0,70,George Costanza,Amul Distributor
+INV-10020,Fortune Soya Health Oil 1L,2026-06-24,165.0,9,1485.0,267.3,142.0,450,Amey Pandit,Adani Wilmar
+INV-10606,Tata Salt 1kg,2026-06-28,28.0,6,168.0,30.24,22.0,456,Amey Pandit,Tata Consumer Dist
+INV-10445,Britannia Marie Gold 250g,2026-06-10,30.0,5,150.0,27.0,25.0,11,Amey Pandit,Britannia Logistics
+INV-10427,Britannia Marie Gold 250g,2026-07-04,30.0,8,240.0,43.2,25.0,58,Fiona Gallagher,Britannia Logistics
+INV-10110,Britannia Good Day 150g,2026-06-10,40.0,7,280.0,50.4,34.0,30,Hannah Abbott,Britannia Logistics
+INV-10163,Maggi 2-Min Noodles 70g,2026-06-29,14.0,1,14.0,2.52,11.5,341,Alice Smith,Nestle Warehouse
+INV-10334,Haldiram Bhujia 150g,2026-06-04,50.0,9,450.0,81.0,42.0,181,Fiona Gallagher,Haldiram Foods
+INV-10194,Aashirvaad Shudh Chakki Atta 5kg,2026-06-25,260.0,4,1040.0,187.2,225.0,358,Fiona Gallagher,ITC Depot
+INV-10583,Britannia Good Day 150g,2026-06-05,40.0,10,400.0,72.0,34.0,125,Ian Malcolm,Britannia Logistics
+INV-10162,Aashirvaad Shudh Chakki Atta 5kg,2026-06-23,260.0,8,2080.0,374.4,225.0,147,Jane Doe,ITC Depot
+INV-10762,Tata Salt 1kg,2026-07-01,28.0,6,168.0,30.24,22.0,478,Kevin Malone,Tata Consumer Dist
+INV-10254,Aashirvaad Shudh Chakki Atta 5kg,2026-06-09,260.0,2,520.0,93.6,225.0,143,John Doe,ITC Depot
+INV-10113,Tata Salt 1kg,2026-05-30,28.0,7,196.0,35.28,22.0,431,George Costanza,Tata Consumer Dist
+INV-10428,Tata Tea Premium 250g,2026-06-18,150.0,9,1350.0,243.0,128.0,240,Michael Scott,Tata Consumer Dist
+INV-10678,Haldiram Bhujia 150g,2026-07-06,50.0,7,350.0,63.0,42.0,28,Amey Pandit,Haldiram Foods
+INV-10308,Maggi 2-Min Noodles 70g,2026-06-11,14.0,7,98.0,17.64,11.5,413,Alice Smith,Nestle Warehouse
+INV-10109,Tata Tea Premium 250g,2026-06-19,150.0,8,1200.0,216.0,128.0,242,Charlie Brown,Tata Consumer Dist
+INV-10522,Dettol Liquid Handwash 200ml,2026-06-09,99.0,4,396.0,71.28,82.0,139,George Costanza,Reckitt Warehouse
+INV-10065,Haldiram Bhujia 150g,2026-06-27,50.0,9,450.0,81.0,42.0,405,Alice Smith,Haldiram Foods
+INV-10594,Britannia Good Day 150g,2026-06-29,40.0,3,120.0,21.6,34.0,34,John Doe,Britannia Logistics
+INV-10247,Everest Garam Masala 100g,2026-05-30,85.0,8,680.0,122.4,72.0,238,Amey Pandit,Everest Spices
+INV-10302,Britannia Good Day 150g,2026-06-12,40.0,5,200.0,36.0,34.0,489,Hannah Abbott,Britannia Logistics
+INV-10026,Haldiram Bhujia 150g,2026-06-11,50.0,2,100.0,18.0,42.0,488,Ian Malcolm,Haldiram Foods
+INV-10440,Everest Garam Masala 100g,2026-05-29,85.0,8,680.0,122.4,72.0,312,Elena Rostova,Everest Spices
+INV-10611,Surf Excel Easy Wash 1kg,2026-06-13,140.0,4,560.0,100.8,110.0,227,Amey Pandit,HUL Depot
+INV-10699,Aashirvaad Shudh Chakki Atta 5kg,2026-06-28,260.0,8,2080.0,374.4,225.0,226,Kevin Malone,ITC Depot
+INV-10066,Surf Excel Easy Wash 1kg,2026-07-01,140.0,8,1120.0,201.6,110.0,153,Fiona Gallagher,HUL Depot
+INV-10566,Britannia Marie Gold 250g,2026-06-19,30.0,6,180.0,32.4,25.0,297,John Doe,Britannia Logistics
+INV-10336,Surf Excel Easy Wash 1kg,2026-06-18,140.0,10,1400.0,252.0,110.0,192,Ian Malcolm,HUL Depot
+INV-10403,Tata Salt 1kg,2026-06-01,28.0,9,252.0,45.36,22.0,22,John Doe,Tata Consumer Dist
+INV-10013,Britannia Good Day 150g,2026-07-02,40.0,5,200.0,36.0,34.0,77,Elena Rostova,Britannia Logistics
+INV-10301,Surf Excel Easy Wash 1kg,2026-05-30,140.0,4,560.0,100.8,110.0,245,John Doe,HUL Depot
+INV-10490,Amul Taaza Milk 1L,2026-06-11,66.0,3,198.0,35.64,58.0,10,Amey Pandit,Amul Distributor
+INV-10382,Fortune Soya Health Oil 1L,2026-07-03,165.0,9,1485.0,267.3,142.0,374,George Costanza,Adani Wilmar
+INV-10057,Coca-Cola 1.25L,2026-07-09,65.0,4,260.0,46.8,50.0,335,Lisa Simpson,Coca-Cola Bottling
+INV-10230,Dettol Liquid Handwash 200ml,2026-06-11,99.0,3,297.0,53.46,82.0,285,Elena Rostova,Reckitt Warehouse
+INV-10482,Haldiram Bhujia 150g,2026-06-11,50.0,2,100.0,18.0,42.0,431,Jane Doe,Haldiram Foods
+INV-10765,Everest Garam Masala 100g,2026-05-29,85.0,7,595.0,107.1,72.0,308,Alice Smith,Everest Spices
+INV-10023,Tata Tea Premium 250g,2026-06-24,150.0,7,1050.0,189.0,128.0,460,Dave Wilson,Tata Consumer Dist
+INV-10702,Surf Excel Easy Wash 1kg,2026-06-09,140.0,3,420.0,75.6,110.0,20,Elena Rostova,HUL Depot
+INV-10617,Maggi 2-Min Noodles 70g,2026-06-22,14.0,10,140.0,25.2,11.5,224,Dave Wilson,Nestle Warehouse
+INV-10017,Amul Taaza Milk 1L,2026-06-27,66.0,8,528.0,95.04,58.0,418,Dave Wilson,Amul Distributor
+INV-10283,Maggi 2-Min Noodles 70g,2026-06-24,14.0,9,126.0,22.68,11.5,339,Amey Pandit,Nestle Warehouse
+INV-10121,Aashirvaad Shudh Chakki Atta 5kg,2026-07-12,260.0,3,780.0,140.4,225.0,276,Elena Rostova,ITC Depot
+INV-10511,Tata Tea Premium 250g,2026-06-10,150.0,3,450.0,81.0,128.0,338,Michael Scott,Tata Consumer Dist
+INV-10196,Tata Salt 1kg,2026-07-09,28.0,6,168.0,30.24,22.0,120,Bob Jones,Tata Consumer Dist
+INV-10574,Fortune Soya Health Oil 1L,2026-06-23,165.0,1,165.0,29.7,142.0,140,Bob Jones,Adani Wilmar
+INV-10248,Surf Excel Easy Wash 1kg,2026-06-16,140.0,5,700.0,126.0,110.0,28,Fiona Gallagher,HUL Depot
+INV-10747,Amul Taaza Milk 1L,2026-06-15,66.0,3,198.0,35.64,58.0,224,Elena Rostova,Amul Distributor
+INV-10764,Britannia Marie Gold 250g,2026-07-07,30.0,7,210.0,37.8,25.0,138,Charlie Brown,Britannia Logistics
+INV-10444,Fortune Soya Health Oil 1L,2026-07-04,165.0,2,330.0,59.4,142.0,87,Kevin Malone,Adani Wilmar
+INV-10030,Tata Tea Premium 250g,2026-06-14,150.0,6,900.0,162.0,128.0,296,Michael Scott,Tata Consumer Dist
+INV-10165,Amul Taaza Milk 1L,2026-07-03,66.0,1,66.0,11.88,58.0,132,Jane Doe,Amul Distributor
+INV-10543,Everest Garam Masala 100g,2026-07-07,85.0,7,595.0,107.1,72.0,484,Alice Smith,Everest Spices
+INV-10493,Everest Garam Masala 100g,2026-06-25,85.0,1,85.0,15.3,72.0,305,Fiona Gallagher,Everest Spices
+INV-10369,Amul Butter 500g,2026-06-02,275.0,7,1925.0,346.5,240.0,53,Charlie Brown,Amul Distributor
+INV-10543,Amul Taaza Milk 1L,2026-07-07,66.0,5,330.0,59.4,58.0,288,Alice Smith,Amul Distributor
+INV-10789,Dettol Liquid Handwash 200ml,2026-06-17,99.0,6,594.0,106.92,82.0,193,Jane Doe,Reckitt Warehouse
+INV-10520,Amul Taaza Milk 1L,2026-07-04,66.0,9,594.0,106.92,58.0,264,Dave Wilson,Amul Distributor
+INV-10214,Tata Salt 1kg,2026-06-23,28.0,3,84.0,15.12,22.0,270,Hannah Abbott,Tata Consumer Dist
+INV-10465,Dettol Liquid Handwash 200ml,2026-07-08,99.0,3,297.0,53.46,82.0,97,Alice Smith,Reckitt Warehouse
+INV-10518,Coca-Cola 1.25L,2026-06-15,65.0,8,520.0,93.6,50.0,401,Charlie Brown,Coca-Cola Bottling
+INV-10243,Amul Butter 500g,2026-06-12,275.0,9,2475.0,445.5,240.0,116,Lisa Simpson,Amul Distributor
+INV-10465,Maggi 2-Min Noodles 70g,2026-07-08,14.0,2,28.0,5.04,11.5,128,Alice Smith,Nestle Warehouse
+INV-10546,Britannia Good Day 150g,2026-06-18,40.0,10,400.0,72.0,34.0,219,Dave Wilson,Britannia Logistics
+INV-10459,Britannia Marie Gold 250g,2026-06-18,30.0,3,90.0,16.2,25.0,409,Jane Doe,Britannia Logistics
+INV-10237,Coca-Cola 1.25L,2026-06-08,65.0,7,455.0,81.9,50.0,383,Alice Smith,Coca-Cola Bottling
+INV-10513,Britannia Marie Gold 250g,2026-06-11,30.0,2,60.0,10.8,25.0,31,Amey Pandit,Britannia Logistics
+INV-10192,Maggi 2-Min Noodles 70g,2026-07-03,14.0,6,84.0,15.12,11.5,36,Amey Pandit,Nestle Warehouse
+INV-10317,Tata Tea Premium 250g,2026-07-06,150.0,7,1050.0,189.0,128.0,107,John Doe,Tata Consumer Dist
+INV-10410,Tata Salt 1kg,2026-07-09,28.0,6,168.0,30.24,22.0,71,Kevin Malone,Tata Consumer Dist
+INV-10039,Britannia Good Day 150g,2026-05-29,40.0,4,160.0,28.8,34.0,178,Elena Rostova,Britannia Logistics
+INV-10313,Britannia Marie Gold 250g,2026-06-17,30.0,10,300.0,54.0,25.0,158,Bob Jones,Britannia Logistics
+INV-10287,Haldiram Bhujia 150g,2026-07-12,50.0,4,200.0,36.0,42.0,12,Kevin Malone,Haldiram Foods
+INV-10534,Everest Garam Masala 100g,2026-06-19,85.0,5,425.0,76.5,72.0,373,Elena Rostova,Everest Spices
+INV-10674,Aashirvaad Shudh Chakki Atta 5kg,2026-05-29,260.0,2,520.0,93.6,225.0,429,Hannah Abbott,ITC Depot
+INV-10321,Amul Taaza Milk 1L,2026-06-27,66.0,4,264.0,47.52,58.0,469,Charlie Brown,Amul Distributor
+INV-10786,Surf Excel Easy Wash 1kg,2026-07-07,140.0,3,420.0,75.6,110.0,466,Fiona Gallagher,HUL Depot
+INV-10504,Cadbury Dairy Milk 50g,2026-06-18,100.0,1,100.0,18.0,80.0,492,Jane Doe,Cadbury Mondelez
+INV-10035,Tata Tea Premium 250g,2026-06-26,150.0,9,1350.0,243.0,128.0,384,Ian Malcolm,Tata Consumer Dist
+INV-10769,Amul Taaza Milk 1L,2026-06-16,66.0,7,462.0,83.16,58.0,225,Fiona Gallagher,Amul Distributor
+INV-10430,Surf Excel Easy Wash 1kg,2026-06-29,140.0,6,840.0,151.2,110.0,336,Alice Smith,HUL Depot
+INV-10391,Haldiram Bhujia 150g,2026-06-19,50.0,4,200.0,36.0,42.0,282,John Doe,Haldiram Foods
+INV-10287,Everest Garam Masala 100g,2026-07-12,85.0,8,680.0,122.4,72.0,85,Kevin Malone,Everest Spices
+INV-10751,Everest Garam Masala 100g,2026-07-05,85.0,10,850.0,153.0,72.0,298,Alice Smith,Everest Spices
+INV-10011,Tata Salt 1kg,2026-06-03,28.0,1,28.0,5.04,22.0,23,Amey Pandit,Tata Consumer Dist
+INV-10630,Haldiram Bhujia 150g,2026-07-01,50.0,7,350.0,63.0,42.0,402,Alice Smith,Haldiram Foods
+INV-10346,Aashirvaad Shudh Chakki Atta 5kg,2026-07-02,260.0,9,2340.0,421.2,225.0,98,Amey Pandit,ITC Depot
+INV-10051,Dettol Liquid Handwash 200ml,2026-06-24,99.0,9,891.0,160.38,82.0,130,George Costanza,Reckitt Warehouse
+INV-10616,Aashirvaad Shudh Chakki Atta 5kg,2026-07-10,260.0,6,1560.0,280.8,225.0,117,Michael Scott,ITC Depot
+INV-10419,Amul Butter 500g,2026-06-06,275.0,8,2200.0,396.0,240.0,228,Dave Wilson,Amul Distributor
+INV-10371,Everest Garam Masala 100g,2026-07-02,85.0,9,765.0,137.7,72.0,200,Michael Scott,Everest Spices
+INV-10119,Surf Excel Easy Wash 1kg,2026-07-02,140.0,6,840.0,151.2,110.0,471,Elena Rostova,HUL Depot
+INV-10273,Tata Tea Premium 250g,2026-06-11,150.0,3,450.0,81.0,128.0,343,Jane Doe,Tata Consumer Dist
+INV-10460,Tata Salt 1kg,2026-06-15,28.0,1,28.0,5.04,22.0,371,Kevin Malone,Tata Consumer Dist
+INV-10241,Tata Tea Premium 250g,2026-07-05,150.0,8,1200.0,216.0,128.0,425,Alice Smith,Tata Consumer Dist
+INV-10574,Maggi 2-Min Noodles 70g,2026-06-23,14.0,5,70.0,12.6,11.5,372,Bob Jones,Nestle Warehouse
+INV-10411,Amul Butter 500g,2026-06-25,275.0,9,2475.0,445.5,240.0,403,Kevin Malone,Amul Distributor
+INV-10682,Everest Garam Masala 100g,2026-06-02,85.0,4,340.0,61.2,72.0,234,Lisa Simpson,Everest Spices
+INV-10344,Maggi 2-Min Noodles 70g,2026-06-16,14.0,4,56.0,10.08,11.5,263,Michael Scott,Nestle Warehouse
+INV-10192,Haldiram Bhujia 150g,2026-07-03,50.0,5,250.0,45.0,42.0,303,Amey Pandit,Haldiram Foods
+INV-10211,Britannia Good Day 150g,2026-06-23,40.0,1,40.0,7.2,34.0,136,Ian Malcolm,Britannia Logistics
+INV-10266,Maggi 2-Min Noodles 70g,2026-06-23,14.0,5,70.0,12.6,11.5,457,Elena Rostova,Nestle Warehouse
+INV-10669,Britannia Marie Gold 250g,2026-06-12,30.0,10,300.0,54.0,25.0,346,Lisa Simpson,Britannia Logistics
+INV-10038,Britannia Good Day 150g,2026-06-28,40.0,9,360.0,64.8,34.0,207,John Doe,Britannia Logistics
+INV-10340,Tata Tea Premium 250g,2026-06-22,150.0,5,750.0,135.0,128.0,418,Ian Malcolm,Tata Consumer Dist
+INV-10076,Everest Garam Masala 100g,2026-06-28,85.0,10,850.0,153.0,72.0,80,Lisa Simpson,Everest Spices
+INV-10516,Britannia Good Day 150g,2026-06-26,40.0,4,160.0,28.8,34.0,96,Bob Jones,Britannia Logistics
+INV-10265,Tata Salt 1kg,2026-05-31,28.0,2,56.0,10.08,22.0,133,Ian Malcolm,Tata Consumer Dist
+INV-10731,Haldiram Bhujia 150g,2026-06-13,50.0,3,150.0,27.0,42.0,63,Elena Rostova,Haldiram Foods
+INV-10433,Britannia Good Day 150g,2026-06-29,40.0,1,40.0,7.2,34.0,36,Elena Rostova,Britannia Logistics
+INV-10041,Fortune Soya Health Oil 1L,2026-07-05,165.0,4,660.0,118.8,142.0,307,John Doe,Adani Wilmar
+INV-10607,Britannia Marie Gold 250g,2026-06-02,30.0,2,60.0,10.8,25.0,35,Alice Smith,Britannia Logistics
+INV-10237,Aashirvaad Shudh Chakki Atta 5kg,2026-06-08,260.0,5,1300.0,234.0,225.0,436,Alice Smith,ITC Depot
+INV-10624,Maggi 2-Min Noodles 70g,2026-06-13,14.0,6,84.0,15.12,11.5,158,George Costanza,Nestle Warehouse
+INV-10748,Maggi 2-Min Noodles 70g,2026-06-04,14.0,3,42.0,7.56,11.5,304,Amey Pandit,Nestle Warehouse
+INV-10768,Coca-Cola 1.25L,2026-06-10,65.0,2,130.0,23.4,50.0,235,Dave Wilson,Coca-Cola Bottling
+INV-10731,Surf Excel Easy Wash 1kg,2026-06-13,140.0,7,980.0,176.4,110.0,373,Elena Rostova,HUL Depot
+INV-10284,Amul Butter 500g,2026-06-02,275.0,1,275.0,49.5,240.0,360,John Doe,Amul Distributor
+INV-10251,Everest Garam Masala 100g,2026-07-06,85.0,9,765.0,137.7,72.0,211,Dave Wilson,Everest Spices
+INV-10574,Maggi 2-Min Noodles 70g,2026-06-23,14.0,2,28.0,5.04,11.5,242,Bob Jones,Nestle Warehouse
+INV-10167,Cadbury Dairy Milk 50g,2026-06-30,100.0,4,400.0,72.0,80.0,256,Elena Rostova,Cadbury Mondelez
+INV-10254,Tata Tea Premium 250g,2026-06-09,150.0,5,750.0,135.0,128.0,494,John Doe,Tata Consumer Dist
+INV-10500,Fortune Soya Health Oil 1L,2026-07-03,165.0,10,1650.0,297.0,142.0,407,Charlie Brown,Adani Wilmar
+INV-10666,Amul Butter 500g,2026-06-27,275.0,8,2200.0,396.0,240.0,335,Ian Malcolm,Amul Distributor
+INV-10199,Haldiram Bhujia 150g,2026-06-07,50.0,8,400.0,72.0,42.0,295,Jane Doe,Haldiram Foods
+INV-10049,Britannia Good Day 150g,2026-05-30,40.0,1,40.0,7.2,34.0,128,Charlie Brown,Britannia Logistics
+INV-10581,Britannia Good Day 150g,2026-06-05,40.0,1,40.0,7.2,34.0,24,Charlie Brown,Britannia Logistics
+INV-10613,Everest Garam Masala 100g,2026-07-06,85.0,6,510.0,91.8,72.0,443,Ian Malcolm,Everest Spices
+INV-10503,Tata Tea Premium 250g,2026-07-08,150.0,2,300.0,54.0,128.0,83,Hannah Abbott,Tata Consumer Dist
+INV-10324,Britannia Good Day 150g,2026-07-06,40.0,2,80.0,14.4,34.0,14,Amey Pandit,Britannia Logistics
+INV-10735,Surf Excel Easy Wash 1kg,2026-07-12,140.0,9,1260.0,226.8,110.0,485,Michael Scott,HUL Depot
+INV-10688,Fortune Soya Health Oil 1L,2026-07-01,165.0,2,330.0,59.4,142.0,172,Dave Wilson,Adani Wilmar
+INV-10573,Britannia Marie Gold 250g,2026-06-26,30.0,8,240.0,43.2,25.0,363,Fiona Gallagher,Britannia Logistics
+INV-10265,Dettol Liquid Handwash 200ml,2026-05-31,99.0,3,297.0,53.46,82.0,96,Ian Malcolm,Reckitt Warehouse
+INV-10471,Coca-Cola 1.25L,2026-06-29,65.0,4,260.0,46.8,50.0,206,John Doe,Coca-Cola Bottling
+INV-10606,Fortune Soya Health Oil 1L,2026-06-28,165.0,5,825.0,148.5,142.0,300,Amey Pandit,Adani Wilmar
+INV-10366,Coca-Cola 1.25L,2026-06-29,65.0,10,650.0,117.0,50.0,54,Elena Rostova,Coca-Cola Bottling
+INV-10036,Amul Butter 500g,2026-06-24,275.0,1,275.0,49.5,240.0,264,Jane Doe,Amul Distributor
+INV-10355,Amul Taaza Milk 1L,2026-07-06,66.0,2,132.0,23.76,58.0,257,Ian Malcolm,Amul Distributor
+INV-10280,Cadbury Dairy Milk 50g,2026-07-10,100.0,6,600.0,108.0,80.0,106,Alice Smith,Cadbury Mondelez
+INV-10307,Tata Salt 1kg,2026-06-02,28.0,8,224.0,40.32,22.0,188,Kevin Malone,Tata Consumer Dist
+INV-10199,Coca-Cola 1.25L,2026-06-07,65.0,6,390.0,70.2,50.0,472,Jane Doe,Coca-Cola Bottling
+INV-10628,Tata Salt 1kg,2026-06-16,28.0,7,196.0,35.28,22.0,298,George Costanza,Tata Consumer Dist
+INV-10661,Amul Taaza Milk 1L,2026-06-27,66.0,5,330.0,59.4,58.0,315,George Costanza,Amul Distributor
+INV-10234,Haldiram Bhujia 150g,2026-07-03,50.0,7,350.0,63.0,42.0,135,Hannah Abbott,Haldiram Foods
+INV-10129,Aashirvaad Shudh Chakki Atta 5kg,2026-07-09,260.0,4,1040.0,187.2,225.0,154,Fiona Gallagher,ITC Depot
+INV-10437,Tata Salt 1kg,2026-07-01,28.0,3,84.0,15.12,22.0,158,Amey Pandit,Tata Consumer Dist
+INV-10132,Britannia Marie Gold 250g,2026-06-20,30.0,8,240.0,43.2,25.0,286,Fiona Gallagher,Britannia Logistics
+INV-10396,Amul Taaza Milk 1L,2026-07-04,66.0,3,198.0,35.64,58.0,310,Lisa Simpson,Amul Distributor
+INV-10060,Fortune Soya Health Oil 1L,2026-07-05,165.0,1,165.0,29.7,142.0,67,Alice Smith,Adani Wilmar
+INV-10466,Amul Taaza Milk 1L,2026-06-28,66.0,4,264.0,47.52,58.0,208,Alice Smith,Amul Distributor
+INV-10529,Maggi 2-Min Noodles 70g,2026-06-03,14.0,6,84.0,15.12,11.5,495,Jane Doe,Nestle Warehouse
+INV-10052,Surf Excel Easy Wash 1kg,2026-07-12,140.0,9,1260.0,226.8,110.0,108,Michael Scott,HUL Depot
+INV-10578,Maggi 2-Min Noodles 70g,2026-07-06,14.0,6,84.0,15.12,11.5,15,John Doe,Nestle Warehouse
+INV-10366,Aashirvaad Shudh Chakki Atta 5kg,2026-06-29,260.0,1,260.0,46.8,225.0,265,Elena Rostova,ITC Depot
+INV-10115,Maggi 2-Min Noodles 70g,2026-06-15,14.0,2,28.0,5.04,11.5,378,Ian Malcolm,Nestle Warehouse
+INV-10449,Tata Salt 1kg,2026-06-07,28.0,6,168.0,30.24,22.0,72,Dave Wilson,Tata Consumer Dist
+INV-10194,Britannia Marie Gold 250g,2026-06-25,30.0,2,60.0,10.8,25.0,263,Fiona Gallagher,Britannia Logistics
+INV-10473,Amul Taaza Milk 1L,2026-06-15,66.0,3,198.0,35.64,58.0,36,Amey Pandit,Amul Distributor
+INV-10260,Amul Taaza Milk 1L,2026-06-12,66.0,9,594.0,106.92,58.0,300,George Costanza,Amul Distributor
+INV-10192,Haldiram Bhujia 150g,2026-07-03,50.0,9,450.0,81.0,42.0,42,Amey Pandit,Haldiram Foods
+INV-10242,Maggi 2-Min Noodles 70g,2026-06-23,14.0,5,70.0,12.6,11.5,288,John Doe,Nestle Warehouse
+INV-10437,Tata Tea Premium 250g,2026-07-01,150.0,8,1200.0,216.0,128.0,205,Amey Pandit,Tata Consumer Dist
+INV-10511,Surf Excel Easy Wash 1kg,2026-06-10,140.0,10,1400.0,252.0,110.0,168,Michael Scott,HUL Depot
+INV-10560,Maggi 2-Min Noodles 70g,2026-06-14,14.0,1,14.0,2.52,11.5,157,John Doe,Nestle Warehouse
+INV-10459,Surf Excel Easy Wash 1kg,2026-06-18,140.0,1,140.0,25.2,110.0,66,Jane Doe,HUL Depot
+INV-10116,Coca-Cola 1.25L,2026-06-12,65.0,2,130.0,23.4,50.0,309,Hannah Abbott,Coca-Cola Bottling
+INV-10380,Fortune Soya Health Oil 1L,2026-07-10,165.0,5,825.0,148.5,142.0,214,Charlie Brown,Adani Wilmar
+INV-10481,Britannia Good Day 150g,2026-06-30,40.0,6,240.0,43.2,34.0,193,Ian Malcolm,Britannia Logistics
+INV-10612,Coca-Cola 1.25L,2026-06-10,65.0,9,585.0,105.3,50.0,155,Elena Rostova,Coca-Cola Bottling
+INV-10299,Haldiram Bhujia 150g,2026-06-05,50.0,5,250.0,45.0,42.0,327,Bob Jones,Haldiram Foods
+INV-10763,Surf Excel Easy Wash 1kg,2026-06-05,140.0,4,560.0,100.8,110.0,138,Ian Malcolm,HUL Depot
+INV-10126,Tata Salt 1kg,2026-07-06,28.0,5,140.0,25.2,22.0,285,Kevin Malone,Tata Consumer Dist
+INV-10119,Cadbury Dairy Milk 50g,2026-07-02,100.0,4,400.0,72.0,80.0,250,Elena Rostova,Cadbury Mondelez
+INV-10569,Surf Excel Easy Wash 1kg,2026-06-08,140.0,8,1120.0,201.6,110.0,191,Dave Wilson,HUL Depot
+INV-10578,Amul Butter 500g,2026-07-06,275.0,2,550.0,99.0,240.0,285,John Doe,Amul Distributor
+INV-10248,Cadbury Dairy Milk 50g,2026-06-16,100.0,10,1000.0,180.0,80.0,388,Fiona Gallagher,Cadbury Mondelez
+INV-10670,Maggi 2-Min Noodles 70g,2026-07-04,14.0,1,14.0,2.52,11.5,409,Bob Jones,Nestle Warehouse
+INV-10446,Tata Salt 1kg,2026-07-11,28.0,6,168.0,30.24,22.0,42,Ian Malcolm,Tata Consumer Dist
+INV-10183,Britannia Marie Gold 250g,2026-07-06,30.0,10,300.0,54.0,25.0,495,Alice Smith,Britannia Logistics
+INV-10731,Maggi 2-Min Noodles 70g,2026-06-13,14.0,9,126.0,22.68,11.5,356,Elena Rostova,Nestle Warehouse
+INV-10423,Tata Salt 1kg,2026-06-25,28.0,9,252.0,45.36,22.0,347,Ian Malcolm,Tata Consumer Dist
+INV-10199,Britannia Marie Gold 250g,2026-06-07,30.0,4,120.0,21.6,25.0,479,Jane Doe,Britannia Logistics
+INV-10375,Cadbury Dairy Milk 50g,2026-05-30,100.0,8,800.0,144.0,80.0,144,Alice Smith,Cadbury Mondelez
+INV-10001,Tata Tea Premium 250g,2026-06-07,150.0,3,450.0,81.0,128.0,257,Kevin Malone,Tata Consumer Dist
+INV-10004,Tata Tea Premium 250g,2026-06-09,150.0,2,300.0,54.0,128.0,21,Lisa Simpson,Tata Consumer Dist
+INV-10041,Tata Tea Premium 250g,2026-07-05,150.0,2,300.0,54.0,128.0,223,John Doe,Tata Consumer Dist
+INV-10042,Britannia Marie Gold 250g,2026-06-17,30.0,7,210.0,37.8,25.0,383,Bob Jones,Britannia Logistics
+INV-10122,Britannia Good Day 150g,2026-06-23,40.0,1,40.0,7.2,34.0,126,Bob Jones,Britannia Logistics
+INV-10682,Maggi 2-Min Noodles 70g,2026-06-02,14.0,10,140.0,25.2,11.5,82,Lisa Simpson,Nestle Warehouse
+INV-10443,Coca-Cola 1.25L,2026-06-26,65.0,1,65.0,11.7,50.0,373,Hannah Abbott,Coca-Cola Bottling
+INV-10526,Tata Tea Premium 250g,2026-06-24,150.0,1,150.0,27.0,128.0,230,Elena Rostova,Tata Consumer Dist
+INV-10734,Aashirvaad Shudh Chakki Atta 5kg,2026-06-25,260.0,4,1040.0,187.2,225.0,186,Alice Smith,ITC Depot
+INV-10235,Amul Butter 500g,2026-06-17,275.0,7,1925.0,346.5,240.0,346,George Costanza,Amul Distributor
+INV-10354,Tata Tea Premium 250g,2026-07-04,150.0,4,600.0,108.0,128.0,381,Hannah Abbott,Tata Consumer Dist
+INV-10359,Aashirvaad Shudh Chakki Atta 5kg,2026-06-21,260.0,1,260.0,46.8,225.0,50,Fiona Gallagher,ITC Depot
+INV-10666,Haldiram Bhujia 150g,2026-06-27,50.0,8,400.0,72.0,42.0,489,Ian Malcolm,Haldiram Foods
+INV-10560,Coca-Cola 1.25L,2026-06-14,65.0,10,650.0,117.0,50.0,212,John Doe,Coca-Cola Bottling
+INV-10190,Fortune Soya Health Oil 1L,2026-07-07,165.0,4,660.0,118.8,142.0,194,Alice Smith,Adani Wilmar
+INV-10437,Britannia Marie Gold 250g,2026-07-01,30.0,2,60.0,10.8,25.0,318,Amey Pandit,Britannia Logistics
+INV-10287,Dettol Liquid Handwash 200ml,2026-07-12,99.0,5,495.0,89.1,82.0,201,Kevin Malone,Reckitt Warehouse
+INV-10380,Amul Taaza Milk 1L,2026-07-10,66.0,3,198.0,35.64,58.0,449,Charlie Brown,Amul Distributor
+INV-10482,Cadbury Dairy Milk 50g,2026-06-11,100.0,8,800.0,144.0,80.0,120,Jane Doe,Cadbury Mondelez
+INV-10294,Amul Taaza Milk 1L,2026-06-30,66.0,7,462.0,83.16,58.0,135,Amey Pandit,Amul Distributor
+INV-10685,Aashirvaad Shudh Chakki Atta 5kg,2026-07-02,260.0,3,780.0,140.4,225.0,286,Charlie Brown,ITC Depot
+INV-10136,Amul Butter 500g,2026-07-09,275.0,4,1100.0,198.0,240.0,375,Amey Pandit,Amul Distributor
+INV-10770,Aashirvaad Shudh Chakki Atta 5kg,2026-06-12,260.0,8,2080.0,374.4,225.0,47,John Doe,ITC Depot
+INV-10558,Everest Garam Masala 100g,2026-06-28,85.0,5,425.0,76.5,72.0,20,Charlie Brown,Everest Spices
+INV-10741,Maggi 2-Min Noodles 70g,2026-06-04,14.0,10,140.0,25.2,11.5,43,Ian Malcolm,Nestle Warehouse
+INV-10043,Tata Tea Premium 250g,2026-06-17,150.0,10,1500.0,270.0,128.0,47,Dave Wilson,Tata Consumer Dist
+INV-10363,Amul Butter 500g,2026-06-24,275.0,10,2750.0,495.0,240.0,322,Fiona Gallagher,Amul Distributor
+INV-10766,Coca-Cola 1.25L,2026-06-02,65.0,4,260.0,46.8,50.0,289,Elena Rostova,Coca-Cola Bottling
+INV-10237,Amul Taaza Milk 1L,2026-06-08,66.0,1,66.0,11.88,58.0,196,Alice Smith,Amul Distributor
+INV-10227,Britannia Marie Gold 250g,2026-06-19,30.0,5,150.0,27.0,25.0,415,Fiona Gallagher,Britannia Logistics
+INV-10711,Fortune Soya Health Oil 1L,2026-07-08,165.0,7,1155.0,207.9,142.0,178,George Costanza,Adani Wilmar
+INV-10728,Amul Butter 500g,2026-06-30,275.0,4,1100.0,198.0,240.0,262,Bob Jones,Amul Distributor
+INV-10653,Britannia Marie Gold 250g,2026-06-03,30.0,2,60.0,10.8,25.0,135,Lisa Simpson,Britannia Logistics
+INV-10368,Maggi 2-Min Noodles 70g,2026-05-30,14.0,10,140.0,25.2,11.5,60,Lisa Simpson,Nestle Warehouse
+INV-10426,Everest Garam Masala 100g,2026-06-09,85.0,4,340.0,61.2,72.0,125,Bob Jones,Everest Spices
+INV-10418,Amul Taaza Milk 1L,2026-07-07,66.0,2,132.0,23.76,58.0,227,Michael Scott,Amul Distributor
+INV-10657,Fortune Soya Health Oil 1L,2026-06-16,165.0,4,660.0,118.8,142.0,95,Lisa Simpson,Adani Wilmar
+INV-10396,Surf Excel Easy Wash 1kg,2026-07-04,140.0,3,420.0,75.6,110.0,215,Lisa Simpson,HUL Depot
+INV-10566,Dettol Liquid Handwash 200ml,2026-06-19,99.0,9,891.0,160.38,82.0,489,John Doe,Reckitt Warehouse
+INV-10539,Britannia Good Day 150g,2026-05-30,40.0,7,280.0,50.4,34.0,177,Lisa Simpson,Britannia Logistics
+INV-10683,Haldiram Bhujia 150g,2026-06-20,50.0,7,350.0,63.0,42.0,120,John Doe,Haldiram Foods
+INV-10112,Haldiram Bhujia 150g,2026-06-16,50.0,8,400.0,72.0,42.0,42,Elena Rostova,Haldiram Foods
+INV-10452,Surf Excel Easy Wash 1kg,2026-07-02,140.0,1,140.0,25.2,110.0,186,John Doe,HUL Depot
+INV-10048,Fortune Soya Health Oil 1L,2026-05-31,165.0,5,825.0,148.5,142.0,417,George Costanza,Adani Wilmar
+INV-10342,Coca-Cola 1.25L,2026-06-26,65.0,8,520.0,93.6,50.0,177,Michael Scott,Coca-Cola Bottling
+INV-10585,Britannia Marie Gold 250g,2026-06-21,30.0,2,60.0,10.8,25.0,286,Alice Smith,Britannia Logistics
+INV-10495,Coca-Cola 1.25L,2026-06-24,65.0,8,520.0,93.6,50.0,87,Jane Doe,Coca-Cola Bottling
+INV-10461,Aashirvaad Shudh Chakki Atta 5kg,2026-07-09,260.0,3,780.0,140.4,225.0,214,Amey Pandit,ITC Depot
+INV-10798,Britannia Marie Gold 250g,2026-07-01,30.0,3,90.0,16.2,25.0,370,Jane Doe,Britannia Logistics
+INV-10748,Surf Excel Easy Wash 1kg,2026-06-04,140.0,7,980.0,176.4,110.0,140,Amey Pandit,HUL Depot
+INV-10675,Coca-Cola 1.25L,2026-07-11,65.0,9,585.0,105.3,50.0,245,Fiona Gallagher,Coca-Cola Bottling
+INV-10767,Tata Salt 1kg,2026-07-08,28.0,8,224.0,40.32,22.0,68,John Doe,Tata Consumer Dist
+INV-10049,Tata Tea Premium 250g,2026-05-30,150.0,7,1050.0,189.0,128.0,236,Charlie Brown,Tata Consumer Dist
+INV-10525,Britannia Good Day 150g,2026-06-09,40.0,2,80.0,14.4,34.0,398,Alice Smith,Britannia Logistics
+INV-10581,Britannia Marie Gold 250g,2026-06-05,30.0,3,90.0,16.2,25.0,437,Charlie Brown,Britannia Logistics
+INV-10163,Everest Garam Masala 100g,2026-06-29,85.0,3,255.0,45.9,72.0,98,Alice Smith,Everest Spices
+INV-10725,Surf Excel Easy Wash 1kg,2026-07-02,140.0,3,420.0,75.6,110.0,179,Hannah Abbott,HUL Depot
+INV-10541,Britannia Good Day 150g,2026-07-05,40.0,5,200.0,36.0,34.0,277,John Doe,Britannia Logistics
+INV-10105,Aashirvaad Shudh Chakki Atta 5kg,2026-06-11,260.0,9,2340.0,421.2,225.0,175,Dave Wilson,ITC Depot
+INV-10629,Tata Salt 1kg,2026-07-06,28.0,4,112.0,20.16,22.0,456,Dave Wilson,Tata Consumer Dist
+INV-10251,Dettol Liquid Handwash 200ml,2026-07-06,99.0,9,891.0,160.38,82.0,455,Dave Wilson,Reckitt Warehouse
+INV-10086,Tata Salt 1kg,2026-06-11,28.0,2,56.0,10.08,22.0,497,Jane Doe,Tata Consumer Dist
+INV-10163,Coca-Cola 1.25L,2026-06-29,65.0,4,260.0,46.8,50.0,105,Alice Smith,Coca-Cola Bottling
+INV-10090,Surf Excel Easy Wash 1kg,2026-07-03,140.0,2,280.0,50.4,110.0,399,George Costanza,HUL Depot
+INV-10516,Maggi 2-Min Noodles 70g,2026-06-26,14.0,7,98.0,17.64,11.5,220,Bob Jones,Nestle Warehouse
+INV-10694,Everest Garam Masala 100g,2026-06-08,85.0,3,255.0,45.9,72.0,445,Hannah Abbott,Everest Spices
+INV-10118,Coca-Cola 1.25L,2026-07-07,65.0,5,325.0,58.5,50.0,295,Elena Rostova,Coca-Cola Bottling
+INV-10040,Coca-Cola 1.25L,2026-07-01,65.0,5,325.0,58.5,50.0,386,George Costanza,Coca-Cola Bottling
+INV-10695,Everest Garam Masala 100g,2026-07-04,85.0,4,340.0,61.2,72.0,379,Dave Wilson,Everest Spices
+INV-10408,Aashirvaad Shudh Chakki Atta 5kg,2026-06-03,260.0,7,1820.0,327.6,225.0,369,Amey Pandit,ITC Depot
+INV-10061,Cadbury Dairy Milk 50g,2026-06-02,100.0,4,400.0,72.0,80.0,84,Dave Wilson,Cadbury Mondelez
+INV-10592,Coca-Cola 1.25L,2026-06-21,65.0,4,260.0,46.8,50.0,43,Ian Malcolm,Coca-Cola Bottling
+INV-10501,Fortune Soya Health Oil 1L,2026-06-11,165.0,8,1320.0,237.6,142.0,232,Ian Malcolm,Adani Wilmar
+INV-10597,Cadbury Dairy Milk 50g,2026-06-06,100.0,9,900.0,162.0,80.0,492,Michael Scott,Cadbury Mondelez
+INV-10793,Aashirvaad Shudh Chakki Atta 5kg,2026-06-15,260.0,2,520.0,93.6,225.0,262,Amey Pandit,ITC Depot
+INV-10293,Aashirvaad Shudh Chakki Atta 5kg,2026-06-16,260.0,7,1820.0,327.6,225.0,305,Fiona Gallagher,ITC Depot
+INV-10174,Aashirvaad Shudh Chakki Atta 5kg,2026-06-05,260.0,9,2340.0,421.2,225.0,195,Hannah Abbott,ITC Depot
+INV-10232,Surf Excel Easy Wash 1kg,2026-06-22,140.0,7,980.0,176.4,110.0,293,Bob Jones,HUL Depot
+INV-10455,Cadbury Dairy Milk 50g,2026-07-10,100.0,4,400.0,72.0,80.0,382,Amey Pandit,Cadbury Mondelez
+INV-10297,Britannia Good Day 150g,2026-06-25,40.0,4,160.0,28.8,34.0,170,Kevin Malone,Britannia Logistics
+INV-10018,Amul Taaza Milk 1L,2026-06-03,66.0,3,198.0,35.64,58.0,92,Hannah Abbott,Amul Distributor
+INV-10026,Cadbury Dairy Milk 50g,2026-06-11,100.0,7,700.0,126.0,80.0,188,Ian Malcolm,Cadbury Mondelez
+INV-10366,Surf Excel Easy Wash 1kg,2026-06-29,140.0,4,560.0,100.8,110.0,427,Elena Rostova,HUL Depot
+INV-10048,Tata Salt 1kg,2026-05-31,28.0,8,224.0,40.32,22.0,152,George Costanza,Tata Consumer Dist
+INV-10018,Aashirvaad Shudh Chakki Atta 5kg,2026-06-03,260.0,8,2080.0,374.4,225.0,78,Hannah Abbott,ITC Depot
+INV-10278,Tata Salt 1kg,2026-07-10,28.0,9,252.0,45.36,22.0,288,Fiona Gallagher,Tata Consumer Dist
+INV-10723,Surf Excel Easy Wash 1kg,2026-06-16,140.0,3,420.0,75.6,110.0,95,Hannah Abbott,HUL Depot
+INV-10735,Aashirvaad Shudh Chakki Atta 5kg,2026-07-12,260.0,7,1820.0,327.6,225.0,67,Michael Scott,ITC Depot
+INV-10219,Tata Tea Premium 250g,2026-06-07,150.0,9,1350.0,243.0,128.0,345,Jane Doe,Tata Consumer Dist
+INV-10332,Aashirvaad Shudh Chakki Atta 5kg,2026-06-02,260.0,8,2080.0,374.4,225.0,45,Fiona Gallagher,ITC Depot
+INV-10065,Aashirvaad Shudh Chakki Atta 5kg,2026-06-27,260.0,3,780.0,140.4,225.0,426,Alice Smith,ITC Depot
+INV-10407,Fortune Soya Health Oil 1L,2026-06-16,165.0,9,1485.0,267.3,142.0,110,Michael Scott,Adani Wilmar
+INV-10172,Britannia Marie Gold 250g,2026-06-10,30.0,9,270.0,48.6,25.0,462,George Costanza,Britannia Logistics
+INV-10454,Cadbury Dairy Milk 50g,2026-07-09,100.0,1,100.0,18.0,80.0,135,George Costanza,Cadbury Mondelez
+INV-10106,Amul Taaza Milk 1L,2026-07-02,66.0,2,132.0,23.76,58.0,295,Michael Scott,Amul Distributor
+INV-10042,Everest Garam Masala 100g,2026-06-17,85.0,5,425.0,76.5,72.0,131,Bob Jones,Everest Spices
+INV-10252,Coca-Cola 1.25L,2026-06-14,65.0,3,195.0,35.1,50.0,412,Charlie Brown,Coca-Cola Bottling
+INV-10129,Amul Taaza Milk 1L,2026-07-09,66.0,10,660.0,118.8,58.0,197,Fiona Gallagher,Amul Distributor
+INV-10476,Amul Taaza Milk 1L,2026-06-07,66.0,9,594.0,106.92,58.0,471,John Doe,Amul Distributor
+INV-10624,Coca-Cola 1.25L,2026-06-13,65.0,8,520.0,93.6,50.0,58,George Costanza,Coca-Cola Bottling
+INV-10513,Fortune Soya Health Oil 1L,2026-06-11,165.0,3,495.0,89.1,142.0,23,Amey Pandit,Adani Wilmar
+INV-10733,Amul Taaza Milk 1L,2026-06-01,66.0,7,462.0,83.16,58.0,52,Bob Jones,Amul Distributor
+INV-10716,Everest Garam Masala 100g,2026-07-02,85.0,1,85.0,15.3,72.0,105,Dave Wilson,Everest Spices
+INV-10027,Tata Tea Premium 250g,2026-06-20,150.0,8,1200.0,216.0,128.0,119,Lisa Simpson,Tata Consumer Dist
+INV-10302,Fortune Soya Health Oil 1L,2026-06-12,165.0,2,330.0,59.4,142.0,91,Hannah Abbott,Adani Wilmar
+INV-10402,Maggi 2-Min Noodles 70g,2026-07-10,14.0,6,84.0,15.12,11.5,120,Charlie Brown,Nestle Warehouse
+INV-10077,Tata Tea Premium 250g,2026-07-11,150.0,9,1350.0,243.0,128.0,154,Jane Doe,Tata Consumer Dist
+INV-10176,Tata Tea Premium 250g,2026-07-07,150.0,4,600.0,108.0,128.0,114,Kevin Malone,Tata Consumer Dist
+INV-10454,Tata Tea Premium 250g,2026-07-09,150.0,8,1200.0,216.0,128.0,327,George Costanza,Tata Consumer Dist
+INV-10557,Britannia Good Day 150g,2026-06-21,40.0,6,240.0,43.2,34.0,364,Elena Rostova,Britannia Logistics
+INV-10348,Britannia Marie Gold 250g,2026-06-21,30.0,9,270.0,48.6,25.0,233,Hannah Abbott,Britannia Logistics
+INV-10253,Aashirvaad Shudh Chakki Atta 5kg,2026-07-12,260.0,7,1820.0,327.6,225.0,358,Lisa Simpson,ITC Depot
+INV-10562,Fortune Soya Health Oil 1L,2026-06-27,165.0,5,825.0,148.5,142.0,227,Alice Smith,Adani Wilmar
+INV-10288,Tata Tea Premium 250g,2026-05-30,150.0,5,750.0,135.0,128.0,415,Michael Scott,Tata Consumer Dist
+INV-10196,Dettol Liquid Handwash 200ml,2026-07-09,99.0,2,198.0,35.64,82.0,181,Bob Jones,Reckitt Warehouse
+INV-10587,Fortune Soya Health Oil 1L,2026-06-19,165.0,8,1320.0,237.6,142.0,313,Bob Jones,Adani Wilmar
+INV-10687,Maggi 2-Min Noodles 70g,2026-05-29,14.0,8,112.0,20.16,11.5,187,Kevin Malone,Nestle Warehouse
+INV-10660,Britannia Good Day 150g,2026-06-02,40.0,8,320.0,57.6,34.0,43,Amey Pandit,Britannia Logistics
+INV-10532,Britannia Marie Gold 250g,2026-05-30,30.0,8,240.0,43.2,25.0,223,Dave Wilson,Britannia Logistics
+INV-10638,Surf Excel Easy Wash 1kg,2026-07-04,140.0,2,280.0,50.4,110.0,403,John Doe,HUL Depot
+INV-10478,Surf Excel Easy Wash 1kg,2026-06-30,140.0,10,1400.0,252.0,110.0,377,Kevin Malone,HUL Depot
+INV-10195,Amul Butter 500g,2026-06-13,275.0,7,1925.0,346.5,240.0,26,Bob Jones,Amul Distributor
+INV-10227,Tata Tea Premium 250g,2026-06-19,150.0,4,600.0,108.0,128.0,205,Fiona Gallagher,Tata Consumer Dist
+INV-10074,Surf Excel Easy Wash 1kg,2026-07-05,140.0,9,1260.0,226.8,110.0,251,Bob Jones,HUL Depot
+INV-10124,Amul Butter 500g,2026-06-03,275.0,8,2200.0,396.0,240.0,359,Dave Wilson,Amul Distributor
+INV-10138,Fortune Soya Health Oil 1L,2026-06-03,165.0,4,660.0,118.8,142.0,210,Bob Jones,Adani Wilmar
+INV-10297,Amul Taaza Milk 1L,2026-06-25,66.0,1,66.0,11.88,58.0,446,Kevin Malone,Amul Distributor
+INV-10017,Cadbury Dairy Milk 50g,2026-06-27,100.0,1,100.0,18.0,80.0,57,Dave Wilson,Cadbury Mondelez
+INV-10451,Britannia Good Day 150g,2026-07-12,40.0,4,160.0,28.8,34.0,42,Hannah Abbott,Britannia Logistics
+INV-10389,Britannia Marie Gold 250g,2026-06-28,30.0,2,60.0,10.8,25.0,89,Jane Doe,Britannia Logistics
+INV-10538,Haldiram Bhujia 150g,2026-06-24,50.0,9,450.0,81.0,42.0,268,Kevin Malone,Haldiram Foods
+INV-10017,Tata Tea Premium 250g,2026-06-27,150.0,1,150.0,27.0,128.0,82,Dave Wilson,Tata Consumer Dist
+INV-10172,Maggi 2-Min Noodles 70g,2026-06-10,14.0,6,84.0,15.12,11.5,496,George Costanza,Nestle Warehouse
+INV-10252,Coca-Cola 1.25L,2026-06-14,65.0,1,65.0,11.7,50.0,396,Charlie Brown,Coca-Cola Bottling
+INV-10361,Cadbury Dairy Milk 50g,2026-06-01,100.0,3,300.0,54.0,80.0,280,Charlie Brown,Cadbury Mondelez
+INV-10556,Tata Tea Premium 250g,2026-06-02,150.0,10,1500.0,270.0,128.0,337,John Doe,Tata Consumer Dist
+INV-10150,Coca-Cola 1.25L,2026-07-11,65.0,2,130.0,23.4,50.0,299,George Costanza,Coca-Cola Bottling
+INV-10542,Everest Garam Masala 100g,2026-07-06,85.0,9,765.0,137.7,72.0,261,Hannah Abbott,Everest Spices
+INV-10535,Tata Tea Premium 250g,2026-06-30,150.0,1,150.0,27.0,128.0,102,Lisa Simpson,Tata Consumer Dist
+INV-10263,Tata Salt 1kg,2026-06-07,28.0,9,252.0,45.36,22.0,198,Ian Malcolm,Tata Consumer Dist
+INV-10060,Coca-Cola 1.25L,2026-07-05,65.0,2,130.0,23.4,50.0,125,Alice Smith,Coca-Cola Bottling
+INV-10678,Dettol Liquid Handwash 200ml,2026-07-06,99.0,6,594.0,106.92,82.0,207,Amey Pandit,Reckitt Warehouse
+INV-10587,Britannia Marie Gold 250g,2026-06-19,30.0,3,90.0,16.2,25.0,76,Bob Jones,Britannia Logistics
+INV-10552,Fortune Soya Health Oil 1L,2026-06-02,165.0,3,495.0,89.1,142.0,68,Dave Wilson,Adani Wilmar
+INV-10032,Britannia Marie Gold 250g,2026-06-15,30.0,8,240.0,43.2,25.0,44,Fiona Gallagher,Britannia Logistics
+INV-10778,Coca-Cola 1.25L,2026-07-08,65.0,10,650.0,117.0,50.0,472,Elena Rostova,Coca-Cola Bottling
+INV-10477,Maggi 2-Min Noodles 70g,2026-06-25,14.0,4,56.0,10.08,11.5,337,Charlie Brown,Nestle Warehouse
+INV-10780,Amul Butter 500g,2026-06-12,275.0,4,1100.0,198.0,240.0,431,John Doe,Amul Distributor
+INV-10250,Britannia Good Day 150g,2026-06-20,40.0,3,120.0,21.6,34.0,353,Michael Scott,Britannia Logistics
+INV-10196,Amul Taaza Milk 1L,2026-07-09,66.0,1,66.0,11.88,58.0,481,Bob Jones,Amul Distributor
+INV-10408,Aashirvaad Shudh Chakki Atta 5kg,2026-06-03,260.0,3,780.0,140.4,225.0,284,Amey Pandit,ITC Depot
+INV-10676,Tata Tea Premium 250g,2026-06-07,150.0,2,300.0,54.0,128.0,254,George Costanza,Tata Consumer Dist
+INV-10617,Coca-Cola 1.25L,2026-06-22,65.0,4,260.0,46.8,50.0,74,Dave Wilson,Coca-Cola Bottling
+INV-10210,Maggi 2-Min Noodles 70g,2026-06-30,14.0,8,112.0,20.16,11.5,337,Fiona Gallagher,Nestle Warehouse
+INV-10461,Amul Butter 500g,2026-07-09,275.0,9,2475.0,445.5,240.0,234,Amey Pandit,Amul Distributor
+INV-10097,Tata Salt 1kg,2026-07-02,28.0,1,28.0,5.04,22.0,136,Elena Rostova,Tata Consumer Dist
+INV-10152,Dettol Liquid Handwash 200ml,2026-06-20,99.0,10,990.0,178.2,82.0,139,Kevin Malone,Reckitt Warehouse
+INV-10695,Britannia Good Day 150g,2026-07-04,40.0,6,240.0,43.2,34.0,62,Dave Wilson,Britannia Logistics
+INV-10641,Everest Garam Masala 100g,2026-06-01,85.0,7,595.0,107.1,72.0,21,Hannah Abbott,Everest Spices
+INV-10290,Maggi 2-Min Noodles 70g,2026-06-18,14.0,5,70.0,12.6,11.5,361,John Doe,Nestle Warehouse
+INV-10783,Aashirvaad Shudh Chakki Atta 5kg,2026-06-16,260.0,1,260.0,46.8,225.0,319,Amey Pandit,ITC Depot
+INV-10356,Fortune Soya Health Oil 1L,2026-06-11,165.0,9,1485.0,267.3,142.0,13,Lisa Simpson,Adani Wilmar
+INV-10787,Cadbury Dairy Milk 50g,2026-07-01,100.0,6,600.0,108.0,80.0,230,Hannah Abbott,Cadbury Mondelez
+INV-10094,Fortune Soya Health Oil 1L,2026-07-03,165.0,8,1320.0,237.6,142.0,252,Kevin Malone,Adani Wilmar
+INV-10284,Britannia Marie Gold 250g,2026-06-02,30.0,4,120.0,21.6,25.0,89,John Doe,Britannia Logistics
+INV-10733,Surf Excel Easy Wash 1kg,2026-06-01,140.0,8,1120.0,201.6,110.0,468,Bob Jones,HUL Depot
+INV-10446,Dettol Liquid Handwash 200ml,2026-07-11,99.0,1,99.0,17.82,82.0,232,Ian Malcolm,Reckitt Warehouse
+INV-10658,Amul Taaza Milk 1L,2026-07-01,66.0,5,330.0,59.4,58.0,447,Lisa Simpson,Amul Distributor
+INV-10781,Amul Butter 500g,2026-07-07,275.0,10,2750.0,495.0,240.0,337,Alice Smith,Amul Distributor
+INV-10131,Tata Salt 1kg,2026-07-01,28.0,7,196.0,35.28,22.0,141,Amey Pandit,Tata Consumer Dist
+INV-10499,Coca-Cola 1.25L,2026-06-17,65.0,4,260.0,46.8,50.0,196,Jane Doe,Coca-Cola Bottling
+INV-10364,Maggi 2-Min Noodles 70g,2026-07-02,14.0,5,70.0,12.6,11.5,477,Amey Pandit,Nestle Warehouse
+INV-10623,Tata Salt 1kg,2026-06-07,28.0,8,224.0,40.32,22.0,269,Hannah Abbott,Tata Consumer Dist
+INV-10785,Amul Taaza Milk 1L,2026-06-04,66.0,8,528.0,95.04,58.0,153,Ian Malcolm,Amul Distributor
+INV-10346,Maggi 2-Min Noodles 70g,2026-07-02,14.0,10,140.0,25.2,11.5,449,Amey Pandit,Nestle Warehouse
+INV-10318,Amul Taaza Milk 1L,2026-07-05,66.0,5,330.0,59.4,58.0,191,Kevin Malone,Amul Distributor
+INV-10097,Cadbury Dairy Milk 50g,2026-07-02,100.0,8,800.0,144.0,80.0,273,Elena Rostova,Cadbury Mondelez
+INV-10773,Tata Salt 1kg,2026-06-30,28.0,9,252.0,45.36,22.0,297,Dave Wilson,Tata Consumer Dist
+INV-10516,Dettol Liquid Handwash 200ml,2026-06-26,99.0,4,396.0,71.28,82.0,296,Bob Jones,Reckitt Warehouse
+INV-10048,Surf Excel Easy Wash 1kg,2026-05-31,140.0,10,1400.0,252.0,110.0,102,George Costanza,HUL Depot
+INV-10171,Amul Butter 500g,2026-07-09,275.0,6,1650.0,297.0,240.0,250,Ian Malcolm,Amul Distributor
+INV-10090,Everest Garam Masala 100g,2026-07-03,85.0,10,850.0,153.0,72.0,132,George Costanza,Everest Spices
+INV-10209,Haldiram Bhujia 150g,2026-07-09,50.0,10,500.0,90.0,42.0,415,Lisa Simpson,Haldiram Foods
+INV-10518,Britannia Good Day 150g,2026-06-15,40.0,4,160.0,28.8,34.0,165,Charlie Brown,Britannia Logistics
+INV-10465,Fortune Soya Health Oil 1L,2026-07-08,165.0,5,825.0,148.5,142.0,470,Alice Smith,Adani Wilmar
+INV-10407,Britannia Good Day 150g,2026-06-16,40.0,5,200.0,36.0,34.0,188,Michael Scott,Britannia Logistics
+INV-10319,Maggi 2-Min Noodles 70g,2026-06-18,14.0,6,84.0,15.12,11.5,452,Charlie Brown,Nestle Warehouse
+INV-10114,Amul Taaza Milk 1L,2026-06-18,66.0,4,264.0,47.52,58.0,170,Michael Scott,Amul Distributor
+INV-10741,Britannia Good Day 150g,2026-06-04,40.0,5,200.0,36.0,34.0,305,Ian Malcolm,Britannia Logistics
+INV-10093,Dettol Liquid Handwash 200ml,2026-07-04,99.0,2,198.0,35.64,82.0,54,Hannah Abbott,Reckitt Warehouse
+INV-10045,Aashirvaad Shudh Chakki Atta 5kg,2026-06-07,260.0,8,2080.0,374.4,225.0,374,Elena Rostova,ITC Depot
+INV-10437,Cadbury Dairy Milk 50g,2026-07-01,100.0,2,200.0,36.0,80.0,172,Amey Pandit,Cadbury Mondelez
+INV-10110,Everest Garam Masala 100g,2026-06-10,85.0,7,595.0,107.1,72.0,294,Hannah Abbott,Everest Spices
+INV-10142,Haldiram Bhujia 150g,2026-07-09,50.0,9,450.0,81.0,42.0,321,John Doe,Haldiram Foods
+INV-10141,Aashirvaad Shudh Chakki Atta 5kg,2026-06-20,260.0,2,520.0,93.6,225.0,238,Kevin Malone,ITC Depot
+INV-10367,Fortune Soya Health Oil 1L,2026-06-22,165.0,1,165.0,29.7,142.0,451,Alice Smith,Adani Wilmar
+INV-10184,Tata Tea Premium 250g,2026-06-19,150.0,1,150.0,27.0,128.0,57,John Doe,Tata Consumer Dist
+INV-10343,Tata Tea Premium 250g,2026-06-04,150.0,9,1350.0,243.0,128.0,359,Michael Scott,Tata Consumer Dist
+INV-10624,Tata Salt 1kg,2026-06-13,28.0,2,56.0,10.08,22.0,110,George Costanza,Tata Consumer Dist
+INV-10395,Tata Salt 1kg,2026-06-07,28.0,3,84.0,15.12,22.0,154,George Costanza,Tata Consumer Dist
+INV-10015,Britannia Marie Gold 250g,2026-06-27,30.0,4,120.0,21.6,25.0,328,George Costanza,Britannia Logistics
+INV-10467,Amul Taaza Milk 1L,2026-07-01,66.0,6,396.0,71.28,58.0,382,Kevin Malone,Amul Distributor
+INV-10651,Dettol Liquid Handwash 200ml,2026-06-24,99.0,4,396.0,71.28,82.0,204,Elena Rostova,Reckitt Warehouse
+INV-10019,Coca-Cola 1.25L,2026-06-02,65.0,5,325.0,58.5,50.0,67,John Doe,Coca-Cola Bottling
+INV-10088,Maggi 2-Min Noodles 70g,2026-06-09,14.0,8,112.0,20.16,11.5,289,Jane Doe,Nestle Warehouse
+INV-10737,Amul Butter 500g,2026-06-18,275.0,2,550.0,99.0,240.0,341,Bob Jones,Amul Distributor
+INV-10668,Maggi 2-Min Noodles 70g,2026-06-03,14.0,3,42.0,7.56,11.5,134,Hannah Abbott,Nestle Warehouse
+INV-10758,Fortune Soya Health Oil 1L,2026-07-11,165.0,5,825.0,148.5,142.0,195,Lisa Simpson,Adani Wilmar
+INV-10657,Everest Garam Masala 100g,2026-06-16,85.0,3,255.0,45.9,72.0,401,Lisa Simpson,Everest Spices
+INV-10120,Surf Excel Easy Wash 1kg,2026-06-30,140.0,9,1260.0,226.8,110.0,495,Dave Wilson,HUL Depot
+INV-10127,Amul Butter 500g,2026-07-07,275.0,2,550.0,99.0,240.0,159,Dave Wilson,Amul Distributor
+INV-10376,Coca-Cola 1.25L,2026-06-15,65.0,2,130.0,23.4,50.0,253,Michael Scott,Coca-Cola Bottling
+INV-10143,Coca-Cola 1.25L,2026-07-11,65.0,5,325.0,58.5,50.0,451,Fiona Gallagher,Coca-Cola Bottling
+INV-10657,Tata Salt 1kg,2026-06-16,28.0,7,196.0,35.28,22.0,156,Lisa Simpson,Tata Consumer Dist
+INV-10302,Britannia Marie Gold 250g,2026-06-12,30.0,9,270.0,48.6,25.0,81,Hannah Abbott,Britannia Logistics
+INV-10131,Fortune Soya Health Oil 1L,2026-07-01,165.0,1,165.0,29.7,142.0,274,Amey Pandit,Adani Wilmar
+INV-10322,Aashirvaad Shudh Chakki Atta 5kg,2026-07-04,260.0,5,1300.0,234.0,225.0,273,Kevin Malone,ITC Depot
+INV-10721,Tata Salt 1kg,2026-06-13,28.0,6,168.0,30.24,22.0,335,Michael Scott,Tata Consumer Dist
+INV-10187,Coca-Cola 1.25L,2026-06-12,65.0,7,455.0,81.9,50.0,450,Bob Jones,Coca-Cola Bottling
+INV-10048,Amul Taaza Milk 1L,2026-05-31,66.0,10,660.0,118.8,58.0,441,George Costanza,Amul Distributor
+INV-10167,Amul Taaza Milk 1L,2026-06-30,66.0,9,594.0,106.92,58.0,499,Elena Rostova,Amul Distributor
+INV-10443,Haldiram Bhujia 150g,2026-06-26,50.0,7,350.0,63.0,42.0,432,Hannah Abbott,Haldiram Foods
+INV-10516,Fortune Soya Health Oil 1L,2026-06-26,165.0,4,660.0,118.8,142.0,344,Bob Jones,Adani Wilmar
+INV-10247,Cadbury Dairy Milk 50g,2026-05-30,100.0,3,300.0,54.0,80.0,380,Amey Pandit,Cadbury Mondelez
+INV-10457,Britannia Marie Gold 250g,2026-06-26,30.0,4,120.0,21.6,25.0,147,Alice Smith,Britannia Logistics
+INV-10003,Britannia Marie Gold 250g,2026-05-29,30.0,5,150.0,27.0,25.0,35,Ian Malcolm,Britannia Logistics
+INV-10787,Fortune Soya Health Oil 1L,2026-07-01,165.0,9,1485.0,267.3,142.0,402,Hannah Abbott,Adani Wilmar
+INV-10560,Tata Salt 1kg,2026-06-14,28.0,1,28.0,5.04,22.0,125,John Doe,Tata Consumer Dist
+INV-10095,Surf Excel Easy Wash 1kg,2026-07-08,140.0,8,1120.0,201.6,110.0,67,Michael Scott,HUL Depot
+INV-10693,Everest Garam Masala 100g,2026-05-29,85.0,5,425.0,76.5,72.0,21,Charlie Brown,Everest Spices
+INV-10305,Haldiram Bhujia 150g,2026-06-19,50.0,4,200.0,36.0,42.0,41,Lisa Simpson,Haldiram Foods
+INV-10614,Amul Taaza Milk 1L,2026-07-11,66.0,3,198.0,35.64,58.0,220,Lisa Simpson,Amul Distributor
+INV-10388,Dettol Liquid Handwash 200ml,2026-06-05,99.0,9,891.0,160.38,82.0,214,John Doe,Reckitt Warehouse
+INV-10024,Cadbury Dairy Milk 50g,2026-06-10,100.0,4,400.0,72.0,80.0,33,Hannah Abbott,Cadbury Mondelez
+INV-10459,Amul Taaza Milk 1L,2026-06-18,66.0,7,462.0,83.16,58.0,369,Jane Doe,Amul Distributor
+INV-10026,Dettol Liquid Handwash 200ml,2026-06-11,99.0,4,396.0,71.28,82.0,33,Ian Malcolm,Reckitt Warehouse
+INV-10498,Cadbury Dairy Milk 50g,2026-06-08,100.0,1,100.0,18.0,80.0,173,Charlie Brown,Cadbury Mondelez
+INV-10333,Haldiram Bhujia 150g,2026-07-09,50.0,1,50.0,9.0,42.0,272,Michael Scott,Haldiram Foods
+INV-10560,Coca-Cola 1.25L,2026-06-14,65.0,3,195.0,35.1,50.0,125,John Doe,Coca-Cola Bottling
+INV-10524,Amul Taaza Milk 1L,2026-07-04,66.0,10,660.0,118.8,58.0,105,Charlie Brown,Amul Distributor
+INV-10330,Britannia Marie Gold 250g,2026-07-08,30.0,1,30.0,5.4,25.0,195,Dave Wilson,Britannia Logistics
+INV-10390,Maggi 2-Min Noodles 70g,2026-06-28,14.0,9,126.0,22.68,11.5,72,Dave Wilson,Nestle Warehouse
+INV-10386,Maggi 2-Min Noodles 70g,2026-05-29,14.0,1,14.0,2.52,11.5,449,Michael Scott,Nestle Warehouse
+INV-10446,Britannia Marie Gold 250g,2026-07-11,30.0,9,270.0,48.6,25.0,32,Ian Malcolm,Britannia Logistics
+INV-10268,Aashirvaad Shudh Chakki Atta 5kg,2026-06-04,260.0,7,1820.0,327.6,225.0,240,Jane Doe,ITC Depot
+INV-10223,Britannia Marie Gold 250g,2026-07-10,30.0,9,270.0,48.6,25.0,498,Fiona Gallagher,Britannia Logistics
+INV-10168,Coca-Cola 1.25L,2026-06-21,65.0,8,520.0,93.6,50.0,466,Bob Jones,Coca-Cola Bottling
+INV-10425,Everest Garam Masala 100g,2026-06-30,85.0,6,510.0,91.8,72.0,46,Amey Pandit,Everest Spices
+INV-10438,Maggi 2-Min Noodles 70g,2026-06-15,14.0,9,126.0,22.68,11.5,395,Charlie Brown,Nestle Warehouse
+INV-10786,Haldiram Bhujia 150g,2026-07-07,50.0,1,50.0,9.0,42.0,232,Fiona Gallagher,Haldiram Foods
+INV-10760,Britannia Good Day 150g,2026-07-10,40.0,8,320.0,57.6,34.0,63,Alice Smith,Britannia Logistics
+INV-10462,Maggi 2-Min Noodles 70g,2026-06-26,14.0,1,14.0,2.52,11.5,261,Bob Jones,Nestle Warehouse
+INV-10537,Tata Tea Premium 250g,2026-07-08,150.0,9,1350.0,243.0,128.0,428,Fiona Gallagher,Tata Consumer Dist
+INV-10506,Coca-Cola 1.25L,2026-07-01,65.0,4,260.0,46.8,50.0,451,Elena Rostova,Coca-Cola Bottling
+INV-10322,Maggi 2-Min Noodles 70g,2026-07-04,14.0,3,42.0,7.56,11.5,402,Kevin Malone,Nestle Warehouse
+INV-10430,Haldiram Bhujia 150g,2026-06-29,50.0,7,350.0,63.0,42.0,134,Alice Smith,Haldiram Foods
+INV-10763,Britannia Marie Gold 250g,2026-06-05,30.0,10,300.0,54.0,25.0,440,Ian Malcolm,Britannia Logistics
+INV-10374,Tata Tea Premium 250g,2026-07-07,150.0,3,450.0,81.0,128.0,136,Michael Scott,Tata Consumer Dist
+INV-10581,Amul Butter 500g,2026-06-05,275.0,10,2750.0,495.0,240.0,240,Charlie Brown,Amul Distributor
+INV-10600,Britannia Marie Gold 250g,2026-07-10,30.0,1,30.0,5.4,25.0,388,Dave Wilson,Britannia Logistics
+INV-10580,Coca-Cola 1.25L,2026-06-17,65.0,5,325.0,58.5,50.0,122,Jane Doe,Coca-Cola Bottling
+INV-10135,Amul Butter 500g,2026-07-08,275.0,7,1925.0,346.5,240.0,45,Lisa Simpson,Amul Distributor
+INV-10621,Haldiram Bhujia 150g,2026-06-10,50.0,10,500.0,90.0,42.0,420,Lisa Simpson,Haldiram Foods
+INV-10738,Britannia Good Day 150g,2026-06-29,40.0,7,280.0,50.4,34.0,314,Dave Wilson,Britannia Logistics
+INV-10796,Aashirvaad Shudh Chakki Atta 5kg,2026-06-13,260.0,7,1820.0,327.6,225.0,413,Hannah Abbott,ITC Depot
+INV-10629,Britannia Marie Gold 250g,2026-07-06,30.0,4,120.0,21.6,25.0,129,Dave Wilson,Britannia Logistics
+INV-10238,Dettol Liquid Handwash 200ml,2026-06-11,99.0,10,990.0,178.2,82.0,15,Hannah Abbott,Reckitt Warehouse
+INV-10007,Haldiram Bhujia 150g,2026-06-26,50.0,2,100.0,18.0,42.0,326,Elena Rostova,Haldiram Foods
+INV-10142,Maggi 2-Min Noodles 70g,2026-07-09,14.0,9,126.0,22.68,11.5,259,John Doe,Nestle Warehouse
+INV-10479,Amul Taaza Milk 1L,2026-07-07,66.0,6,396.0,71.28,58.0,418,Charlie Brown,Amul Distributor
+INV-10565,Britannia Good Day 150g,2026-06-28,40.0,6,240.0,43.2,34.0,193,Elena Rostova,Britannia Logistics
+INV-10346,Fortune Soya Health Oil 1L,2026-07-02,165.0,4,660.0,118.8,142.0,389,Amey Pandit,Adani Wilmar
+INV-10265,Aashirvaad Shudh Chakki Atta 5kg,2026-05-31,260.0,4,1040.0,187.2,225.0,124,Ian Malcolm,ITC Depot
+INV-10458,Maggi 2-Min Noodles 70g,2026-06-17,14.0,4,56.0,10.08,11.5,223,Ian Malcolm,Nestle Warehouse
+INV-10491,Maggi 2-Min Noodles 70g,2026-07-05,14.0,6,84.0,15.12,11.5,167,Lisa Simpson,Nestle Warehouse
+INV-10738,Maggi 2-Min Noodles 70g,2026-06-29,14.0,5,70.0,12.6,11.5,213,Dave Wilson,Nestle Warehouse
+INV-10631,Amul Taaza Milk 1L,2026-07-08,66.0,1,66.0,11.88,58.0,188,Lisa Simpson,Amul Distributor
+INV-10336,Haldiram Bhujia 150g,2026-06-18,50.0,8,400.0,72.0,42.0,442,Ian Malcolm,Haldiram Foods
+INV-10590,Aashirvaad Shudh Chakki Atta 5kg,2026-06-30,260.0,6,1560.0,280.8,225.0,421,Bob Jones,ITC Depot
+INV-10199,Dettol Liquid Handwash 200ml,2026-06-07,99.0,6,594.0,106.92,82.0,54,Jane Doe,Reckitt Warehouse
+INV-10262,Everest Garam Masala 100g,2026-06-15,85.0,3,255.0,45.9,72.0,316,Fiona Gallagher,Everest Spices
+INV-10250,Amul Butter 500g,2026-06-20,275.0,5,1375.0,247.5,240.0,59,Michael Scott,Amul Distributor
+INV-10723,Amul Taaza Milk 1L,2026-06-16,66.0,4,264.0,47.52,58.0,410,Hannah Abbott,Amul Distributor
+INV-10339,Tata Tea Premium 250g,2026-06-17,150.0,9,1350.0,243.0,128.0,199,Michael Scott,Tata Consumer Dist
+INV-10523,Amul Taaza Milk 1L,2026-06-25,66.0,3,198.0,35.64,58.0,353,Elena Rostova,Amul Distributor
+INV-10580,Coca-Cola 1.25L,2026-06-17,65.0,3,195.0,35.1,50.0,367,Jane Doe,Coca-Cola Bottling
+INV-10174,Haldiram Bhujia 150g,2026-06-05,50.0,9,450.0,81.0,42.0,283,Hannah Abbott,Haldiram Foods
+INV-10530,Everest Garam Masala 100g,2026-06-19,85.0,9,765.0,137.7,72.0,423,Amey Pandit,Everest Spices
+INV-10249,Aashirvaad Shudh Chakki Atta 5kg,2026-06-25,260.0,4,1040.0,187.2,225.0,99,Alice Smith,ITC Depot
+INV-10048,Aashirvaad Shudh Chakki Atta 5kg,2026-05-31,260.0,9,2340.0,421.2,225.0,226,George Costanza,ITC Depot
+INV-10614,Aashirvaad Shudh Chakki Atta 5kg,2026-07-11,260.0,7,1820.0,327.6,225.0,99,Lisa Simpson,ITC Depot
+INV-10422,Britannia Good Day 150g,2026-06-12,40.0,2,80.0,14.4,34.0,489,Michael Scott,Britannia Logistics
+INV-10150,Britannia Good Day 150g,2026-07-11,40.0,1,40.0,7.2,34.0,53,George Costanza,Britannia Logistics
+INV-10324,Fortune Soya Health Oil 1L,2026-07-06,165.0,9,1485.0,267.3,142.0,479,Amey Pandit,Adani Wilmar
+INV-10316,Coca-Cola 1.25L,2026-06-09,65.0,1,65.0,11.7,50.0,38,Fiona Gallagher,Coca-Cola Bottling
+INV-10231,Surf Excel Easy Wash 1kg,2026-06-01,140.0,8,1120.0,201.6,110.0,61,Amey Pandit,HUL Depot
+INV-10639,Maggi 2-Min Noodles 70g,2026-06-01,14.0,10,140.0,25.2,11.5,280,Bob Jones,Nestle Warehouse
+INV-10435,Coca-Cola 1.25L,2026-06-07,65.0,3,195.0,35.1,50.0,463,Kevin Malone,Coca-Cola Bottling
+INV-10244,Tata Tea Premium 250g,2026-06-08,150.0,1,150.0,27.0,128.0,446,Amey Pandit,Tata Consumer Dist
+INV-10608,Tata Tea Premium 250g,2026-06-26,150.0,8,1200.0,216.0,128.0,18,Bob Jones,Tata Consumer Dist
+INV-10079,Haldiram Bhujia 150g,2026-06-06,50.0,7,350.0,63.0,42.0,249,Kevin Malone,Haldiram Foods
+INV-10317,Cadbury Dairy Milk 50g,2026-07-06,100.0,3,300.0,54.0,80.0,487,John Doe,Cadbury Mondelez
+INV-10230,Haldiram Bhujia 150g,2026-06-11,50.0,9,450.0,81.0,42.0,116,Elena Rostova,Haldiram Foods
+INV-10088,Fortune Soya Health Oil 1L,2026-06-09,165.0,4,660.0,118.8,142.0,155,Jane Doe,Adani Wilmar
+INV-10016,Everest Garam Masala 100g,2026-06-08,85.0,6,510.0,91.8,72.0,74,Michael Scott,Everest Spices
+INV-10081,Britannia Marie Gold 250g,2026-07-03,30.0,10,300.0,54.0,25.0,176,Lisa Simpson,Britannia Logistics
+INV-10005,Haldiram Bhujia 150g,2026-06-01,50.0,1,50.0,9.0,42.0,255,Hannah Abbott,Haldiram Foods
+INV-10135,Coca-Cola 1.25L,2026-07-08,65.0,3,195.0,35.1,50.0,240,Lisa Simpson,Coca-Cola Bottling
+INV-10443,Tata Salt 1kg,2026-06-26,28.0,3,84.0,15.12,22.0,252,Hannah Abbott,Tata Consumer Dist
+INV-10035,Tata Salt 1kg,2026-06-26,28.0,1,28.0,5.04,22.0,452,Ian Malcolm,Tata Consumer Dist
+INV-10100,Amul Taaza Milk 1L,2026-05-30,66.0,5,330.0,59.4,58.0,68,Michael Scott,Amul Distributor
+INV-10054,Britannia Marie Gold 250g,2026-06-07,30.0,10,300.0,54.0,25.0,282,Ian Malcolm,Britannia Logistics
+INV-10148,Aashirvaad Shudh Chakki Atta 5kg,2026-07-12,260.0,5,1300.0,234.0,225.0,174,Ian Malcolm,ITC Depot
+INV-10753,Britannia Good Day 150g,2026-06-30,40.0,4,160.0,28.8,34.0,464,Kevin Malone,Britannia Logistics
+INV-10636,Amul Taaza Milk 1L,2026-06-09,66.0,10,660.0,118.8,58.0,285,Elena Rostova,Amul Distributor
+INV-10706,Maggi 2-Min Noodles 70g,2026-06-30,14.0,5,70.0,12.6,11.5,265,Dave Wilson,Nestle Warehouse
+INV-10338,Cadbury Dairy Milk 50g,2026-06-08,100.0,7,700.0,126.0,80.0,116,Hannah Abbott,Cadbury Mondelez
+INV-10597,Cadbury Dairy Milk 50g,2026-06-06,100.0,3,300.0,54.0,80.0,228,Michael Scott,Cadbury Mondelez
+INV-10274,Tata Tea Premium 250g,2026-06-18,150.0,6,900.0,162.0,128.0,404,Dave Wilson,Tata Consumer Dist
+INV-10110,Fortune Soya Health Oil 1L,2026-06-10,165.0,8,1320.0,237.6,142.0,238,Hannah Abbott,Adani Wilmar
+INV-10460,Amul Butter 500g,2026-06-15,275.0,6,1650.0,297.0,240.0,367,Kevin Malone,Amul Distributor
+INV-10681,Britannia Good Day 150g,2026-07-10,40.0,8,320.0,57.6,34.0,334,Charlie Brown,Britannia Logistics
+INV-10698,Haldiram Bhujia 150g,2026-06-15,50.0,7,350.0,63.0,42.0,284,Elena Rostova,Haldiram Foods
+INV-10713,Surf Excel Easy Wash 1kg,2026-06-10,140.0,6,840.0,151.2,110.0,197,Amey Pandit,HUL Depot
+INV-10738,Amul Butter 500g,2026-06-29,275.0,8,2200.0,396.0,240.0,230,Dave Wilson,Amul Distributor
+INV-10212,Tata Salt 1kg,2026-07-06,28.0,10,280.0,50.4,22.0,279,Dave Wilson,Tata Consumer Dist
+INV-10509,Dettol Liquid Handwash 200ml,2026-06-25,99.0,4,396.0,71.28,82.0,315,Kevin Malone,Reckitt Warehouse
+INV-10476,Maggi 2-Min Noodles 70g,2026-06-07,14.0,6,84.0,15.12,11.5,308,John Doe,Nestle Warehouse
+INV-10124,Fortune Soya Health Oil 1L,2026-06-03,165.0,2,330.0,59.4,142.0,71,Dave Wilson,Adani Wilmar
+INV-10527,Haldiram Bhujia 150g,2026-06-06,50.0,6,300.0,54.0,42.0,145,Hannah Abbott,Haldiram Foods
+INV-10453,Everest Garam Masala 100g,2026-07-07,85.0,7,595.0,107.1,72.0,240,Alice Smith,Everest Spices
+INV-10362,Fortune Soya Health Oil 1L,2026-07-05,165.0,8,1320.0,237.6,142.0,116,Ian Malcolm,Adani Wilmar
+INV-10401,Haldiram Bhujia 150g,2026-07-02,50.0,9,450.0,81.0,42.0,461,Amey Pandit,Haldiram Foods
+INV-10462,Amul Taaza Milk 1L,2026-06-26,66.0,8,528.0,95.04,58.0,172,Bob Jones,Amul Distributor
+INV-10412,Tata Salt 1kg,2026-07-09,28.0,1,28.0,5.04,22.0,454,Michael Scott,Tata Consumer Dist
+INV-10683,Everest Garam Masala 100g,2026-06-20,85.0,8,680.0,122.4,72.0,164,John Doe,Everest Spices
+INV-10373,Maggi 2-Min Noodles 70g,2026-06-12,14.0,5,70.0,12.6,11.5,403,John Doe,Nestle Warehouse
+INV-10347,Everest Garam Masala 100g,2026-06-06,85.0,1,85.0,15.3,72.0,478,John Doe,Everest Spices
+INV-10223,Cadbury Dairy Milk 50g,2026-07-10,100.0,7,700.0,126.0,80.0,119,Fiona Gallagher,Cadbury Mondelez
+INV-10149,Britannia Marie Gold 250g,2026-06-03,30.0,1,30.0,5.4,25.0,71,Dave Wilson,Britannia Logistics
+INV-10266,Tata Tea Premium 250g,2026-06-23,150.0,9,1350.0,243.0,128.0,114,Elena Rostova,Tata Consumer Dist
+INV-10553,Fortune Soya Health Oil 1L,2026-06-07,165.0,4,660.0,118.8,142.0,143,Bob Jones,Adani Wilmar
+INV-10162,Tata Tea Premium 250g,2026-06-23,150.0,3,450.0,81.0,128.0,271,Jane Doe,Tata Consumer Dist
+INV-10155,Maggi 2-Min Noodles 70g,2026-06-28,14.0,3,42.0,7.56,11.5,10,Ian Malcolm,Nestle Warehouse
+INV-10527,Britannia Good Day 150g,2026-06-06,40.0,8,320.0,57.6,34.0,135,Hannah Abbott,Britannia Logistics
+INV-10631,Amul Butter 500g,2026-07-08,275.0,6,1650.0,297.0,240.0,455,Lisa Simpson,Amul Distributor
+INV-10016,Haldiram Bhujia 150g,2026-06-08,50.0,7,350.0,63.0,42.0,337,Michael Scott,Haldiram Foods
+INV-10781,Amul Butter 500g,2026-07-07,275.0,4,1100.0,198.0,240.0,255,Alice Smith,Amul Distributor
+INV-10576,Haldiram Bhujia 150g,2026-07-12,50.0,2,100.0,18.0,42.0,245,Hannah Abbott,Haldiram Foods
+INV-10086,Coca-Cola 1.25L,2026-06-11,65.0,1,65.0,11.7,50.0,45,Jane Doe,Coca-Cola Bottling
+INV-10012,Britannia Marie Gold 250g,2026-06-05,30.0,5,150.0,27.0,25.0,396,Alice Smith,Britannia Logistics
+INV-10474,Britannia Marie Gold 250g,2026-07-02,30.0,2,60.0,10.8,25.0,81,Kevin Malone,Britannia Logistics
+INV-10675,Britannia Good Day 150g,2026-07-11,40.0,2,80.0,14.4,34.0,147,Fiona Gallagher,Britannia Logistics
+INV-10623,Surf Excel Easy Wash 1kg,2026-06-07,140.0,6,840.0,151.2,110.0,318,Hannah Abbott,HUL Depot
+INV-10617,Fortune Soya Health Oil 1L,2026-06-22,165.0,4,660.0,118.8,142.0,429,Dave Wilson,Adani Wilmar
+INV-10483,Fortune Soya Health Oil 1L,2026-06-27,165.0,4,660.0,118.8,142.0,16,Fiona Gallagher,Adani Wilmar
+INV-10277,Britannia Marie Gold 250g,2026-06-29,30.0,6,180.0,32.4,25.0,106,Bob Jones,Britannia Logistics
+INV-10747,Britannia Good Day 150g,2026-06-15,40.0,1,40.0,7.2,34.0,355,Elena Rostova,Britannia Logistics
+INV-10757,Amul Butter 500g,2026-07-07,275.0,7,1925.0,346.5,240.0,443,Elena Rostova,Amul Distributor
+INV-10072,Aashirvaad Shudh Chakki Atta 5kg,2026-05-30,260.0,7,1820.0,327.6,225.0,215,Charlie Brown,ITC Depot
+INV-10739,Tata Tea Premium 250g,2026-06-15,150.0,9,1350.0,243.0,128.0,128,Bob Jones,Tata Consumer Dist
+INV-10745,Coca-Cola 1.25L,2026-07-09,65.0,2,130.0,23.4,50.0,142,Lisa Simpson,Coca-Cola Bottling
+INV-10329,Britannia Marie Gold 250g,2026-06-12,30.0,10,300.0,54.0,25.0,342,Dave Wilson,Britannia Logistics
+INV-10534,Aashirvaad Shudh Chakki Atta 5kg,2026-06-19,260.0,1,260.0,46.8,225.0,462,Elena Rostova,ITC Depot
+INV-10263,Aashirvaad Shudh Chakki Atta 5kg,2026-06-07,260.0,5,1300.0,234.0,225.0,284,Ian Malcolm,ITC Depot
+INV-10647,Everest Garam Masala 100g,2026-06-05,85.0,4,340.0,61.2,72.0,420,Amey Pandit,Everest Spices
+INV-10549,Maggi 2-Min Noodles 70g,2026-06-02,14.0,2,28.0,5.04,11.5,84,George Costanza,Nestle Warehouse
+INV-10354,Britannia Marie Gold 250g,2026-07-04,30.0,1,30.0,5.4,25.0,474,Hannah Abbott,Britannia Logistics
+INV-10698,Surf Excel Easy Wash 1kg,2026-06-15,140.0,8,1120.0,201.6,110.0,180,Elena Rostova,HUL Depot
+INV-10240,Cadbury Dairy Milk 50g,2026-06-18,100.0,7,700.0,126.0,80.0,453,Lisa Simpson,Cadbury Mondelez
+INV-10696,Amul Butter 500g,2026-06-30,275.0,5,1375.0,247.5,240.0,414,Kevin Malone,Amul Distributor
+INV-10166,Aashirvaad Shudh Chakki Atta 5kg,2026-07-05,260.0,4,1040.0,187.2,225.0,36,Hannah Abbott,ITC Depot
+INV-10603,Tata Tea Premium 250g,2026-06-13,150.0,2,300.0,54.0,128.0,228,Dave Wilson,Tata Consumer Dist
+INV-10312,Tata Tea Premium 250g,2026-06-28,150.0,5,750.0,135.0,128.0,483,John Doe,Tata Consumer Dist
+INV-10651,Coca-Cola 1.25L,2026-06-24,65.0,4,260.0,46.8,50.0,311,Elena Rostova,Coca-Cola Bottling
+INV-10356,Britannia Marie Gold 250g,2026-06-11,30.0,1,30.0,5.4,25.0,328,Lisa Simpson,Britannia Logistics
+INV-10624,Cadbury Dairy Milk 50g,2026-06-13,100.0,9,900.0,162.0,80.0,11,George Costanza,Cadbury Mondelez
+INV-10171,Fortune Soya Health Oil 1L,2026-07-09,165.0,1,165.0,29.7,142.0,364,Ian Malcolm,Adani Wilmar
+INV-10750,Haldiram Bhujia 150g,2026-06-20,50.0,2,100.0,18.0,42.0,27,Fiona Gallagher,Haldiram Foods
+INV-10628,Britannia Good Day 150g,2026-06-16,40.0,7,280.0,50.4,34.0,355,George Costanza,Britannia Logistics
+INV-10710,Surf Excel Easy Wash 1kg,2026-07-06,140.0,1,140.0,25.2,110.0,454,Michael Scott,HUL Depot
+INV-10430,Britannia Good Day 150g,2026-06-29,40.0,3,120.0,21.6,34.0,334,Alice Smith,Britannia Logistics
+INV-10391,Tata Salt 1kg,2026-06-19,28.0,3,84.0,15.12,22.0,399,John Doe,Tata Consumer Dist
+INV-10445,Aashirvaad Shudh Chakki Atta 5kg,2026-06-10,260.0,4,1040.0,187.2,225.0,137,Amey Pandit,ITC Depot
+INV-10159,Tata Salt 1kg,2026-06-30,28.0,6,168.0,30.24,22.0,98,Kevin Malone,Tata Consumer Dist
+INV-10266,Dettol Liquid Handwash 200ml,2026-06-23,99.0,6,594.0,106.92,82.0,498,Elena Rostova,Reckitt Warehouse
+INV-10070,Dettol Liquid Handwash 200ml,2026-07-12,99.0,1,99.0,17.82,82.0,214,John Doe,Reckitt Warehouse
+INV-10588,Cadbury Dairy Milk 50g,2026-06-20,100.0,3,300.0,54.0,80.0,393,Jane Doe,Cadbury Mondelez
+INV-10546,Coca-Cola 1.25L,2026-06-18,65.0,4,260.0,46.8,50.0,68,Dave Wilson,Coca-Cola Bottling
+INV-10324,Tata Tea Premium 250g,2026-07-06,150.0,5,750.0,135.0,128.0,47,Amey Pandit,Tata Consumer Dist
+INV-10482,Cadbury Dairy Milk 50g,2026-06-11,100.0,5,500.0,90.0,80.0,196,Jane Doe,Cadbury Mondelez
+INV-10262,Coca-Cola 1.25L,2026-06-15,65.0,4,260.0,46.8,50.0,165,Fiona Gallagher,Coca-Cola Bottling
+INV-10092,Britannia Good Day 150g,2026-07-01,40.0,5,200.0,36.0,34.0,292,Lisa Simpson,Britannia Logistics
+INV-10495,Maggi 2-Min Noodles 70g,2026-06-24,14.0,6,84.0,15.12,11.5,271,Jane Doe,Nestle Warehouse
+INV-10498,Everest Garam Masala 100g,2026-06-08,85.0,4,340.0,61.2,72.0,360,Charlie Brown,Everest Spices
+INV-10315,Amul Taaza Milk 1L,2026-06-26,66.0,7,462.0,83.16,58.0,289,John Doe,Amul Distributor
+INV-10167,Amul Butter 500g,2026-06-30,275.0,9,2475.0,445.5,240.0,234,Elena Rostova,Amul Distributor
+INV-10767,Everest Garam Masala 100g,2026-07-08,85.0,9,765.0,137.7,72.0,46,John Doe,Everest Spices
+INV-10564,Britannia Good Day 150g,2026-06-01,40.0,4,160.0,28.8,34.0,148,Michael Scott,Britannia Logistics
+INV-10593,Everest Garam Masala 100g,2026-06-20,85.0,2,170.0,30.6,72.0,462,Jane Doe,Everest Spices
+INV-10125,Cadbury Dairy Milk 50g,2026-06-21,100.0,6,600.0,108.0,80.0,244,Lisa Simpson,Cadbury Mondelez
+INV-10460,Britannia Marie Gold 250g,2026-06-15,30.0,3,90.0,16.2,25.0,176,Kevin Malone,Britannia Logistics
+INV-10340,Fortune Soya Health Oil 1L,2026-06-22,165.0,6,990.0,178.2,142.0,156,Ian Malcolm,Adani Wilmar
+INV-10509,Everest Garam Masala 100g,2026-06-25,85.0,4,340.0,61.2,72.0,265,Kevin Malone,Everest Spices
+INV-10375,Coca-Cola 1.25L,2026-05-30,65.0,10,650.0,117.0,50.0,34,Alice Smith,Coca-Cola Bottling
+INV-10264,Dettol Liquid Handwash 200ml,2026-06-12,99.0,7,693.0,124.74,82.0,298,John Doe,Reckitt Warehouse
+INV-10656,Maggi 2-Min Noodles 70g,2026-07-08,14.0,8,112.0,20.16,11.5,11,Ian Malcolm,Nestle Warehouse
+INV-10654,Amul Taaza Milk 1L,2026-06-13,66.0,4,264.0,47.52,58.0,100,Hannah Abbott,Amul Distributor
+INV-10366,Cadbury Dairy Milk 50g,2026-06-29,100.0,8,800.0,144.0,80.0,417,Elena Rostova,Cadbury Mondelez
+INV-10744,Haldiram Bhujia 150g,2026-06-02,50.0,1,50.0,9.0,42.0,122,Alice Smith,Haldiram Foods
+INV-10453,Britannia Good Day 150g,2026-07-07,40.0,8,320.0,57.6,34.0,287,Alice Smith,Britannia Logistics
+INV-10069,Surf Excel Easy Wash 1kg,2026-06-25,140.0,10,1400.0,252.0,110.0,378,Lisa Simpson,HUL Depot
+INV-10226,Cadbury Dairy Milk 50g,2026-07-08,100.0,1,100.0,18.0,80.0,416,George Costanza,Cadbury Mondelez
+INV-10289,Tata Tea Premium 250g,2026-07-04,150.0,1,150.0,27.0,128.0,200,John Doe,Tata Consumer Dist
+INV-10314,Britannia Marie Gold 250g,2026-06-06,30.0,5,150.0,27.0,25.0,44,Alice Smith,Britannia Logistics
+INV-10510,Amul Butter 500g,2026-07-01,275.0,3,825.0,148.5,240.0,450,Amey Pandit,Amul Distributor
+INV-10126,Aashirvaad Shudh Chakki Atta 5kg,2026-07-06,260.0,6,1560.0,280.8,225.0,277,Kevin Malone,ITC Depot
+INV-10055,Britannia Marie Gold 250g,2026-07-08,30.0,6,180.0,32.4,25.0,368,John Doe,Britannia Logistics
+INV-10599,Maggi 2-Min Noodles 70g,2026-07-11,14.0,8,112.0,20.16,11.5,479,John Doe,Nestle Warehouse
+INV-10149,Coca-Cola 1.25L,2026-06-03,65.0,9,585.0,105.3,50.0,49,Dave Wilson,Coca-Cola Bottling
+INV-10402,Tata Tea Premium 250g,2026-07-10,150.0,2,300.0,54.0,128.0,111,Charlie Brown,Tata Consumer Dist
+INV-10335,Britannia Good Day 150g,2026-07-08,40.0,9,360.0,64.8,34.0,259,Ian Malcolm,Britannia Logistics
+INV-10275,Britannia Good Day 150g,2026-06-17,40.0,4,160.0,28.8,34.0,402,Ian Malcolm,Britannia Logistics
+INV-10527,Surf Excel Easy Wash 1kg,2026-06-06,140.0,5,700.0,126.0,110.0,339,Hannah Abbott,HUL Depot
+INV-10375,Tata Tea Premium 250g,2026-05-30,150.0,1,150.0,27.0,128.0,308,Alice Smith,Tata Consumer Dist
+INV-10116,Haldiram Bhujia 150g,2026-06-12,50.0,6,300.0,54.0,42.0,221,Hannah Abbott,Haldiram Foods
+INV-10365,Everest Garam Masala 100g,2026-06-17,85.0,9,765.0,137.7,72.0,358,Michael Scott,Everest Spices
+INV-10562,Everest Garam Masala 100g,2026-06-27,85.0,2,170.0,30.6,72.0,326,Alice Smith,Everest Spices
+INV-10502,Coca-Cola 1.25L,2026-07-11,65.0,9,585.0,105.3,50.0,14,John Doe,Coca-Cola Bottling
+INV-10486,Amul Butter 500g,2026-06-16,275.0,8,2200.0,396.0,240.0,333,Lisa Simpson,Amul Distributor
+INV-10179,Everest Garam Masala 100g,2026-06-02,85.0,9,765.0,137.7,72.0,107,Jane Doe,Everest Spices
+INV-10013,Everest Garam Masala 100g,2026-07-02,85.0,6,510.0,91.8,72.0,87,Elena Rostova,Everest Spices
+INV-10079,Everest Garam Masala 100g,2026-06-06,85.0,1,85.0,15.3,72.0,248,Kevin Malone,Everest Spices
+INV-10753,Everest Garam Masala 100g,2026-06-30,85.0,1,85.0,15.3,72.0,356,Kevin Malone,Everest Spices
+INV-10632,Everest Garam Masala 100g,2026-05-30,85.0,2,170.0,30.6,72.0,164,Fiona Gallagher,Everest Spices
+INV-10312,Britannia Good Day 150g,2026-06-28,40.0,9,360.0,64.8,34.0,456,John Doe,Britannia Logistics
+INV-10547,Britannia Good Day 150g,2026-06-27,40.0,3,120.0,21.6,34.0,194,Charlie Brown,Britannia Logistics
+INV-10348,Britannia Good Day 150g,2026-06-21,40.0,4,160.0,28.8,34.0,318,Hannah Abbott,Britannia Logistics
+INV-10269,Tata Salt 1kg,2026-07-07,28.0,9,252.0,45.36,22.0,123,Elena Rostova,Tata Consumer Dist
+INV-10143,Tata Tea Premium 250g,2026-07-11,150.0,4,600.0,108.0,128.0,209,Fiona Gallagher,Tata Consumer Dist
+INV-10665,Fortune Soya Health Oil 1L,2026-07-11,165.0,7,1155.0,207.9,142.0,155,Elena Rostova,Adani Wilmar
+INV-10298,Amul Taaza Milk 1L,2026-07-12,66.0,3,198.0,35.64,58.0,382,Charlie Brown,Amul Distributor
+INV-10532,Britannia Marie Gold 250g,2026-05-30,30.0,1,30.0,5.4,25.0,47,Dave Wilson,Britannia Logistics
+INV-10025,Haldiram Bhujia 150g,2026-07-12,50.0,8,400.0,72.0,42.0,278,Elena Rostova,Haldiram Foods
+INV-10685,Cadbury Dairy Milk 50g,2026-07-02,100.0,9,900.0,162.0,80.0,177,Charlie Brown,Cadbury Mondelez
+INV-10588,Tata Salt 1kg,2026-06-20,28.0,1,28.0,5.04,22.0,499,Jane Doe,Tata Consumer Dist
+INV-10678,Dettol Liquid Handwash 200ml,2026-07-06,99.0,3,297.0,53.46,82.0,222,Amey Pandit,Reckitt Warehouse
+INV-10248,Surf Excel Easy Wash 1kg,2026-06-16,140.0,9,1260.0,226.8,110.0,277,Fiona Gallagher,HUL Depot
+INV-10035,Britannia Good Day 150g,2026-06-26,40.0,3,120.0,21.6,34.0,157,Ian Malcolm,Britannia Logistics
+INV-10683,Tata Tea Premium 250g,2026-06-20,150.0,5,750.0,135.0,128.0,87,John Doe,Tata Consumer Dist
+INV-10524,Aashirvaad Shudh Chakki Atta 5kg,2026-07-04,260.0,10,2600.0,468.0,225.0,288,Charlie Brown,ITC Depot
+INV-10532,Everest Garam Masala 100g,2026-05-30,85.0,8,680.0,122.4,72.0,290,Dave Wilson,Everest Spices
+INV-10725,Tata Tea Premium 250g,2026-07-02,150.0,7,1050.0,189.0,128.0,233,Hannah Abbott,Tata Consumer Dist
+INV-10019,Aashirvaad Shudh Chakki Atta 5kg,2026-06-02,260.0,3,780.0,140.4,225.0,461,John Doe,ITC Depot
+INV-10519,Britannia Marie Gold 250g,2026-06-13,30.0,10,300.0,54.0,25.0,34,Ian Malcolm,Britannia Logistics
+INV-10114,Britannia Marie Gold 250g,2026-06-18,30.0,6,180.0,32.4,25.0,461,Michael Scott,Britannia Logistics
+INV-10652,Cadbury Dairy Milk 50g,2026-06-29,100.0,9,900.0,162.0,80.0,239,John Doe,Cadbury Mondelez
+INV-10267,Britannia Marie Gold 250g,2026-06-26,30.0,7,210.0,37.8,25.0,293,Fiona Gallagher,Britannia Logistics
+INV-10312,Coca-Cola 1.25L,2026-06-28,65.0,7,455.0,81.9,50.0,396,John Doe,Coca-Cola Bottling
+INV-10794,Haldiram Bhujia 150g,2026-07-08,50.0,2,100.0,18.0,42.0,205,Ian Malcolm,Haldiram Foods
+INV-10788,Dettol Liquid Handwash 200ml,2026-06-01,99.0,8,792.0,142.56,82.0,455,Elena Rostova,Reckitt Warehouse
+INV-10483,Dettol Liquid Handwash 200ml,2026-06-27,99.0,1,99.0,17.82,82.0,355,Fiona Gallagher,Reckitt Warehouse
+INV-10593,Amul Butter 500g,2026-06-20,275.0,6,1650.0,297.0,240.0,474,Jane Doe,Amul Distributor
+INV-10368,Britannia Marie Gold 250g,2026-05-30,30.0,2,60.0,10.8,25.0,35,Lisa Simpson,Britannia Logistics
+INV-10468,Haldiram Bhujia 150g,2026-06-18,50.0,2,100.0,18.0,42.0,484,George Costanza,Haldiram Foods
+INV-10292,Fortune Soya Health Oil 1L,2026-06-10,165.0,3,495.0,89.1,142.0,131,Jane Doe,Adani Wilmar
+INV-10584,Tata Tea Premium 250g,2026-07-06,150.0,4,600.0,108.0,128.0,498,Alice Smith,Tata Consumer Dist
+INV-10671,Cadbury Dairy Milk 50g,2026-06-29,100.0,1,100.0,18.0,80.0,309,Bob Jones,Cadbury Mondelez
+INV-10397,Cadbury Dairy Milk 50g,2026-07-03,100.0,9,900.0,162.0,80.0,241,John Doe,Cadbury Mondelez
+INV-10576,Everest Garam Masala 100g,2026-07-12,85.0,9,765.0,137.7,72.0,499,Hannah Abbott,Everest Spices
+INV-10380,Everest Garam Masala 100g,2026-07-10,85.0,1,85.0,15.3,72.0,318,Charlie Brown,Everest Spices
+INV-10403,Aashirvaad Shudh Chakki Atta 5kg,2026-06-01,260.0,9,2340.0,421.2,225.0,190,John Doe,ITC Depot
+INV-10579,Dettol Liquid Handwash 200ml,2026-06-23,99.0,1,99.0,17.82,82.0,233,Dave Wilson,Reckitt Warehouse
+INV-10014,Britannia Marie Gold 250g,2026-06-22,30.0,4,120.0,21.6,25.0,322,George Costanza,Britannia Logistics
+INV-10701,Amul Taaza Milk 1L,2026-06-02,66.0,5,330.0,59.4,58.0,377,Michael Scott,Amul Distributor
+INV-10154,Everest Garam Masala 100g,2026-06-07,85.0,6,510.0,91.8,72.0,226,Hannah Abbott,Everest Spices
+INV-10283,Coca-Cola 1.25L,2026-06-24,65.0,8,520.0,93.6,50.0,25,Amey Pandit,Coca-Cola Bottling
+INV-10681,Amul Taaza Milk 1L,2026-07-10,66.0,8,528.0,95.04,58.0,151,Charlie Brown,Amul Distributor
+INV-10565,Amul Taaza Milk 1L,2026-06-28,66.0,3,198.0,35.64,58.0,90,Elena Rostova,Amul Distributor
+INV-10543,Tata Tea Premium 250g,2026-07-07,150.0,8,1200.0,216.0,128.0,82,Alice Smith,Tata Consumer Dist
+INV-10669,Amul Butter 500g,2026-06-12,275.0,7,1925.0,346.5,240.0,233,Lisa Simpson,Amul Distributor
+INV-10131,Britannia Marie Gold 250g,2026-07-01,30.0,9,270.0,48.6,25.0,271,Amey Pandit,Britannia Logistics
+INV-10792,Surf Excel Easy Wash 1kg,2026-07-07,140.0,4,560.0,100.8,110.0,75,Elena Rostova,HUL Depot
+INV-10108,Aashirvaad Shudh Chakki Atta 5kg,2026-06-23,260.0,5,1300.0,234.0,225.0,450,Fiona Gallagher,ITC Depot
+INV-10516,Amul Butter 500g,2026-06-26,275.0,9,2475.0,445.5,240.0,258,Bob Jones,Amul Distributor
+INV-10421,Fortune Soya Health Oil 1L,2026-07-04,165.0,6,990.0,178.2,142.0,291,Dave Wilson,Adani Wilmar
+INV-10070,Amul Taaza Milk 1L,2026-07-12,66.0,5,330.0,59.4,58.0,32,John Doe,Amul Distributor
+INV-10052,Fortune Soya Health Oil 1L,2026-07-12,165.0,8,1320.0,237.6,142.0,303,Michael Scott,Adani Wilmar
+INV-10242,Maggi 2-Min Noodles 70g,2026-06-23,14.0,9,126.0,22.68,11.5,370,John Doe,Nestle Warehouse
+INV-10395,Britannia Marie Gold 250g,2026-06-07,30.0,7,210.0,37.8,25.0,12,George Costanza,Britannia Logistics
+INV-10506,Maggi 2-Min Noodles 70g,2026-07-01,14.0,10,140.0,25.2,11.5,290,Elena Rostova,Nestle Warehouse
+INV-10013,Amul Taaza Milk 1L,2026-07-02,66.0,4,264.0,47.52,58.0,493,Elena Rostova,Amul Distributor
+INV-10253,Fortune Soya Health Oil 1L,2026-07-12,165.0,1,165.0,29.7,142.0,221,Lisa Simpson,Adani Wilmar
+INV-10046,Aashirvaad Shudh Chakki Atta 5kg,2026-05-30,260.0,2,520.0,93.6,225.0,446,Michael Scott,ITC Depot
+INV-10682,Britannia Marie Gold 250g,2026-06-02,30.0,4,120.0,21.6,25.0,490,Lisa Simpson,Britannia Logistics
+INV-10257,Aashirvaad Shudh Chakki Atta 5kg,2026-05-30,260.0,5,1300.0,234.0,225.0,415,Jane Doe,ITC Depot
+INV-10004,Coca-Cola 1.25L,2026-06-09,65.0,5,325.0,58.5,50.0,58,Lisa Simpson,Coca-Cola Bottling
+INV-10402,Coca-Cola 1.25L,2026-07-10,65.0,6,390.0,70.2,50.0,121,Charlie Brown,Coca-Cola Bottling
+INV-10172,Haldiram Bhujia 150g,2026-06-10,50.0,3,150.0,27.0,42.0,403,George Costanza,Haldiram Foods
+INV-10365,Britannia Good Day 150g,2026-06-17,40.0,2,80.0,14.4,34.0,33,Michael Scott,Britannia Logistics
+INV-10580,Tata Tea Premium 250g,2026-06-17,150.0,8,1200.0,216.0,128.0,287,Jane Doe,Tata Consumer Dist
+INV-10232,Britannia Marie Gold 250g,2026-06-22,30.0,8,240.0,43.2,25.0,98,Bob Jones,Britannia Logistics
+INV-10274,Fortune Soya Health Oil 1L,2026-06-18,165.0,6,990.0,178.2,142.0,264,Dave Wilson,Adani Wilmar
+INV-10116,Aashirvaad Shudh Chakki Atta 5kg,2026-06-12,260.0,1,260.0,46.8,225.0,300,Hannah Abbott,ITC Depot
+INV-10643,Maggi 2-Min Noodles 70g,2026-07-04,14.0,4,56.0,10.08,11.5,120,Amey Pandit,Nestle Warehouse
+INV-10096,Tata Salt 1kg,2026-06-06,28.0,5,140.0,25.2,22.0,50,Amey Pandit,Tata Consumer Dist
+INV-10293,Dettol Liquid Handwash 200ml,2026-06-16,99.0,8,792.0,142.56,82.0,479,Fiona Gallagher,Reckitt Warehouse
+INV-10408,Dettol Liquid Handwash 200ml,2026-06-03,99.0,5,495.0,89.1,82.0,315,Amey Pandit,Reckitt Warehouse
+INV-10388,Amul Butter 500g,2026-06-05,275.0,8,2200.0,396.0,240.0,107,John Doe,Amul Distributor
+INV-10444,Dettol Liquid Handwash 200ml,2026-07-04,99.0,7,693.0,124.74,82.0,15,Kevin Malone,Reckitt Warehouse
+INV-10619,Tata Salt 1kg,2026-06-29,28.0,10,280.0,50.4,22.0,343,Elena Rostova,Tata Consumer Dist
+INV-10353,Amul Butter 500g,2026-06-04,275.0,10,2750.0,495.0,240.0,263,Kevin Malone,Amul Distributor
+INV-10389,Amul Taaza Milk 1L,2026-06-28,66.0,6,396.0,71.28,58.0,170,Jane Doe,Amul Distributor
+INV-10468,Dettol Liquid Handwash 200ml,2026-06-18,99.0,4,396.0,71.28,82.0,28,George Costanza,Reckitt Warehouse
+INV-10558,Britannia Good Day 150g,2026-06-28,40.0,4,160.0,28.8,34.0,151,Charlie Brown,Britannia Logistics
+INV-10559,Dettol Liquid Handwash 200ml,2026-05-30,99.0,4,396.0,71.28,82.0,476,George Costanza,Reckitt Warehouse
+INV-10019,Britannia Marie Gold 250g,2026-06-02,30.0,10,300.0,54.0,25.0,197,John Doe,Britannia Logistics
+INV-10135,Amul Butter 500g,2026-07-08,275.0,8,2200.0,396.0,240.0,274,Lisa Simpson,Amul Distributor
+INV-10400,Amul Taaza Milk 1L,2026-06-06,66.0,5,330.0,59.4,58.0,129,Kevin Malone,Amul Distributor
+INV-10292,Tata Salt 1kg,2026-06-10,28.0,6,168.0,30.24,22.0,157,Jane Doe,Tata Consumer Dist
+INV-10490,Haldiram Bhujia 150g,2026-06-11,50.0,8,400.0,72.0,42.0,411,Amey Pandit,Haldiram Foods
+INV-10619,Britannia Good Day 150g,2026-06-29,40.0,6,240.0,43.2,34.0,350,Elena Rostova,Britannia Logistics
+INV-10270,Tata Salt 1kg,2026-06-08,28.0,3,84.0,15.12,22.0,77,John Doe,Tata Consumer Dist
+INV-10632,Aashirvaad Shudh Chakki Atta 5kg,2026-05-30,260.0,4,1040.0,187.2,225.0,352,Fiona Gallagher,ITC Depot
+INV-10003,Everest Garam Masala 100g,2026-05-29,85.0,3,255.0,45.9,72.0,450,Ian Malcolm,Everest Spices
+INV-10275,Everest Garam Masala 100g,2026-06-17,85.0,8,680.0,122.4,72.0,140,Ian Malcolm,Everest Spices
+INV-10011,Tata Tea Premium 250g,2026-06-03,150.0,7,1050.0,189.0,128.0,53,Amey Pandit,Tata Consumer Dist
+INV-10180,Haldiram Bhujia 150g,2026-06-14,50.0,6,300.0,54.0,42.0,218,Lisa Simpson,Haldiram Foods
+INV-10039,Everest Garam Masala 100g,2026-05-29,85.0,8,680.0,122.4,72.0,358,Elena Rostova,Everest Spices
+INV-10386,Maggi 2-Min Noodles 70g,2026-05-29,14.0,7,98.0,17.64,11.5,258,Michael Scott,Nestle Warehouse
+INV-10317,Aashirvaad Shudh Chakki Atta 5kg,2026-07-06,260.0,6,1560.0,280.8,225.0,155,John Doe,ITC Depot
+INV-10047,Fortune Soya Health Oil 1L,2026-05-31,165.0,4,660.0,118.8,142.0,298,Dave Wilson,Adani Wilmar
+INV-10796,Everest Garam Masala 100g,2026-06-13,85.0,8,680.0,122.4,72.0,60,Hannah Abbott,Everest Spices
+INV-10239,Haldiram Bhujia 150g,2026-07-11,50.0,9,450.0,81.0,42.0,497,Ian Malcolm,Haldiram Foods
+INV-10654,Surf Excel Easy Wash 1kg,2026-06-13,140.0,8,1120.0,201.6,110.0,427,Hannah Abbott,HUL Depot
+INV-10441,Haldiram Bhujia 150g,2026-06-21,50.0,1,50.0,9.0,42.0,431,Bob Jones,Haldiram Foods
+INV-10051,Fortune Soya Health Oil 1L,2026-06-24,165.0,8,1320.0,237.6,142.0,362,George Costanza,Adani Wilmar
+INV-10643,Coca-Cola 1.25L,2026-07-04,65.0,5,325.0,58.5,50.0,463,Amey Pandit,Coca-Cola Bottling
+INV-10511,Amul Taaza Milk 1L,2026-06-10,66.0,4,264.0,47.52,58.0,296,Michael Scott,Amul Distributor
+INV-10559,Tata Salt 1kg,2026-05-30,28.0,5,140.0,25.2,22.0,88,George Costanza,Tata Consumer Dist
+INV-10138,Haldiram Bhujia 150g,2026-06-03,50.0,8,400.0,72.0,42.0,268,Bob Jones,Haldiram Foods
+INV-10234,Tata Salt 1kg,2026-07-03,28.0,9,252.0,45.36,22.0,445,Hannah Abbott,Tata Consumer Dist
+INV-10105,Britannia Marie Gold 250g,2026-06-11,30.0,1,30.0,5.4,25.0,180,Dave Wilson,Britannia Logistics
+INV-10237,Surf Excel Easy Wash 1kg,2026-06-08,140.0,9,1260.0,226.8,110.0,68,Alice Smith,HUL Depot
+INV-10355,Britannia Marie Gold 250g,2026-07-06,30.0,6,180.0,32.4,25.0,350,Ian Malcolm,Britannia Logistics
+INV-10616,Maggi 2-Min Noodles 70g,2026-07-10,14.0,2,28.0,5.04,11.5,280,Michael Scott,Nestle Warehouse
+INV-10148,Britannia Good Day 150g,2026-07-12,40.0,6,240.0,43.2,34.0,199,Ian Malcolm,Britannia Logistics
+INV-10590,Dettol Liquid Handwash 200ml,2026-06-30,99.0,6,594.0,106.92,82.0,169,Bob Jones,Reckitt Warehouse
+INV-10706,Dettol Liquid Handwash 200ml,2026-06-30,99.0,8,792.0,142.56,82.0,79,Dave Wilson,Reckitt Warehouse
+INV-10333,Haldiram Bhujia 150g,2026-07-09,50.0,9,450.0,81.0,42.0,135,Michael Scott,Haldiram Foods
+INV-10753,Britannia Marie Gold 250g,2026-06-30,30.0,1,30.0,5.4,25.0,211,Kevin Malone,Britannia Logistics
+INV-10451,Tata Tea Premium 250g,2026-07-12,150.0,5,750.0,135.0,128.0,182,Hannah Abbott,Tata Consumer Dist
+INV-10562,Amul Butter 500g,2026-06-27,275.0,9,2475.0,445.5,240.0,117,Alice Smith,Amul Distributor
+INV-10362,Cadbury Dairy Milk 50g,2026-07-05,100.0,10,1000.0,180.0,80.0,464,Ian Malcolm,Cadbury Mondelez
+INV-10180,Maggi 2-Min Noodles 70g,2026-06-14,14.0,5,70.0,12.6,11.5,127,Lisa Simpson,Nestle Warehouse
+INV-10673,Maggi 2-Min Noodles 70g,2026-06-11,14.0,7,98.0,17.64,11.5,481,Kevin Malone,Nestle Warehouse
+INV-10437,Tata Tea Premium 250g,2026-07-01,150.0,7,1050.0,189.0,128.0,396,Amey Pandit,Tata Consumer Dist
+INV-10275,Aashirvaad Shudh Chakki Atta 5kg,2026-06-17,260.0,5,1300.0,234.0,225.0,326,Ian Malcolm,ITC Depot
+INV-10524,Fortune Soya Health Oil 1L,2026-07-04,165.0,1,165.0,29.7,142.0,180,Charlie Brown,Adani Wilmar
+INV-10267,Dettol Liquid Handwash 200ml,2026-06-26,99.0,7,693.0,124.74,82.0,169,Fiona Gallagher,Reckitt Warehouse
+INV-10294,Maggi 2-Min Noodles 70g,2026-06-30,14.0,6,84.0,15.12,11.5,446,Amey Pandit,Nestle Warehouse
+INV-10665,Amul Butter 500g,2026-07-11,275.0,7,1925.0,346.5,240.0,404,Elena Rostova,Amul Distributor
+INV-10075,Britannia Good Day 150g,2026-07-03,40.0,1,40.0,7.2,34.0,493,Lisa Simpson,Britannia Logistics
+INV-10221,Surf Excel Easy Wash 1kg,2026-06-25,140.0,9,1260.0,226.8,110.0,395,Kevin Malone,HUL Depot
+INV-10614,Maggi 2-Min Noodles 70g,2026-07-11,14.0,7,98.0,17.64,11.5,33,Lisa Simpson,Nestle Warehouse
+INV-10751,Haldiram Bhujia 150g,2026-07-05,50.0,5,250.0,45.0,42.0,302,Alice Smith,Haldiram Foods
+INV-10362,Tata Salt 1kg,2026-07-05,28.0,1,28.0,5.04,22.0,339,Ian Malcolm,Tata Consumer Dist
+INV-10010,Maggi 2-Min Noodles 70g,2026-07-01,14.0,1,14.0,2.52,11.5,89,Michael Scott,Nestle Warehouse
+INV-10359,Everest Garam Masala 100g,2026-06-21,85.0,3,255.0,45.9,72.0,144,Fiona Gallagher,Everest Spices
+INV-10621,Tata Salt 1kg,2026-06-10,28.0,6,168.0,30.24,22.0,240,Lisa Simpson,Tata Consumer Dist
+INV-10488,Amul Taaza Milk 1L,2026-07-04,66.0,10,660.0,118.8,58.0,183,Jane Doe,Amul Distributor
+INV-10308,Everest Garam Masala 100g,2026-06-11,85.0,2,170.0,30.6,72.0,17,Alice Smith,Everest Spices
+INV-10174,Everest Garam Masala 100g,2026-06-05,85.0,2,170.0,30.6,72.0,500,Hannah Abbott,Everest Spices
+INV-10456,Britannia Good Day 150g,2026-06-12,40.0,2,80.0,14.4,34.0,50,Jane Doe,Britannia Logistics
+INV-10522,Everest Garam Masala 100g,2026-06-09,85.0,4,340.0,61.2,72.0,29,George Costanza,Everest Spices
+INV-10655,Coca-Cola 1.25L,2026-05-31,65.0,2,130.0,23.4,50.0,14,Bob Jones,Coca-Cola Bottling
+INV-10196,Dettol Liquid Handwash 200ml,2026-07-09,99.0,2,198.0,35.64,82.0,151,Bob Jones,Reckitt Warehouse
+INV-10283,Amul Taaza Milk 1L,2026-06-24,66.0,9,594.0,106.92,58.0,407,Amey Pandit,Amul Distributor
+INV-10625,Everest Garam Masala 100g,2026-06-10,85.0,6,510.0,91.8,72.0,385,Ian Malcolm,Everest Spices
+INV-10180,Britannia Marie Gold 250g,2026-06-14,30.0,9,270.0,48.6,25.0,472,Lisa Simpson,Britannia Logistics
+INV-10127,Amul Butter 500g,2026-07-07,275.0,1,275.0,49.5,240.0,142,Dave Wilson,Amul Distributor
+INV-10724,Britannia Good Day 150g,2026-07-03,40.0,9,360.0,64.8,34.0,52,Charlie Brown,Britannia Logistics
+INV-10041,Surf Excel Easy Wash 1kg,2026-07-05,140.0,5,700.0,126.0,110.0,136,John Doe,HUL Depot
+INV-10302,Britannia Marie Gold 250g,2026-06-12,30.0,8,240.0,43.2,25.0,302,Hannah Abbott,Britannia Logistics
+INV-10340,Maggi 2-Min Noodles 70g,2026-06-22,14.0,9,126.0,22.68,11.5,273,Ian Malcolm,Nestle Warehouse
+INV-10573,Cadbury Dairy Milk 50g,2026-06-26,100.0,4,400.0,72.0,80.0,43,Fiona Gallagher,Cadbury Mondelez
+INV-10509,Aashirvaad Shudh Chakki Atta 5kg,2026-06-25,260.0,3,780.0,140.4,225.0,165,Kevin Malone,ITC Depot
+INV-10622,Amul Taaza Milk 1L,2026-07-02,66.0,7,462.0,83.16,58.0,89,Dave Wilson,Amul Distributor
+INV-10045,Amul Butter 500g,2026-06-07,275.0,4,1100.0,198.0,240.0,64,Elena Rostova,Amul Distributor
+INV-10086,Fortune Soya Health Oil 1L,2026-06-11,165.0,4,660.0,118.8,142.0,129,Jane Doe,Adani Wilmar
+INV-10627,Amul Taaza Milk 1L,2026-07-07,66.0,3,198.0,35.64,58.0,499,Michael Scott,Amul Distributor
+INV-10181,Fortune Soya Health Oil 1L,2026-05-31,165.0,3,495.0,89.1,142.0,31,Charlie Brown,Adani Wilmar
+INV-10753,Fortune Soya Health Oil 1L,2026-06-30,165.0,5,825.0,148.5,142.0,245,Kevin Malone,Adani Wilmar
+INV-10764,Coca-Cola 1.25L,2026-07-07,65.0,5,325.0,58.5,50.0,285,Charlie Brown,Coca-Cola Bottling
+INV-10033,Britannia Marie Gold 250g,2026-06-11,30.0,8,240.0,43.2,25.0,87,Fiona Gallagher,Britannia Logistics
+INV-10333,Britannia Good Day 150g,2026-07-09,40.0,5,200.0,36.0,34.0,44,Michael Scott,Britannia Logistics
+INV-10519,Britannia Good Day 150g,2026-06-13,40.0,4,160.0,28.8,34.0,15,Ian Malcolm,Britannia Logistics
+INV-10744,Tata Tea Premium 250g,2026-06-02,150.0,10,1500.0,270.0,128.0,321,Alice Smith,Tata Consumer Dist
+INV-10125,Haldiram Bhujia 150g,2026-06-21,50.0,7,350.0,63.0,42.0,242,Lisa Simpson,Haldiram Foods
+INV-10491,Amul Butter 500g,2026-07-05,275.0,5,1375.0,247.5,240.0,246,Lisa Simpson,Amul Distributor
+INV-10203,Britannia Good Day 150g,2026-07-06,40.0,3,120.0,21.6,34.0,165,Fiona Gallagher,Britannia Logistics
+INV-10378,Everest Garam Masala 100g,2026-06-04,85.0,4,340.0,61.2,72.0,149,Michael Scott,Everest Spices
+INV-10636,Dettol Liquid Handwash 200ml,2026-06-09,99.0,6,594.0,106.92,82.0,419,Elena Rostova,Reckitt Warehouse
+INV-10649,Amul Butter 500g,2026-06-27,275.0,3,825.0,148.5,240.0,322,Dave Wilson,Amul Distributor
+INV-10442,Aashirvaad Shudh Chakki Atta 5kg,2026-06-20,260.0,10,2600.0,468.0,225.0,104,Charlie Brown,ITC Depot
+INV-10049,Tata Tea Premium 250g,2026-05-30,150.0,1,150.0,27.0,128.0,490,Charlie Brown,Tata Consumer Dist
+INV-10035,Coca-Cola 1.25L,2026-06-26,65.0,8,520.0,93.6,50.0,449,Ian Malcolm,Coca-Cola Bottling
+INV-10638,Tata Salt 1kg,2026-07-04,28.0,10,280.0,50.4,22.0,105,John Doe,Tata Consumer Dist
+INV-10208,Maggi 2-Min Noodles 70g,2026-07-12,14.0,10,140.0,25.2,11.5,292,Michael Scott,Nestle Warehouse
+INV-10060,Dettol Liquid Handwash 200ml,2026-07-05,99.0,9,891.0,160.38,82.0,312,Alice Smith,Reckitt Warehouse
+INV-10596,Tata Tea Premium 250g,2026-06-10,150.0,2,300.0,54.0,128.0,392,Dave Wilson,Tata Consumer Dist
+INV-10737,Everest Garam Masala 100g,2026-06-18,85.0,5,425.0,76.5,72.0,476,Bob Jones,Everest Spices
+INV-10767,Haldiram Bhujia 150g,2026-07-08,50.0,1,50.0,9.0,42.0,214,John Doe,Haldiram Foods
+INV-10373,Cadbury Dairy Milk 50g,2026-06-12,100.0,1,100.0,18.0,80.0,416,John Doe,Cadbury Mondelez
+INV-10326,Everest Garam Masala 100g,2026-06-22,85.0,3,255.0,45.9,72.0,383,Dave Wilson,Everest Spices
+INV-10621,Everest Garam Masala 100g,2026-06-10,85.0,1,85.0,15.3,72.0,287,Lisa Simpson,Everest Spices
+INV-10285,Amul Butter 500g,2026-06-14,275.0,6,1650.0,297.0,240.0,28,Bob Jones,Amul Distributor
+INV-10638,Maggi 2-Min Noodles 70g,2026-07-04,14.0,3,42.0,7.56,11.5,464,John Doe,Nestle Warehouse
+INV-10552,Aashirvaad Shudh Chakki Atta 5kg,2026-06-02,260.0,9,2340.0,421.2,225.0,339,Dave Wilson,ITC Depot
+INV-10496,Britannia Marie Gold 250g,2026-06-13,30.0,2,60.0,10.8,25.0,408,Elena Rostova,Britannia Logistics
+INV-10039,Tata Tea Premium 250g,2026-05-29,150.0,7,1050.0,189.0,128.0,491,Elena Rostova,Tata Consumer Dist
+INV-10493,Britannia Good Day 150g,2026-06-25,40.0,8,320.0,57.6,34.0,44,Fiona Gallagher,Britannia Logistics
+INV-10245,Amul Butter 500g,2026-07-02,275.0,8,2200.0,396.0,240.0,24,Fiona Gallagher,Amul Distributor
+INV-10556,Amul Butter 500g,2026-06-02,275.0,2,550.0,99.0,240.0,303,John Doe,Amul Distributor
+INV-10655,Amul Taaza Milk 1L,2026-05-31,66.0,3,198.0,35.64,58.0,498,Bob Jones,Amul Distributor
+INV-10696,Everest Garam Masala 100g,2026-06-30,85.0,4,340.0,61.2,72.0,215,Kevin Malone,Everest Spices
+INV-10274,Maggi 2-Min Noodles 70g,2026-06-18,14.0,2,28.0,5.04,11.5,267,Dave Wilson,Nestle Warehouse
+INV-10637,Britannia Marie Gold 250g,2026-07-02,30.0,2,60.0,10.8,25.0,319,Dave Wilson,Britannia Logistics
+INV-10663,Tata Salt 1kg,2026-06-23,28.0,6,168.0,30.24,22.0,114,Fiona Gallagher,Tata Consumer Dist
+INV-10103,Amul Butter 500g,2026-07-10,275.0,1,275.0,49.5,240.0,85,Ian Malcolm,Amul Distributor
+INV-10695,Maggi 2-Min Noodles 70g,2026-07-04,14.0,8,112.0,20.16,11.5,494,Dave Wilson,Nestle Warehouse
+INV-10079,Surf Excel Easy Wash 1kg,2026-06-06,140.0,5,700.0,126.0,110.0,310,Kevin Malone,HUL Depot
+INV-10277,Fortune Soya Health Oil 1L,2026-06-29,165.0,5,825.0,148.5,142.0,403,Bob Jones,Adani Wilmar
+INV-10595,Fortune Soya Health Oil 1L,2026-07-11,165.0,1,165.0,29.7,142.0,112,John Doe,Adani Wilmar
+INV-10618,Everest Garam Masala 100g,2026-06-08,85.0,6,510.0,91.8,72.0,316,Hannah Abbott,Everest Spices
+INV-10405,Amul Butter 500g,2026-05-31,275.0,2,550.0,99.0,240.0,41,Fiona Gallagher,Amul Distributor
+INV-10758,Fortune Soya Health Oil 1L,2026-07-11,165.0,7,1155.0,207.9,142.0,218,Lisa Simpson,Adani Wilmar
+INV-10762,Amul Taaza Milk 1L,2026-07-01,66.0,7,462.0,83.16,58.0,157,Kevin Malone,Amul Distributor
+INV-10605,Amul Taaza Milk 1L,2026-06-04,66.0,8,528.0,95.04,58.0,382,Fiona Gallagher,Amul Distributor
+INV-10787,Amul Butter 500g,2026-07-01,275.0,7,1925.0,346.5,240.0,383,Hannah Abbott,Amul Distributor
+INV-10246,Tata Tea Premium 250g,2026-05-31,150.0,1,150.0,27.0,128.0,18,Bob Jones,Tata Consumer Dist
+INV-10686,Everest Garam Masala 100g,2026-07-11,85.0,10,850.0,153.0,72.0,432,Bob Jones,Everest Spices
+INV-10529,Aashirvaad Shudh Chakki Atta 5kg,2026-06-03,260.0,5,1300.0,234.0,225.0,216,Jane Doe,ITC Depot
+INV-10213,Fortune Soya Health Oil 1L,2026-06-27,165.0,6,990.0,178.2,142.0,325,Lisa Simpson,Adani Wilmar
+INV-10397,Dettol Liquid Handwash 200ml,2026-07-03,99.0,1,99.0,17.82,82.0,365,John Doe,Reckitt Warehouse
+INV-10346,Britannia Marie Gold 250g,2026-07-02,30.0,5,150.0,27.0,25.0,207,Amey Pandit,Britannia Logistics
+INV-10778,Surf Excel Easy Wash 1kg,2026-07-08,140.0,4,560.0,100.8,110.0,81,Elena Rostova,HUL Depot
+INV-10649,Aashirvaad Shudh Chakki Atta 5kg,2026-06-27,260.0,8,2080.0,374.4,225.0,144,Dave Wilson,ITC Depot
+INV-10218,Dettol Liquid Handwash 200ml,2026-07-07,99.0,8,792.0,142.56,82.0,264,Jane Doe,Reckitt Warehouse
+INV-10043,Amul Butter 500g,2026-06-17,275.0,10,2750.0,495.0,240.0,349,Dave Wilson,Amul Distributor
+INV-10735,Cadbury Dairy Milk 50g,2026-07-12,100.0,10,1000.0,180.0,80.0,124,Michael Scott,Cadbury Mondelez
+INV-10041,Tata Salt 1kg,2026-07-05,28.0,2,56.0,10.08,22.0,459,John Doe,Tata Consumer Dist
+INV-10686,Coca-Cola 1.25L,2026-07-11,65.0,10,650.0,117.0,50.0,418,Bob Jones,Coca-Cola Bottling
+INV-10027,Britannia Marie Gold 250g,2026-06-20,30.0,6,180.0,32.4,25.0,326,Lisa Simpson,Britannia Logistics
+INV-10361,Surf Excel Easy Wash 1kg,2026-06-01,140.0,7,980.0,176.4,110.0,363,Charlie Brown,HUL Depot
+INV-10376,Haldiram Bhujia 150g,2026-06-15,50.0,4,200.0,36.0,42.0,194,Michael Scott,Haldiram Foods
+INV-10314,Fortune Soya Health Oil 1L,2026-06-06,165.0,2,330.0,59.4,142.0,38,Alice Smith,Adani Wilmar
+INV-10468,Haldiram Bhujia 150g,2026-06-18,50.0,1,50.0,9.0,42.0,230,George Costanza,Haldiram Foods
+INV-10083,Tata Salt 1kg,2026-06-12,28.0,8,224.0,40.32,22.0,416,John Doe,Tata Consumer Dist
+INV-10615,Surf Excel Easy Wash 1kg,2026-07-05,140.0,9,1260.0,226.8,110.0,222,Kevin Malone,HUL Depot
+INV-10408,Aashirvaad Shudh Chakki Atta 5kg,2026-06-03,260.0,2,520.0,93.6,225.0,391,Amey Pandit,ITC Depot
+INV-10366,Britannia Good Day 150g,2026-06-29,40.0,2,80.0,14.4,34.0,40,Elena Rostova,Britannia Logistics
+INV-10550,Cadbury Dairy Milk 50g,2026-06-22,100.0,6,600.0,108.0,80.0,116,Michael Scott,Cadbury Mondelez
+INV-10653,Fortune Soya Health Oil 1L,2026-06-03,165.0,6,990.0,178.2,142.0,100,Lisa Simpson,Adani Wilmar
+INV-10058,Cadbury Dairy Milk 50g,2026-07-05,100.0,2,200.0,36.0,80.0,86,Jane Doe,Cadbury Mondelez
+INV-10702,Fortune Soya Health Oil 1L,2026-06-09,165.0,3,495.0,89.1,142.0,419,Elena Rostova,Adani Wilmar
+INV-10276,Fortune Soya Health Oil 1L,2026-06-11,165.0,1,165.0,29.7,142.0,358,Michael Scott,Adani Wilmar
+INV-10352,Everest Garam Masala 100g,2026-05-30,85.0,2,170.0,30.6,72.0,262,Ian Malcolm,Everest Spices
+INV-10420,Cadbury Dairy Milk 50g,2026-07-11,100.0,7,700.0,126.0,80.0,470,George Costanza,Cadbury Mondelez
+INV-10653,Tata Tea Premium 250g,2026-06-03,150.0,6,900.0,162.0,128.0,333,Lisa Simpson,Tata Consumer Dist

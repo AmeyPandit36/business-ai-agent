@@ -5,7 +5,8 @@ Autonomous Business Intelligence Agent — File Upload Service
 Handles file upload validation, storage, and metadata extraction.
 
 This service is the single entry point for all file ingestion operations.
-It enforces extension whitelisting, size limits, and safe filesystem storage.
+It enforces extension whitelisting, size limits, safe filesystem storage,
+and optionally uploads files to Supabase Storage for cloud persistence.
 
 Usage:
     from backend.services.file_service import FileService
@@ -68,6 +69,7 @@ class FileMetadata:
         size_display:      Human-readable file size (e.g. "2.4 MB").
         upload_timestamp:  UTC datetime when the file was saved.
         file_path:         Absolute path to the saved file on disk.
+        storage_url:       Supabase Storage path (None if upload was skipped).
     """
 
     filename: str
@@ -77,6 +79,7 @@ class FileMetadata:
     size_display: str
     upload_timestamp: datetime
     file_path: Path
+    storage_url: str | None = None
 
 
 # ---------------------------------------------------------------------------
@@ -179,11 +182,65 @@ def save_file(
         ) from exc
 
 
+def _upload_to_supabase_storage(
+    file_path: Path,
+    storage_path: str,
+    bucket: str = "uploads",
+) -> str | None:
+    """Upload a file to Supabase Storage (best-effort).
+
+    Args:
+        file_path:    Local path to the file to upload.
+        storage_path: Path within the bucket (e.g. "20240713_120000_sales.csv").
+        bucket:       Supabase Storage bucket name.
+
+    Returns:
+        The storage path on success, or None on failure.
+    """
+    try:
+        from backend.database.connection import get_supabase_client
+
+        client = get_supabase_client()
+        if client is None:
+            logger.debug("Supabase client not available — skipping storage upload.")
+            return None
+
+        file_bytes = file_path.read_bytes()
+
+        # Determine content type
+        ext = file_path.suffix.lower()
+        content_type_map = {
+            ".csv": "text/csv",
+            ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            ".xls": "application/vnd.ms-excel",
+        }
+        content_type = content_type_map.get(ext, "application/octet-stream")
+
+        client.storage.from_(bucket).upload(
+            path=storage_path,
+            file=file_bytes,
+            file_options={"content-type": content_type},
+        )
+
+        logger.info("Uploaded to Supabase Storage: %s/%s", bucket, storage_path)
+        return storage_path
+
+    except Exception:
+        logger.warning(
+            "Failed to upload to Supabase Storage (non-fatal). "
+            "Local file is still available at %s",
+            file_path,
+            exc_info=True,
+        )
+        return None
+
+
 def get_file_metadata(
     filename: str,
     saved_filename: str,
     size_bytes: int,
     file_path: Path,
+    storage_url: str | None = None,
 ) -> FileMetadata:
     """Build a FileMetadata object from upload details.
 
@@ -192,6 +249,7 @@ def get_file_metadata(
         saved_filename: Timestamped name used on disk.
         size_bytes:     File size in bytes.
         file_path:      Absolute path where the file was saved.
+        storage_url:    Supabase Storage path (optional).
 
     Returns:
         A populated FileMetadata dataclass instance.
@@ -204,6 +262,7 @@ def get_file_metadata(
         size_display=_format_file_size(size_bytes),
         upload_timestamp=datetime.now(timezone.utc),
         file_path=file_path,
+        storage_url=storage_url,
     )
 
 
@@ -268,12 +327,16 @@ class FileService:
             file_data, filename, upload_dir=self._upload_dir
         )
 
-        # 3. Build metadata
+        # 3. Upload to Supabase Storage (best-effort)
+        storage_url = _upload_to_supabase_storage(file_path, saved_filename)
+
+        # 4. Build metadata
         metadata = get_file_metadata(
             filename=filename,
             saved_filename=saved_filename,
             size_bytes=size_bytes,
             file_path=file_path,
+            storage_url=storage_url,
         )
 
         logger.info(
@@ -301,3 +364,4 @@ class FileService:
     def upload_dir(self) -> Path:
         """Return the configured upload directory path."""
         return self._upload_dir
+

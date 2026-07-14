@@ -54,6 +54,17 @@ class Settings:
         default_factory=lambda: os.getenv("DATABASE_URL", "").replace("DATABASE_URL=", "").strip()
     )
 
+    # --- Supabase ─────────────────────────────────────────────────────────────
+    SUPABASE_URL: str = field(
+        default_factory=lambda: os.getenv("SUPABASE_URL", "")
+    )
+    SUPABASE_ANON_KEY: str = field(
+        default_factory=lambda: os.getenv("SUPABASE_ANON_KEY", "")
+    )
+    SUPABASE_SERVICE_ROLE_KEY: str = field(
+        default_factory=lambda: os.getenv("SUPABASE_SERVICE_ROLE_KEY", "")
+    )
+
     # --- AI / LLM ------------------------------------------------------------
     GEMINI_API_KEY: str = field(
         default_factory=lambda: os.getenv("GEMINI_API_KEY", "")

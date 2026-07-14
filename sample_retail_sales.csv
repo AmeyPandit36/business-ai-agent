@@ -1,0 +1,6 @@
+invoice,product,date,price,quantity,amount,gst,cost,stock,customer,supplier
+INV001,Amul Butter 500g,2026-07-10,275.00,2,550.00,0.00,240.00,80,Amey Pandit,Amul Distributor
+INV002,Britannia Marie Gold,2026-07-10,30.00,5,150.00,0.00,25.00,120,Alice Smith,Britannia Logistics
+INV003,Tata Salt 1kg,2026-07-11,28.00,3,84.00,0.00,22.00,200,Bob Jones,Tata Consumer Dist
+INV004,Maggi 2-Min Noodles,2026-07-11,14.00,10,140.00,25.20,11.50,150,Charlie Brown,Nestle Warehouse
+INV005,HUL Surf Excel 1kg,2026-07-12,140.00,1,140.00,25.20,110.00,45,Amey Pandit,HUL Depot

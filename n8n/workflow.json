@@ -1,235 +1,244 @@
 {
-  "name": "Autonomous BI Agent Automation Workflow",
+  "name": "Autonomous BI Agent — Production Daily Workflow",
   "nodes": [
     {
-      "parameters": {},
-      "id": "manual-trigger-id",
-      "name": "When clicking 'Execute Workflow'",
-      "type": "n8n-nodes-base.manualTrigger",
-      "typeVersion": 1,
-      "position": [
-        100,
-        240
-      ]
-    },
-    {
       "parameters": {
-        "fileSelector": "data/raw/test_sales.csv"
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9 * * *"
+            }
+          ]
+        },
+        "timezone": "Asia/Kolkata"
       },
-      "id": "read-file-id",
-      "name": "Read CSV File",
-      "type": "n8n-nodes-base.readBinaryFile",
-      "typeVersion": 1,
-      "position": [
-        280,
-        240
-      ]
+      "id": "schedule-trigger-id",
+      "name": "Schedule Trigger (Daily 09:00 IST)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [100, 300]
     },
     {
       "parameters": {
         "method": "POST",
-        "url": "http://localhost:8000/api/workflow/run",
+        "url": "={{ $vars.BACKEND_URL }}/api/simulator/generate-day",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
             {
               "name": "X-N8N-Secret",
-              "value": "test_secret"
-            }
-          ]
-        },
-        "sendBody": true,
-        "specifyBody": "json",
-        "jsonBody": "{\n  \"filename\": \"{{ $binary.data.fileName }}\",\n  \"file_base64\": \"{{ $binary.data.toBase64() }}\"\n}",
-        "options": {}
-      },
-      "id": "run-workflow-id",
-      "name": "HTTP Request: Run Workflow",
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.1,
-      "position": [
-        460,
-        240
-      ]
-    },
-    {
-      "parameters": {
-        "method": "POST",
-        "url": "http://localhost:8000/api/report/generate",
-        "sendHeaders": true,
-        "headerParameters": {
-          "parameters": [
+              "value": "={{ $vars.N8N_WEBHOOK_SECRET }}"
+            },
             {
-              "name": "X-N8N-Secret",
-              "value": "test_secret"
+              "name": "Content-Type",
+              "value": "application/json"
             }
           ]
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"filename\": \"{{ $json.data.filename }}\",\n  \"executive_report\": {{ JSON.stringify($json.data.executive_report) }},\n  \"analytics_report\": {{ JSON.stringify($json.data.analytics_report) }}\n}",
-        "options": {}
-      },
-      "id": "generate-pdf-id",
-      "name": "HTTP Request: Generate PDF",
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.1,
-      "position": [
-        640,
-        240
-      ]
-    },
-    {
-      "parameters": {
-        "mode": "jsonToBinary",
-        "convertAllData": false,
-        "sourceKey": "data.pdf_base64",
-        "destinationKey": "data",
+        "jsonBody": "{}",
         "options": {
-          "fileName": "={{ $json.data.report_filename }}",
-          "mimeType": "application/pdf"
+          "timeout": 60000
         }
       },
-      "id": "convert-binary-id",
-      "name": "Convert Base64 to PDF",
-      "type": "n8n-nodes-base.moveBinaryData",
-      "typeVersion": 1,
-      "position": [
-        820,
-        240
-      ]
+      "id": "simulator-id",
+      "name": "Step 1: Run Simulator",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [340, 300]
     },
     {
       "parameters": {
-        "fileSelector": "={{ $('HTTP Request: Generate PDF').item.json.data.report_path }}",
-        "dataPropertyName": "data"
+        "conditions": {
+          "options": {
+            "caseSensitive": false,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "check-sim-success",
+              "leftValue": "={{ $json.success }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
       },
-      "id": "write-file-id",
-      "name": "Write PDF File",
-      "type": "n8n-nodes-base.writeBinaryFile",
-      "typeVersion": 1,
-      "position": [
-        1000,
-        240
-      ]
-    },
-    {
-      "parameters": {
-        "fromEmail": "your-email@gmail.com",
-        "toEmail": "owner@example.com",
-        "subject": "Autonomous BI Executive Report: {{ $('HTTP Request: Generate PDF').item.json.data.report_filename }}",
-        "html": "<p>Dear Owner,</p><p>Please find attached the latest Executive Intelligence Report generated by the Autonomous Business Intelligence Agent.</p><p>Best regards,<br>Autonomous BI Agent</p>",
-        "attachments": "data"
-      },
-      "id": "send-email-id",
-      "name": "Send Email",
-      "type": "n8n-nodes-base.emailSend",
+      "id": "check-sim-id",
+      "name": "Check: Simulator Succeeded?",
+      "type": "n8n-nodes-base.if",
       "typeVersion": 2,
-      "position": [
-        1180,
-        240
-      ]
+      "position": [560, 300]
     },
     {
       "parameters": {
         "method": "POST",
-        "url": "http://localhost:8000/api/log/execution",
+        "url": "={{ $vars.BACKEND_URL }}/api/workflow/daily-run",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
             {
               "name": "X-N8N-Secret",
-              "value": "test_secret"
+              "value": "={{ $vars.N8N_WEBHOOK_SECRET }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "X-Trigger-Source",
+              "value": "n8n"
             }
           ]
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"filename\": \"{{ $('HTTP Request: Run Workflow').item.json.data.filename }}\",\n  \"workflow_status\": \"{{ $('HTTP Request: Run Workflow').item.json.data.workflow_status }}\",\n  \"executive_health_score\": {{ $('HTTP Request: Run Workflow').item.json.data.executive_report.business_health_score }},\n  \"critic_approval\": \"{{ $('HTTP Request: Run Workflow').item.json.data.critic_report.approval_status }}\",\n  \"report_filename\": \"{{ $('HTTP Request: Generate PDF').item.json.data.report_filename }}\",\n  \"errors\": {{ JSON.stringify($('HTTP Request: Run Workflow').item.json.data.errors) }},\n  \"triggered_by\": \"n8n_automation\"\n}",
-        "options": {}
+        "jsonBody": "{}",
+        "options": {
+          "timeout": 300000
+        }
       },
-      "id": "log-execution-id",
-      "name": "HTTP Request: Log Execution",
+      "id": "daily-run-id",
+      "name": "Step 2: Run AI Pipeline",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.1,
-      "position": [
-        1360,
-        240
-      ]
+      "position": [780, 200]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": false,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "check-pipeline-success",
+              "leftValue": "={{ $json.success }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "check-pipeline-id",
+      "name": "Check: Pipeline Succeeded?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [1000, 200]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $vars.BACKEND_URL }}/api/automation/history?limit=1",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "log-success-id",
+      "name": "Step 3: Verify Execution Log",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [1220, 120]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Log the failure details in n8n execution history for debugging\nconst now = new Date().toISOString();\nconst simResult = $('Step 1: Run Simulator').first().json;\nconst pipelineResult = $('Step 2: Run AI Pipeline').first().json;\n\nreturn [{\n  json: {\n    failed_at: now,\n    simulator_success: simResult?.success ?? false,\n    pipeline_success: pipelineResult?.success ?? false,\n    simulator_error: simResult?.error ?? null,\n    pipeline_error: pipelineResult?.error ?? null,\n    message: 'Execution failed — check automation_logs table for details'\n  }\n}];"
+      },
+      "id": "log-failure-id",
+      "name": "Log Failure Details",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1220, 340]
     }
   ],
   "connections": {
-    "When clicking 'Execute Workflow'": {
+    "Schedule Trigger (Daily 09:00 IST)": {
       "main": [
         [
           {
-            "node": "Read CSV File",
+            "node": "Step 1: Run Simulator",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Read CSV File": {
+    "Step 1: Run Simulator": {
       "main": [
         [
           {
-            "node": "HTTP Request: Run Workflow",
+            "node": "Check: Simulator Succeeded?",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "HTTP Request: Run Workflow": {
+    "Check: Simulator Succeeded?": {
       "main": [
         [
           {
-            "node": "HTTP Request: Generate PDF",
+            "node": "Step 2: Run AI Pipeline",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Log Failure Details",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "HTTP Request: Generate PDF": {
+    "Step 2: Run AI Pipeline": {
       "main": [
         [
           {
-            "node": "Convert Base64 to PDF",
+            "node": "Check: Pipeline Succeeded?",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Convert Base64 to PDF": {
+    "Check: Pipeline Succeeded?": {
       "main": [
         [
           {
-            "node": "Write PDF File",
+            "node": "Step 3: Verify Execution Log",
             "type": "main",
             "index": 0
           }
-        ]
-      ]
-    },
-    "Write PDF File": {
-      "main": [
+        ],
         [
           {
-            "node": "Send Email",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Send Email": {
-      "main": [
-        [
-          {
-            "node": "HTTP Request: Log Execution",
+            "node": "Log Failure Details",
             "type": "main",
             "index": 0
           }
@@ -239,6 +248,19 @@
   },
   "active": false,
   "settings": {
-    "executionOrder": "v1"
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "callerPolicy": "workflowsFromSameOwner",
+    "errorWorkflow": ""
+  },
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "version": "3.0.0",
+    "environment": "production",
+    "description": "Production workflow: 09:00 IST daily. Calls Simulator → AI Pipeline → Log. No email notifications. All business logic runs inside FastAPI. Failures are recorded in automation_logs table.",
+    "variables_required": [
+      "BACKEND_URL: https://business-ai-agent-api.onrender.com",
+      "N8N_WEBHOOK_SECRET: (must match Render env var)"
+    ]
   }
 }

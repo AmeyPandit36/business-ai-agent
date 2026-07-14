@@ -126,8 +126,7 @@ class ReportAgent(BaseAgent):
 
         # Create output path
         safe_stem = Path(filename).stem.replace(" ", "_")
-        timestamp_str = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
-        report_filename = f"{timestamp_str}_{safe_stem}_executive_report.pdf"
+        report_filename = f"{safe_stem}_executive_report.pdf"
         output_path = settings.REPORT_DIR / report_filename
 
         try:
@@ -150,10 +149,14 @@ class ReportAgent(BaseAgent):
                 errors=[f"PDF generation failed: {exc}"],
             )
 
+        # Upload to Supabase Storage (best-effort, non-fatal)
+        storage_url = self._upload_to_supabase_storage(output_path, report_filename)
+
         result = {
             "report_filename": report_filename,
             "report_path": str(output_path),
             "size_bytes": size_bytes,
+            "storage_url": storage_url,
         }
 
         return AgentOutput(
@@ -162,6 +165,56 @@ class ReportAgent(BaseAgent):
             status="success",
             errors=[],
         )
+
+    @staticmethod
+    def _upload_to_supabase_storage(
+        output_path: Path,
+        report_filename: str,
+    ) -> str | None:
+        """Upload a generated PDF to Supabase Storage and return a signed URL.
+
+        Uses the ``reports`` bucket with a 3600-second (1-hour) signed URL expiry.
+        Failure is non-fatal — the local PDF file is still available.
+
+        Returns:
+            Signed URL string on success, or None on failure.
+        """
+        try:
+            from backend.database.connection import get_supabase_client
+
+            client = get_supabase_client()
+            if client is None:
+                logger.debug("Supabase client not available — skipping report upload.")
+                return None
+
+            pdf_bytes = output_path.read_bytes()
+
+            client.storage.from_("reports").upload(
+                path=report_filename,
+                file=pdf_bytes,
+                file_options={"content-type": "application/pdf", "upsert": "true"},
+            )
+
+            # Generate a signed URL with explicit 3600-second (1-hour) expiry
+            signed = client.storage.from_("reports").create_signed_url(
+                report_filename, 3600
+            )
+            signed_url = signed.get("signedURL") or signed.get("signedUrl")
+
+            logger.info(
+                "PDF uploaded to Supabase Storage: reports/%s (signed URL expiry: 3600s)",
+                report_filename,
+            )
+            return signed_url
+
+        except Exception:
+            logger.warning(
+                "Failed to upload PDF to Supabase Storage (non-fatal). "
+                "Local PDF is still available at %s",
+                output_path,
+                exc_info=True,
+            )
+            return None
 
     def _generate_pdf_sync(
         self,

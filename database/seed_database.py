@@ -211,7 +211,9 @@ def main() -> None:
     if db_url.startswith("postgresql+psycopg2://"):
         db_url = db_url.replace("postgresql+psycopg2://", "postgresql://", 1)
 
-    logger.info("Connecting to database...")
+    # Log database host (obscuring password)
+    db_host = db_url.split("@")[-1] if "@" in db_url else db_url
+    logger.info(f"Connecting to database at {db_host}...")
     try:
         conn = psycopg2.connect(db_url)
         conn.autocommit = False  # Explicit transactional control
@@ -239,10 +241,16 @@ def main() -> None:
         # 2. Seed Employees (~40 employees)
         logger.info("Generating employee roster...")
         employees_data = []
+        used_employee_phones = set()
         for i in range(1, 41):
             role_info = random.choice(ROLES)
             name = generate_indian_name()
-            employees_data.append((name, role_info[0], generate_phone(), role_info[1]))
+            while True:
+                phone = generate_phone()
+                if phone not in used_employee_phones:
+                    used_employee_phones.add(phone)
+                    break
+            employees_data.append((name, role_info[0], phone, role_info[1]))
 
         psycopg2.extras.execute_values(
             cur,
@@ -255,9 +263,15 @@ def main() -> None:
         # 3. Seed Suppliers (~80 suppliers)
         logger.info("Generating suppliers registry...")
         suppliers_data = []
+        used_supplier_phones = set()
         for i in range(1, 81):
             sup_name = f"{random.choice(FIRST_NAMES)} {random.choice(['Trading Co.', 'Enterprises', 'Distributors', 'Foods', 'Logistics'])}"
-            suppliers_data.append((sup_name, generate_phone(), random.choice(INDIAN_CITIES)))
+            while True:
+                phone = generate_phone()
+                if phone not in used_supplier_phones:
+                    used_supplier_phones.add(phone)
+                    break
+            suppliers_data.append((sup_name, phone, random.choice(INDIAN_CITIES)))
 
         psycopg2.extras.execute_values(
             cur,
@@ -318,10 +332,27 @@ def main() -> None:
         # 5. Seed Customers (~2000 customers)
         logger.info("Generating customer directory...")
         customers_data = []
+        used_customer_emails = set()
+        used_customer_phones = set()
         for i in range(1, 2001):
             name = generate_indian_name()
-            email = generate_email(name) if random.random() > 0.3 else None
-            phone = generate_phone() if random.random() > 0.1 else None
+            
+            email = None
+            if random.random() > 0.3:
+                while True:
+                    email = generate_email(name)
+                    if email not in used_customer_emails:
+                        used_customer_emails.add(email)
+                        break
+            
+            phone = None
+            if random.random() > 0.1:
+                while True:
+                    phone = generate_phone()
+                    if phone not in used_customer_phones:
+                        used_customer_phones.add(phone)
+                        break
+                        
             customers_data.append((name, email, phone, random.choice(INDIAN_CITIES)))
 
         psycopg2.extras.execute_values(

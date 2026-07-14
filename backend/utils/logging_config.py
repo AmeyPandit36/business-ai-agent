@@ -19,11 +19,25 @@ from pathlib import Path
 from backend.config.settings import settings
 
 
+import contextvars
+
+# Context variable to hold the correlation ID for the request lifetime
+correlation_id_var: contextvars.ContextVar[str] = contextvars.ContextVar("correlation_id", default="-")
+
+
+class CorrelationIdFilter(logging.Filter):
+    """Logging filter to inject correlation_id context into log records."""
+
+    def filter(self, record: logging.LogRecord) -> bool:
+        record.correlation_id = correlation_id_var.get()
+        return True
+
+
 # ---------------------------------------------------------------------------
 # Formatters
 # ---------------------------------------------------------------------------
 _LOG_FORMAT = (
-    "%(asctime)s │ %(levelname)-8s │ %(name)-30s │ %(message)s"
+    "%(asctime)s | %(levelname)-8s | %(name)-30s | [req:%(correlation_id)s] | %(message)s"
 )
 _DATE_FORMAT = "%Y-%m-%d %H:%M:%S"
 
@@ -42,6 +56,7 @@ def setup_logging() -> None:
     console_handler.setFormatter(
         logging.Formatter(fmt=_LOG_FORMAT, datefmt=_DATE_FORMAT)
     )
+    console_handler.addFilter(CorrelationIdFilter())
 
     # --- File handler (development only) -------------------------------------
     handlers: list[logging.Handler] = [console_handler]
@@ -58,6 +73,7 @@ def setup_logging() -> None:
         file_handler.setFormatter(
             logging.Formatter(fmt=_LOG_FORMAT, datefmt=_DATE_FORMAT)
         )
+        file_handler.addFilter(CorrelationIdFilter())
         handlers.append(file_handler)
 
     # --- Root logger ---------------------------------------------------------
@@ -72,7 +88,7 @@ def setup_logging() -> None:
     logging.getLogger("matplotlib").setLevel(logging.WARNING)
 
     logging.getLogger(__name__).info(
-        "Logging initialised  ·  level=%s  ·  env=%s",
+        "Logging initialised - level=%s - env=%s",
         settings.LOG_LEVEL,
         settings.APP_ENV,
     )
